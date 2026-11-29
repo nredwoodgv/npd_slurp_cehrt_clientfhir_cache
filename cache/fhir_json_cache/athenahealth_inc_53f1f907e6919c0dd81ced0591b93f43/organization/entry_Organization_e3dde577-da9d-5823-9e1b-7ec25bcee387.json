@@ -18,18 +18,40 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649267618"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1356553002"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396958633"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649267618"
       }
     ],
     "address": [
+      {
+        "line": [
+          "509 W. Mahone Dr. Ste B"
+        ],
+        "city": "ARTESIA",
+        "state": "NM",
+        "postalCode": "88210-2074"
+      },
+      {
+        "line": [
+          "601 W Country Club Rd Ste 201"
+        ],
+        "city": "ROSWELL",
+        "state": "NM",
+        "postalCode": "88201-5225"
+      },
+      {
+        "line": [],
+        "city": "ROSWELL",
+        "state": "NM",
+        "postalCode": "88201-5209"
+      },
       {
         "line": [
           "405 W COUNTRY CLUB RD"
@@ -40,21 +62,51 @@
       },
       {
         "line": [],
-        "city": "CARLSBAD",
+        "city": "ROSWELL",
         "state": "NM",
-        "postalCode": "88220-3553"
+        "postalCode": "88203-2628"
       },
       {
         "line": [],
         "city": "ROSWELL",
         "state": "NM",
-        "postalCode": "88201-5209"
+        "postalCode": "88203-5436"
+      },
+      {
+        "line": [],
+        "city": "CARLSBAD",
+        "state": "NM",
+        "postalCode": "88220-3553"
+      },
+      {
+        "line": [
+          "603 W Country Club Rd"
+        ],
+        "city": "ROSWELL",
+        "state": "NM",
+        "postalCode": "88201-5225"
+      },
+      {
+        "line": [
+          "350 W COUNTRY CLUB RD STE 201"
+        ],
+        "city": "ROSWELL",
+        "state": "NM",
+        "postalCode": "88201-5221"
       },
       {
         "line": [],
         "city": "ROSWELL",
         "state": "NM",
         "postalCode": "88201-8307"
+      },
+      {
+        "line": [
+          "350 W COUNTRY CLUB RD STE 205"
+        ],
+        "city": "ROSWELL",
+        "state": "NM",
+        "postalCode": "88201-5205"
       },
       {
         "line": [
@@ -68,97 +120,13 @@
         "line": [],
         "city": "ROSWELL",
         "state": "NM",
-        "postalCode": "88201-5225"
-      },
-      {
-        "line": [],
-        "city": "ROSWELL",
-        "state": "NM",
-        "postalCode": "88203-2628"
-      },
-      {
-        "line": [
-          "405 W Country Club Rd"
-        ],
-        "city": "ROSWELL",
-        "state": "NM",
-        "postalCode": "88201-5209"
-      },
-      {
-        "line": [],
-        "city": "HOBBS",
-        "state": "NM",
-        "postalCode": "88240-9100"
-      },
-      {
-        "line": [
-          "350 W COUNTRY CLUB RD STE 205"
-        ],
-        "city": "ROSWELL",
-        "state": "NM",
-        "postalCode": "88201-5205"
-      },
-      {
-        "line": [
-          "601 W COUNTRY CLUB RD STE 201"
-        ],
-        "city": "ROSWELL",
-        "state": "NM",
-        "postalCode": "88201-5224"
-      },
-      {
-        "line": [],
-        "city": "ROSWELL",
-        "state": "NM",
         "postalCode": "88201-5804"
       },
       {
-        "line": [
-          "603 W Country Club Rd"
-        ],
+        "line": [],
         "city": "ROSWELL",
         "state": "NM",
         "postalCode": "88201-5225"
-      },
-      {
-        "line": [],
-        "city": "RUIDOSO",
-        "state": "NM",
-        "postalCode": "88345-6002"
-      },
-      {
-        "line": [],
-        "city": "ROSWELL",
-        "state": "NM",
-        "postalCode": "88203-5436"
-      },
-      {
-        "line": [
-          "509 W. Mahone Dr. Ste B"
-        ],
-        "city": "ARTESIA",
-        "state": "NM",
-        "postalCode": "88210-2074"
-      },
-      {
-        "line": [],
-        "city": "BRENTWOOD",
-        "state": "TN",
-        "postalCode": "37027-0001"
-      },
-      {
-        "line": [
-          "350 W COUNTRY CLUB RD STE 201"
-        ],
-        "city": "ROSWELL",
-        "state": "NM",
-        "postalCode": "88201-5221"
-      },
-      {
-        "line": [],
-        "city": "MESCALERO",
-        "state": "NM",
-        "postalCode": "88340-9998"
       },
       {
         "line": [
@@ -170,11 +138,43 @@
       },
       {
         "line": [
-          "601 W Country Club Rd Ste 201"
+          "405 W Country Club Rd"
         ],
         "city": "ROSWELL",
         "state": "NM",
-        "postalCode": "88201-5225"
+        "postalCode": "88201-5209"
+      },
+      {
+        "line": [
+          "601 W COUNTRY CLUB RD STE 201"
+        ],
+        "city": "ROSWELL",
+        "state": "NM",
+        "postalCode": "88201-5224"
+      },
+      {
+        "line": [],
+        "city": "HOBBS",
+        "state": "NM",
+        "postalCode": "88240-9100"
+      },
+      {
+        "line": [],
+        "city": "BRENTWOOD",
+        "state": "TN",
+        "postalCode": "37027-0001"
+      },
+      {
+        "line": [],
+        "city": "RUIDOSO",
+        "state": "NM",
+        "postalCode": "88345-6002"
+      },
+      {
+        "line": [],
+        "city": "MESCALERO",
+        "state": "NM",
+        "postalCode": "88340-9998"
       },
       {
         "line": [

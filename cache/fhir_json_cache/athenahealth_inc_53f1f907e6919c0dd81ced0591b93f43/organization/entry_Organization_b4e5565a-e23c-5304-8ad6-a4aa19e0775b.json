@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073679379"
+        "value": "1245686617"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1245686617"
+        "value": "1073679379"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,15 +26,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "8160 Walnut Hill Ln",
-          "Suite 328"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75231-4370"
-      },
       {
         "line": [
           "8160 Walnut Hill Lane",
@@ -52,6 +43,15 @@
         "city": "DALLAS",
         "state": "TX",
         "postalCode": "75231-4339"
+      },
+      {
+        "line": [
+          "8160 Walnut Hill Ln",
+          "Suite 328"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75231-4370"
       }
     ],
     "extension": [

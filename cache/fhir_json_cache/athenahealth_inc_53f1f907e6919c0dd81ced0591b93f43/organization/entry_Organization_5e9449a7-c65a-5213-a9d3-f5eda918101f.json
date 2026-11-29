@@ -22,26 +22,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1912327941"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1811659634"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073683553"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1912327941"
       }
     ],
     "address": [
-      {
-        "line": [
-          "9201 PORTNER AVE"
-        ],
-        "city": "MANASSAS",
-        "state": "VA",
-        "postalCode": "20110-5055"
-      },
       {
         "line": [
           "8341 BARRETT DR"
@@ -57,6 +49,14 @@
         "city": "WARRENTON",
         "state": "VA",
         "postalCode": "20186-2947"
+      },
+      {
+        "line": [
+          "9201 PORTNER AVE"
+        ],
+        "city": "MANASSAS",
+        "state": "VA",
+        "postalCode": "20110-5055"
       }
     ],
     "extension": [

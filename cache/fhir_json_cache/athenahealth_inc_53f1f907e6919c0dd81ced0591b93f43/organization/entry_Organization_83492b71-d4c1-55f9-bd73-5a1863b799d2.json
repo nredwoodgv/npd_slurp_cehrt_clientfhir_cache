@@ -14,7 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831552322"
+        "value": "1821452566"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1720123748"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1417311168"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,27 +30,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942664677"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376592964"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710348784"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1720722820"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972967628"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881058535"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,15 +38,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821452566"
+        "value": "1972967628"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104289693"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235593989"
+        "value": "1942664677"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,33 +54,41 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710348784"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1326402074"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417311168"
+        "value": "1881058535"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720123748"
+        "value": "1376592964"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831552322"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104289693"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235593989"
       }
     ],
     "address": [
       {
         "line": [
-          "3790 Guess Road"
+          "11550 Common Oaks Dr."
         ],
-        "city": "DURHAM",
+        "city": "RALEIGH",
         "state": "NC",
-        "postalCode": "27705-6916"
-      },
-      {
-        "line": [
-          "120 William Penn Plaza"
-        ],
-        "city": "DURHAM",
-        "state": "NC",
-        "postalCode": "27704-2150"
+        "postalCode": "27614-8093"
       },
       {
         "line": [
@@ -108,19 +100,36 @@
       },
       {
         "line": [
+          "120 William Penn Plaza"
+        ],
+        "city": "DURHAM",
+        "state": "NC",
+        "postalCode": "27704-2150"
+      },
+      {
+        "line": [
+          "11550 Common Oaks Dr",
+          "Ste 100"
+        ],
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27614-8093"
+      },
+      {
+        "line": [
+          "3790 Guess Road"
+        ],
+        "city": "DURHAM",
+        "state": "NC",
+        "postalCode": "27705-6916"
+      },
+      {
+        "line": [
           "1111 Huffman Mill Rd."
         ],
         "city": "BURLINGTON",
         "state": "NC",
         "postalCode": "27215-8700"
-      },
-      {
-        "line": [
-          "11550 Common Oaks Dr."
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27614-8093"
       },
       {
         "line": [
@@ -137,23 +146,6 @@
         "city": "APEX",
         "state": "NC",
         "postalCode": "27502-8403"
-      },
-      {
-        "line": [
-          "100 Kellie Drive"
-        ],
-        "city": "SMITHFIELD",
-        "state": "NC",
-        "postalCode": "27577-4016"
-      },
-      {
-        "line": [
-          "1803 Forest Hills Rd W",
-          "Ste 100"
-        ],
-        "city": "WILSON",
-        "state": "NC",
-        "postalCode": "27893-3412"
       },
       {
         "line": [
@@ -174,20 +166,28 @@
       },
       {
         "line": [
+          "1803 Forest Hills Rd W",
+          "Ste 100"
+        ],
+        "city": "WILSON",
+        "state": "NC",
+        "postalCode": "27893-3412"
+      },
+      {
+        "line": [
+          "100 Kellie Drive"
+        ],
+        "city": "SMITHFIELD",
+        "state": "NC",
+        "postalCode": "27577-4016"
+      },
+      {
+        "line": [
           "249 East NC Hwy 54"
         ],
         "city": "DURHAM",
         "state": "NC",
         "postalCode": "27713-7512"
-      },
-      {
-        "line": [
-          "11550 Common Oaks Dr",
-          "Ste 100"
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27614-8093"
       }
     ],
     "extension": [

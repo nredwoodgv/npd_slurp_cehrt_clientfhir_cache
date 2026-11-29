@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871176776"
+        "value": "1720407273"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,10 +22,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720407273"
+        "value": "1871176776"
       }
     ],
     "address": [
+      {
+        "line": [
+          "162 KINGS HIGHWAY N - 2ND FLOOR, W"
+        ],
+        "city": "WESTPORT",
+        "state": "CT",
+        "postalCode": "06880-2425"
+      },
       {
         "line": [
           "2600 POST RD"
@@ -41,14 +49,6 @@
         "city": "BRONX",
         "state": "NY",
         "postalCode": "10467-4956"
-      },
-      {
-        "line": [
-          "162 KINGS HIGHWAY N - 2ND FLOOR, W"
-        ],
-        "city": "WESTPORT",
-        "state": "CT",
-        "postalCode": "06880-2425"
       },
       {
         "line": [

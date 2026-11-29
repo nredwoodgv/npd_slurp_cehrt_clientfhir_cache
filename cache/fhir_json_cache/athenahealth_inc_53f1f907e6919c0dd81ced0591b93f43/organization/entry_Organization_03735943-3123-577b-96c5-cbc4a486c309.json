@@ -14,21 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699892307"
+        "value": "1922071117"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922071117"
+        "value": "1699892307"
       }
     ],
     "address": [
       {
         "line": [
-          "12345 Talkeetna Blvd"
+          "2788 N SEWARD MERIDIAN PKWY"
         ],
-        "city": "TALKEETNA",
+        "city": "WASILLA",
         "state": "AK",
-        "postalCode": "99676-9701"
+        "postalCode": "99654-6690"
       },
       {
         "line": [
@@ -57,11 +57,12 @@
       },
       {
         "line": [
-          "2788 N SEWARD MERIDIAN PKWY"
+          "1261 S SEWARD MERIDIAN PKWY",
+          "STE L"
         ],
         "city": "WASILLA",
         "state": "AK",
-        "postalCode": "99654-6690"
+        "postalCode": "99654-8372"
       },
       {
         "line": [
@@ -73,12 +74,11 @@
       },
       {
         "line": [
-          "1261 S SEWARD MERIDIAN PKWY",
-          "STE L"
+          "12345 Talkeetna Blvd"
         ],
-        "city": "WASILLA",
+        "city": "TALKEETNA",
         "state": "AK",
-        "postalCode": "99654-8372"
+        "postalCode": "99676-9701"
       }
     ],
     "extension": [

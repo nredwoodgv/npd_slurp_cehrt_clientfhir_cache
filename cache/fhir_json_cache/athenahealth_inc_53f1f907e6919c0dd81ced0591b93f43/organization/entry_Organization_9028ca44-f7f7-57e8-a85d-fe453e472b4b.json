@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568536480"
+        "value": "1427035039"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427035039"
+        "value": "1568536480"
       }
     ],
     "address": [
@@ -32,20 +32,28 @@
       },
       {
         "line": [
-          "3000 Fellowship Dr"
-        ],
-        "city": "WHITEHALL",
-        "state": "PA",
-        "postalCode": "18052-3342"
-      },
-      {
-        "line": [
           "Performing Arts, Rehabilitation Center",
           "800 Eaton Ave"
         ],
         "city": "BETHLEHEM",
         "state": "PA",
         "postalCode": "18018-1895"
+      },
+      {
+        "line": [
+          "2855  Schoenersville Rd"
+        ],
+        "city": "BETHLEHEM",
+        "state": "PA",
+        "postalCode": "18017-7306"
+      },
+      {
+        "line": [
+          "3000 Fellowship Dr"
+        ],
+        "city": "WHITEHALL",
+        "state": "PA",
+        "postalCode": "18052-3342"
       },
       {
         "line": [
@@ -62,14 +70,6 @@
         "city": "ALLENTOWN",
         "state": "PA",
         "postalCode": "18103-3308"
-      },
-      {
-        "line": [
-          "2855  Schoenersville Rd"
-        ],
-        "city": "BETHLEHEM",
-        "state": "PA",
-        "postalCode": "18017-7306"
       }
     ],
     "extension": [

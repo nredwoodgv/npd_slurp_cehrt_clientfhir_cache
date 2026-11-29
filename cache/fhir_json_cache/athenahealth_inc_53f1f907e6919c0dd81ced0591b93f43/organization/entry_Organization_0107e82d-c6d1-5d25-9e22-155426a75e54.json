@@ -14,21 +14,29 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508392432"
+        "value": "1801571823"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801571823"
+        "value": "1508392432"
       }
     ],
     "address": [
       {
         "line": [
-          "2451 University Hospital Dr"
+          "1700 CENTER ST"
         ],
         "city": "MOBILE",
         "state": "AL",
-        "postalCode": "36617-2300"
+        "postalCode": "36604-3301"
+      },
+      {
+        "line": [
+          "6801 AIRPORT BLVD"
+        ],
+        "city": "MOBILE",
+        "state": "AL",
+        "postalCode": "36608-3709"
       },
       {
         "line": [
@@ -48,23 +56,8 @@
       },
       {
         "line": [
-          "6801 AIRPORT BLVD"
-        ],
-        "city": "MOBILE",
-        "state": "AL",
-        "postalCode": "36608-3709"
-      },
-      {
-        "line": [
-          "1700 CENTER ST"
-        ],
-        "city": "MOBILE",
-        "state": "AL",
-        "postalCode": "36604-3301"
-      },
-      {
-        "line": [
-          "6701 AIRPORT BLVD"
+          "6701 Airport Blvd",
+          "# AT06"
         ],
         "city": "MOBILE",
         "state": "AL",
@@ -80,8 +73,15 @@
       },
       {
         "line": [
-          "6701 Airport Blvd",
-          "# AT06"
+          "2451 University Hospital Dr"
+        ],
+        "city": "MOBILE",
+        "state": "AL",
+        "postalCode": "36617-2300"
+      },
+      {
+        "line": [
+          "6701 AIRPORT BLVD"
         ],
         "city": "MOBILE",
         "state": "AL",

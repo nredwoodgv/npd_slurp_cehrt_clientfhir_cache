@@ -14,15 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124029400"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1144337148"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548993603"
+        "value": "1982807061"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982807061"
+        "value": "1124029400"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1548993603"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1144337148"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -64,16 +64,24 @@
       },
       {
         "line": [
-          "921 Mineral Road",
-          "Suite 101"
+          "186 HOSPITAL DRIVE"
         ],
-        "city": "GLENVILLE",
+        "city": "GRANTSVILLE",
         "state": "WV",
-        "postalCode": "26351-1342"
+        "postalCode": "26147-7100"
       },
       {
         "line": [
-          "921 Mineral Rd"
+          "376 WV HIGHWAY 5 E"
+        ],
+        "city": "GLENVILLE",
+        "state": "WV",
+        "postalCode": "26351-9999"
+      },
+      {
+        "line": [
+          "921 Mineral Road",
+          "Suite 101"
         ],
         "city": "GLENVILLE",
         "state": "WV",
@@ -89,19 +97,11 @@
       },
       {
         "line": [
-          "186 HOSPITAL DRIVE"
-        ],
-        "city": "GRANTSVILLE",
-        "state": "WV",
-        "postalCode": "26147-7100"
-      },
-      {
-        "line": [
-          "376 WV HIGHWAY 5 E"
+          "921 Mineral Rd"
         ],
         "city": "GLENVILLE",
         "state": "WV",
-        "postalCode": "26351-9999"
+        "postalCode": "26351-1342"
       }
     ],
     "extension": [

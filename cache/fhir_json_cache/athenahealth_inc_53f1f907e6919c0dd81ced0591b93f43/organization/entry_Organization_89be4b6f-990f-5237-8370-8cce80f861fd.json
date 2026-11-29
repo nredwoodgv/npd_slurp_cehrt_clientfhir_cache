@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457350951"
+        "value": "1720149222"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720149222"
+        "value": "1457350951"
       }
     ],
     "address": [
+      {
+        "line": [
+          "10820 Parkside Dr"
+        ],
+        "city": "KNOXVILLE",
+        "state": "TN",
+        "postalCode": "37934-1956"
+      },
       {
         "line": [
           "2750 EXECUTIVE PARK NW"
@@ -29,6 +37,30 @@
         "city": "CLEVELAND",
         "state": "TN",
         "postalCode": "37312-2722"
+      },
+      {
+        "line": [
+          "7565 Dannaher Dr"
+        ],
+        "city": "POWELL",
+        "state": "TN",
+        "postalCode": "37849-4029"
+      },
+      {
+        "line": [
+          "3530 KEITH ST NW"
+        ],
+        "city": "CLEVELAND",
+        "state": "TN",
+        "postalCode": "37312-4309"
+      },
+      {
+        "line": [
+          "555 Industrial Dr SW"
+        ],
+        "city": "CLEVELAND",
+        "state": "TN",
+        "postalCode": "37311-8263"
       },
       {
         "line": [
@@ -40,15 +72,7 @@
       },
       {
         "line": [
-          "975 E 3RD ST"
-        ],
-        "city": "CHATTANOOGA",
-        "state": "TN",
-        "postalCode": "37403-2147"
-      },
-      {
-        "line": [
-          "10820 Parkside Dr"
+          "10820 Parkside Drive"
         ],
         "city": "KNOXVILLE",
         "state": "TN",
@@ -64,19 +88,11 @@
       },
       {
         "line": [
-          "10820 Parkside Drive"
-        ],
-        "city": "KNOXVILLE",
-        "state": "TN",
-        "postalCode": "37934-1956"
-      },
-      {
-        "line": [
-          "555 Industrial Dr SW"
+          "137 25 th Street"
         ],
         "city": "CLEVELAND",
         "state": "TN",
-        "postalCode": "37311-8263"
+        "postalCode": "37311-8999"
       },
       {
         "line": [
@@ -88,27 +104,11 @@
       },
       {
         "line": [
-          "3530 KEITH ST NW"
+          "2910 Peerless Road NW"
         ],
         "city": "CLEVELAND",
         "state": "TN",
-        "postalCode": "37312-4309"
-      },
-      {
-        "line": [
-          "137 25 th Street"
-        ],
-        "city": "CLEVELAND",
-        "state": "TN",
-        "postalCode": "37311-8999"
-      },
-      {
-        "line": [
-          "7565 Dannaher Dr"
-        ],
-        "city": "POWELL",
-        "state": "TN",
-        "postalCode": "37849-4029"
+        "postalCode": "37312-3742"
       },
       {
         "line": [
@@ -120,11 +120,11 @@
       },
       {
         "line": [
-          "2910 Peerless Road NW"
+          "975 E 3RD ST"
         ],
-        "city": "CLEVELAND",
+        "city": "CHATTANOOGA",
         "state": "TN",
-        "postalCode": "37312-3742"
+        "postalCode": "37403-2147"
       }
     ],
     "extension": [

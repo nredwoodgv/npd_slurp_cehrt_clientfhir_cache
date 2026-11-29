@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1356384143"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1134154750"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548211311"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457617235"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,53 +26,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356384143"
+        "value": "1457617235"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1548211311"
       }
     ],
     "address": [
       {
         "line": [
           "6001 E Broad St"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-5120"
-      },
-      {
-        "line": [
-          "6001 E. Broad Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-1504"
-      },
-      {
-        "line": [
-          "6001 Broad St"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-5120"
-      },
-      {
-        "line": [
-          "6001 E. Broad Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-1502"
-      },
-      {
-        "line": [
-          "6001 E. Broad Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-1503"
-      },
-      {
-        "line": [
-          "6001 East Broad Street"
         ],
         "city": "COLUMBUS",
         "state": "OH",
@@ -92,7 +52,15 @@
       },
       {
         "line": [
-          "6001 E Broad Street"
+          "6001 E. Broad Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-1502"
+      },
+      {
+        "line": [
+          "6001 Broad St"
         ],
         "city": "COLUMBUS",
         "state": "OH",
@@ -105,6 +73,38 @@
         "city": "COLUMBUS",
         "state": "OH",
         "postalCode": "43123-5120"
+      },
+      {
+        "line": [
+          "6001 E. Broad Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-1503"
+      },
+      {
+        "line": [
+          "6001 E Broad Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-5120"
+      },
+      {
+        "line": [
+          "6001 East Broad Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-5120"
+      },
+      {
+        "line": [
+          "6001 E. Broad Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-1504"
       }
     ],
     "extension": [

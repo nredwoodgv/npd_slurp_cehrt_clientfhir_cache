@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285931089"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013031368"
+        "value": "1649228966"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,26 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649228966"
+        "value": "1013031368"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1285931089"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2410 Atherholt Rd."
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24501-1106"
-      },
-      {
-        "line": [
-          "3300 RIVERMONT AVE"
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24503-2030"
-      },
       {
         "line": [
           "1613 OAKWOOD STREET"
@@ -65,15 +49,31 @@
       },
       {
         "line": [
-          "1901 TATE SPRINGS ROAD"
+          "2410 Atherholt Rd."
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-1109"
+        "postalCode": "24501-1106"
       },
       {
         "line": [
           "3300 RIVERMONT AVENUE"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24503-2030"
+      },
+      {
+        "line": [
+          "3300 Rivermont Avenue"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24503-2030"
+      },
+      {
+        "line": [
+          "3300 RIVERMONT AVE"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
@@ -89,11 +89,11 @@
       },
       {
         "line": [
-          "3300 Rivermont Avenue"
+          "1901 TATE SPRINGS ROAD"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24503-2030"
+        "postalCode": "24501-1109"
       }
     ],
     "extension": [

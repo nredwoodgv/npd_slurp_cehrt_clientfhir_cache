@@ -20,7 +20,8 @@
     "address": [
       {
         "line": [
-          "6243 RETAIL RD 500"
+          "6243 Retail Road,",
+          "#500"
         ],
         "city": "DALLAS",
         "state": "TX",
@@ -28,8 +29,16 @@
       },
       {
         "line": [
-          "6243 Retail Road,",
+          "6243 Retail Road",
           "#500"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75231-7808"
+      },
+      {
+        "line": [
+          "6243 RETAIL RD 500"
         ],
         "city": "DALLAS",
         "state": "TX",
@@ -43,15 +52,6 @@
         "city": "DALLAS",
         "state": "TX",
         "postalCode": "75231-7867"
-      },
-      {
-        "line": [
-          "6243 Retail Road",
-          "#500"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75231-7808"
       }
     ],
     "extension": [

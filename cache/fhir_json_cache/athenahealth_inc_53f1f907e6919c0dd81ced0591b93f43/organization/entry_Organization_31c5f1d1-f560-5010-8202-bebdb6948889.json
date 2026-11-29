@@ -18,15 +18,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770536740"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902851843"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477009959"
+        "value": "1356448740"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1770536740"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,30 +34,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669606588"
+        "value": "1477009959"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356448740"
+        "value": "1669606588"
       }
     ],
     "address": [
-      {
-        "line": [
-          "402 West 1st St"
-        ],
-        "city": "ADRIAN",
-        "state": "MO",
-        "postalCode": "64720-9277"
-      },
-      {
-        "line": [
-          "411 S. Delaware St"
-        ],
-        "city": "BUTLER",
-        "state": "MO",
-        "postalCode": "64730-2311"
-      },
       {
         "line": [
           "615 W Nursery"
@@ -76,6 +60,30 @@
       },
       {
         "line": [
+          "615 W Nursery Street"
+        ],
+        "city": "BUTLER",
+        "state": "MO",
+        "postalCode": "64730-1840"
+      },
+      {
+        "line": [
+          "402 West 1st St"
+        ],
+        "city": "ADRIAN",
+        "state": "MO",
+        "postalCode": "64720-9277"
+      },
+      {
+        "line": [
+          "411 S. Delaware St"
+        ],
+        "city": "BUTLER",
+        "state": "MO",
+        "postalCode": "64730-2311"
+      },
+      {
+        "line": [
           "103 Nursery St"
         ],
         "city": "BUTLER",
@@ -89,14 +97,6 @@
         "city": "BUTLER",
         "state": "MO",
         "postalCode": "64730-0370"
-      },
-      {
-        "line": [
-          "615 W Nursery Street"
-        ],
-        "city": "BUTLER",
-        "state": "MO",
-        "postalCode": "64730-1840"
       }
     ],
     "extension": [

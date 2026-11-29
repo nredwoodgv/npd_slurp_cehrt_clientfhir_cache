@@ -14,14 +14,40 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013187863"
+        "value": "1780668434"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1780668434"
+        "value": "1013187863"
       }
     ],
     "address": [
+      {
+        "line": [
+          "450 N. ROXBURY DR",
+          "SUITE 240"
+        ],
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90211-4020"
+      },
+      {
+        "line": [
+          "23845 MCBEAN PKWY"
+        ],
+        "city": "VALENCIA",
+        "state": "CA",
+        "postalCode": "91355-2001"
+      },
+      {
+        "line": [
+          "450 N. ROXBURY DR",
+          "SUITE 600"
+        ],
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90210-4240"
+      },
       {
         "line": [
           "450 N Roxbury Drive",
@@ -46,32 +72,6 @@
         "city": "BEVERLY HILLS",
         "state": "CA",
         "postalCode": "90211-2144"
-      },
-      {
-        "line": [
-          "23845 MCBEAN PKWY"
-        ],
-        "city": "VALENCIA",
-        "state": "CA",
-        "postalCode": "91355-2001"
-      },
-      {
-        "line": [
-          "450 N. ROXBURY DR",
-          "SUITE 600"
-        ],
-        "city": "BEVERLY HILLS",
-        "state": "CA",
-        "postalCode": "90210-4240"
-      },
-      {
-        "line": [
-          "450 N. ROXBURY DR",
-          "SUITE 240"
-        ],
-        "city": "BEVERLY HILLS",
-        "state": "CA",
-        "postalCode": "90211-4020"
       }
     ],
     "extension": [

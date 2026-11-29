@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649228966"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1285931089"
       },
       {
@@ -27,9 +23,21 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1013031368"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649228966"
       }
     ],
     "address": [
+      {
+        "line": [
+          "317 West Main Street"
+        ],
+        "city": "BEDFORD",
+        "state": "VA",
+        "postalCode": "24523-1902"
+      },
       {
         "line": [
           "Longwood University",
@@ -41,27 +49,11 @@
       },
       {
         "line": [
-          "115 Ambriar Court"
-        ],
-        "city": "AMHERST",
-        "state": "VA",
-        "postalCode": "24521-3306"
-      },
-      {
-        "line": [
-          "1902 Grace Street"
+          "3300 Rivermont Ave."
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24504-3524"
-      },
-      {
-        "line": [
-          "125 Nationwide Drive"
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24502-9998"
+        "postalCode": "24503-2030"
       },
       {
         "line": [
@@ -73,19 +65,11 @@
       },
       {
         "line": [
-          "3300 Rivermont Ave"
+          "115 Ambriar Court"
         ],
-        "city": "LYNCHBURG",
+        "city": "AMHERST",
         "state": "VA",
-        "postalCode": "24503-2030"
-      },
-      {
-        "line": [
-          "3300 Rivermont Ave."
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24503-2030"
+        "postalCode": "24521-3306"
       },
       {
         "line": [
@@ -97,11 +81,27 @@
       },
       {
         "line": [
-          "317 West Main Street"
+          "125 Nationwide Drive"
         ],
-        "city": "BEDFORD",
+        "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24523-1902"
+        "postalCode": "24502-9998"
+      },
+      {
+        "line": [
+          "3300 Rivermont Ave"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24503-2030"
+      },
+      {
+        "line": [
+          "1902 Grace Street"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24504-3524"
       }
     ],
     "extension": [

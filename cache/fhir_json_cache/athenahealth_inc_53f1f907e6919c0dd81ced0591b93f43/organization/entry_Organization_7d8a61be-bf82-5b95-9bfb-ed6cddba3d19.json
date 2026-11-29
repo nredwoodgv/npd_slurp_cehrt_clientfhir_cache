@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477622298"
+        "value": "1851586614"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,33 +26,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851586614"
+        "value": "1477622298"
       }
     ],
     "address": [
       {
         "line": [
-          "170 N 23rd"
+          "537 S DesPlaines Ave"
         ],
-        "city": "MELROSE PARK",
+        "city": "FOREST PARK",
         "state": "IL",
-        "postalCode": "60160-3635"
-      },
-      {
-        "line": [
-          "1820 S 25th Ave"
-        ],
-        "city": "BROADVIEW",
-        "state": "IL",
-        "postalCode": "60155-3960"
-      },
-      {
-        "line": [
-          "1414 Main Street"
-        ],
-        "city": "MELROSE PARK",
-        "state": "IL",
-        "postalCode": "60160-3139"
+        "postalCode": "60130-1859"
       },
       {
         "line": [
@@ -64,6 +48,14 @@
       },
       {
         "line": [
+          "1414 Main Street"
+        ],
+        "city": "MELROSE PARK",
+        "state": "IL",
+        "postalCode": "60160-3139"
+      },
+      {
+        "line": [
           "117 S 6th Ave"
         ],
         "city": "MAYWOOD",
@@ -72,19 +64,27 @@
       },
       {
         "line": [
-          "537 S DesPlaines Ave"
-        ],
-        "city": "FOREST PARK",
-        "state": "IL",
-        "postalCode": "60130-1859"
-      },
-      {
-        "line": [
           "1414 Main Street"
         ],
         "city": "MELROSE PARK",
         "state": "IL",
         "postalCode": "60160-3902"
+      },
+      {
+        "line": [
+          "1820 S 25th Ave"
+        ],
+        "city": "BROADVIEW",
+        "state": "IL",
+        "postalCode": "60155-3960"
+      },
+      {
+        "line": [
+          "170 N 23rd"
+        ],
+        "city": "MELROSE PARK",
+        "state": "IL",
+        "postalCode": "60160-3635"
       }
     ],
     "extension": [

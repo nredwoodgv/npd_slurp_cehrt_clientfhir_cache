@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215653761"
+        "value": "1750076931"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,10 +30,45 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750076931"
+        "value": "1215653761"
       }
     ],
     "address": [
+      {
+        "line": [
+          "7 SKYLINE DR",
+          "Suite 350"
+        ],
+        "city": "HAWTHORNE",
+        "state": "NY",
+        "postalCode": "10532-2162"
+      },
+      {
+        "line": [
+          "615 SAINT GEORGE SQUARE CT STE 300"
+        ],
+        "city": "WINSTON SALEM",
+        "state": "NC",
+        "postalCode": "27103-1368"
+      },
+      {
+        "line": [
+          "2 N CENTRAL AVE",
+          "STE 1800"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85004-2139"
+      },
+      {
+        "line": [
+          "333 SE 2nd Ave",
+          "Suite 2000"
+        ],
+        "city": "MIAMI",
+        "state": "FL",
+        "postalCode": "33131-1111"
+      },
       {
         "line": [
           "83 WOOSTER HTS STE 125"
@@ -53,20 +88,11 @@
       },
       {
         "line": [
-          "615 SAINT GEORGE SQUARE CT STE 300"
+          "221 1ST AVE SW STE 610"
         ],
-        "city": "WINSTON SALEM",
-        "state": "NC",
-        "postalCode": "27103-1368"
-      },
-      {
-        "line": [
-          "333 SE 2nd Ave",
-          "Suite 2000"
-        ],
-        "city": "MIAMI",
-        "state": "FL",
-        "postalCode": "33131-1111"
+        "city": "ROCHESTER",
+        "state": "MN",
+        "postalCode": "55902-4504"
       },
       {
         "line": [
@@ -76,32 +102,6 @@
         "city": "BOSTON",
         "state": "MA",
         "postalCode": "02110-7500"
-      },
-      {
-        "line": [
-          "2 N CENTRAL AVE",
-          "STE 1800"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85004-2139"
-      },
-      {
-        "line": [
-          "221 1ST AVE SW STE 610"
-        ],
-        "city": "ROCHESTER",
-        "state": "MN",
-        "postalCode": "55902-4504"
-      },
-      {
-        "line": [
-          "7 SKYLINE DR",
-          "Suite 350"
-        ],
-        "city": "HAWTHORNE",
-        "state": "NY",
-        "postalCode": "10532-2162"
       }
     ],
     "extension": [

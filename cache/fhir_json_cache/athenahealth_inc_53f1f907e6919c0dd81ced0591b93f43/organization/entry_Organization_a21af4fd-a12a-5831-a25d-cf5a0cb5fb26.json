@@ -14,14 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508818618"
+        "value": "1760566350"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760566350"
+        "value": "1508818618"
       }
     ],
     "address": [
+      {
+        "line": [
+          "67 Union Street"
+        ],
+        "city": "NATICK",
+        "state": "MA",
+        "postalCode": "01760-7700"
+      },
+      {
+        "line": [
+          "1 East Main St"
+        ],
+        "city": "NORTHBOROUGH",
+        "state": "MA",
+        "postalCode": "01532-1662"
+      },
       {
         "line": [
           "400 Waverly St"
@@ -32,28 +48,11 @@
       },
       {
         "line": [
-          "61 Lincoln St",
-          "Suite 101"
-        ],
-        "city": "FRAMINGHAM",
-        "state": "MA",
-        "postalCode": "01702-8264"
-      },
-      {
-        "line": [
           "115 Lincoln Street"
         ],
         "city": "FRAMINGHAM",
         "state": "MA",
         "postalCode": "01702-6358"
-      },
-      {
-        "line": [
-          "1 East Main St"
-        ],
-        "city": "NORTHBOROUGH",
-        "state": "MA",
-        "postalCode": "01532-1662"
       },
       {
         "line": [
@@ -66,11 +65,12 @@
       },
       {
         "line": [
-          "67 Union Street"
+          "61 Lincoln St",
+          "Suite 101"
         ],
-        "city": "NATICK",
+        "city": "FRAMINGHAM",
         "state": "MA",
-        "postalCode": "01760-7700"
+        "postalCode": "01702-8264"
       }
     ],
     "extension": [

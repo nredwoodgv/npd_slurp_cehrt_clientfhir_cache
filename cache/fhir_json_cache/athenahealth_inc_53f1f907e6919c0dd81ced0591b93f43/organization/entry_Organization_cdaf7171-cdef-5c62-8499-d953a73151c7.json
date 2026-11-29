@@ -14,6 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1205698479"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235990011"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1447137740"
       },
       {
@@ -22,44 +30,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235990011"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205698479"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1417718297"
       }
     ],
     "address": [
-      {
-        "line": [
-          "7777 Fay Ave",
-          "Ste 205"
-        ],
-        "city": "LA JOLLA",
-        "state": "CA",
-        "postalCode": "92037-4324"
-      },
-      {
-        "line": [
-          "100 Bush St",
-          "Ste 1428"
-        ],
-        "city": "SAN FRANCISCO",
-        "state": "CA",
-        "postalCode": "94104-3916"
-      },
-      {
-        "line": [
-          "2095 Van Ness Ave"
-        ],
-        "city": "SAN FRANCISCO",
-        "state": "CA",
-        "postalCode": "94109-3009"
-      },
       {
         "line": [
           "100 Meadowcreek Dr",
@@ -71,11 +45,21 @@
       },
       {
         "line": [
-          "1736 Divisadero St"
+          "7777 Fay Ave",
+          "Ste 205"
         ],
-        "city": "SAN FRANCISCO",
+        "city": "LA JOLLA",
         "state": "CA",
-        "postalCode": "94115-3012"
+        "postalCode": "92037-4324"
+      },
+      {
+        "line": [
+          "9777 Wilshire Blvd",
+          "Ste 820"
+        ],
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90212-1910"
       },
       {
         "line": [
@@ -88,6 +72,15 @@
       },
       {
         "line": [
+          "100 Bush St",
+          "Ste 1428"
+        ],
+        "city": "SAN FRANCISCO",
+        "state": "CA",
+        "postalCode": "94104-3916"
+      },
+      {
+        "line": [
           "2011 Forest Ave",
           "Ste 10"
         ],
@@ -97,12 +90,19 @@
       },
       {
         "line": [
-          "9777 Wilshire Blvd",
-          "Ste 820"
+          "1736 Divisadero St"
         ],
-        "city": "BEVERLY HILLS",
+        "city": "SAN FRANCISCO",
         "state": "CA",
-        "postalCode": "90212-1910"
+        "postalCode": "94115-3012"
+      },
+      {
+        "line": [
+          "2095 Van Ness Ave"
+        ],
+        "city": "SAN FRANCISCO",
+        "state": "CA",
+        "postalCode": "94109-3009"
       },
       {
         "line": [

@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316253875"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548739170"
+        "value": "1588226328"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396201000"
+        "value": "1548739170"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598225021"
+        "value": "1396201000"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,10 +34,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588226328"
+        "value": "1598225021"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1316253875"
       }
     ],
     "address": [
+      {
+        "line": [
+          "214 Main St"
+        ],
+        "city": "VERGENNES",
+        "state": "VT",
+        "postalCode": "05491-1157"
+      },
       {
         "line": [
           "462 Hegeman Ave"
@@ -49,23 +57,6 @@
         "city": "COLCHESTER",
         "state": "VT",
         "postalCode": "05446-3187"
-      },
-      {
-        "line": [
-          "12 Dallaire Ave"
-        ],
-        "city": "CHICOPEE",
-        "state": "MA",
-        "postalCode": "01020-1237"
-      },
-      {
-        "line": [
-          "31 Lower Main Street",
-          "Suite 3"
-        ],
-        "city": "MORRISVILLE",
-        "state": "VT",
-        "postalCode": "05661-6100"
       },
       {
         "line": [
@@ -87,6 +78,15 @@
       },
       {
         "line": [
+          "31 Lower Main Street",
+          "Suite 3"
+        ],
+        "city": "MORRISVILLE",
+        "state": "VT",
+        "postalCode": "05661-6100"
+      },
+      {
+        "line": [
           "402 Bna Dr",
           "Suite 112"
         ],
@@ -96,20 +96,20 @@
       },
       {
         "line": [
-          "655 Main Street",
-          "Suite 2"
+          "12 Dallaire Ave"
         ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-2225"
+        "city": "CHICOPEE",
+        "state": "MA",
+        "postalCode": "01020-1237"
       },
       {
         "line": [
-          "214 Main St"
+          "41 Acme Rd",
+          "Suite 3"
         ],
-        "city": "VERGENNES",
-        "state": "VT",
-        "postalCode": "05491-1157"
+        "city": "BREWER",
+        "state": "ME",
+        "postalCode": "04412-1543"
       },
       {
         "line": [
@@ -122,12 +122,12 @@
       },
       {
         "line": [
-          "41 Acme Rd",
-          "Suite 3"
+          "655 Main Street",
+          "Suite 2"
         ],
-        "city": "BREWER",
-        "state": "ME",
-        "postalCode": "04412-1543"
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2225"
       }
     ],
     "extension": [

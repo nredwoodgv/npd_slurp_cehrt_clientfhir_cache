@@ -14,21 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922813732"
+        "value": "1942242599"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942242599"
+        "value": "1922813732"
       }
     ],
     "address": [
       {
         "line": [
-          "3500 Arendell Street"
+          "3500 Arndell Street"
         ],
         "city": "MOREHEAD CITY",
         "state": "NC",
         "postalCode": "28557-2901"
+      },
+      {
+        "line": [
+          "3714 Guardian Avenue",
+          "Suite W"
+        ],
+        "city": "MOREHEAD CITY",
+        "state": "NC",
+        "postalCode": "28557-4322"
       },
       {
         "line": [
@@ -48,20 +57,11 @@
       },
       {
         "line": [
-          "3500 Arndell Street"
+          "3500 Arendell Street"
         ],
         "city": "MOREHEAD CITY",
         "state": "NC",
         "postalCode": "28557-2901"
-      },
-      {
-        "line": [
-          "3714 Guardian Avenue",
-          "Suite W"
-        ],
-        "city": "MOREHEAD CITY",
-        "state": "NC",
-        "postalCode": "28557-4322"
       }
     ],
     "extension": [

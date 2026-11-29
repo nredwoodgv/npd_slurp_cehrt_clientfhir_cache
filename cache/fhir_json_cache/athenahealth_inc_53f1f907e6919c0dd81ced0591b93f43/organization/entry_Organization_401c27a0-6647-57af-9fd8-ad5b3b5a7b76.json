@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104449560"
+        "value": "1801682257"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962215277"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,40 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801682257"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962215277"
+        "value": "1104449560"
       }
     ],
     "address": [
-      {
-        "line": [
-          "101 E MAIN ST"
-        ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40202-1349"
-      },
-      {
-        "line": [
-          "3815 S VAL VISTA DRIVE",
-          "STE 101"
-        ],
-        "city": "GILBERT",
-        "state": "AZ",
-        "postalCode": "85297-7309"
-      },
-      {
-        "line": [
-          "12419 N TATUM BLVD",
-          "#B114"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85032-7708"
-      },
       {
         "line": [
           "2500 ANTHEM VILLAGE DR",
@@ -73,6 +47,32 @@
         "city": "SURPRISE",
         "state": "AZ",
         "postalCode": "85374-2704"
+      },
+      {
+        "line": [
+          "12419 N TATUM BLVD",
+          "#B114"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85032-7708"
+      },
+      {
+        "line": [
+          "3815 S VAL VISTA DRIVE",
+          "STE 101"
+        ],
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85297-7309"
+      },
+      {
+        "line": [
+          "101 E MAIN ST"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40202-1349"
       }
     ],
     "extension": [

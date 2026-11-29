@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1093224123"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1811578438"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578123428"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093224123"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,35 +32,11 @@
     "address": [
       {
         "line": [
-          "5202 MILLER RD"
+          "1546 CALLIS RD"
         ],
-        "city": "FLINT",
+        "city": "LAPEER",
         "state": "MI",
-        "postalCode": "48507-1040"
-      },
-      {
-        "line": [
-          "1375 S LAPEER RD STE 109"
-        ],
-        "city": "LAKE ORION",
-        "state": "MI",
-        "postalCode": "48360-1421"
-      },
-      {
-        "line": [
-          "3601 WILDER RD"
-        ],
-        "city": "BAY CITY",
-        "state": "MI",
-        "postalCode": "48706-2113"
-      },
-      {
-        "line": [
-          "4130 Shrestha Dr"
-        ],
-        "city": "BAY CITY",
-        "state": "MI",
-        "postalCode": "48706-2184"
+        "postalCode": "48446-7505"
       },
       {
         "line": [
@@ -80,35 +56,19 @@
       },
       {
         "line": [
+          "5202 MILLER RD"
+        ],
+        "city": "FLINT",
+        "state": "MI",
+        "postalCode": "48507-1040"
+      },
+      {
+        "line": [
           "25330 W 6 MILE RD"
         ],
         "city": "REDFORD",
         "state": "MI",
         "postalCode": "48240-2105"
-      },
-      {
-        "line": [
-          "4599 TOWNE CENTRE RD"
-        ],
-        "city": "SAGINAW",
-        "state": "MI",
-        "postalCode": "48604-2804"
-      },
-      {
-        "line": [
-          "1546 CALLIS RD"
-        ],
-        "city": "LAPEER",
-        "state": "MI",
-        "postalCode": "48446-7505"
-      },
-      {
-        "line": [
-          "1375 N MAIN ST"
-        ],
-        "city": "LAPEER",
-        "state": "MI",
-        "postalCode": "48446-1350"
       },
       {
         "line": [
@@ -120,11 +80,43 @@
       },
       {
         "line": [
+          "1375 S LAPEER RD STE 109"
+        ],
+        "city": "LAKE ORION",
+        "state": "MI",
+        "postalCode": "48360-1421"
+      },
+      {
+        "line": [
+          "3601 WILDER RD"
+        ],
+        "city": "BAY CITY",
+        "state": "MI",
+        "postalCode": "48706-2113"
+      },
+      {
+        "line": [
+          "1375 N MAIN ST"
+        ],
+        "city": "LAPEER",
+        "state": "MI",
+        "postalCode": "48446-1350"
+      },
+      {
+        "line": [
           "441 S LIVERNOIS RD STE 260"
         ],
         "city": "ROCHESTER",
         "state": "MI",
         "postalCode": "48307-2593"
+      },
+      {
+        "line": [
+          "4130 Shrestha Dr"
+        ],
+        "city": "BAY CITY",
+        "state": "MI",
+        "postalCode": "48706-2184"
       },
       {
         "line": [
@@ -141,6 +133,14 @@
         "city": "SOUTHGATE",
         "state": "MI",
         "postalCode": "48195-2075"
+      },
+      {
+        "line": [
+          "4599 TOWNE CENTRE RD"
+        ],
+        "city": "SAGINAW",
+        "state": "MI",
+        "postalCode": "48604-2804"
       }
     ],
     "extension": [

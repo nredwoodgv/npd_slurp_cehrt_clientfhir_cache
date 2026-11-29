@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295223279"
+        "value": "1427604198"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427604198"
+        "value": "1295223279"
       }
     ],
     "address": [
+      {
+        "line": [
+          "400 Tickle Street"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-3120"
+      },
       {
         "line": [
           "400 TICKLE ST"
@@ -36,7 +44,7 @@
         ],
         "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38024-3108"
+        "postalCode": "38024-3120"
       },
       {
         "line": [
@@ -44,15 +52,7 @@
         ],
         "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38024-3120"
-      },
-      {
-        "line": [
-          "400 Tickle Street"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-3120"
+        "postalCode": "38024-3108"
       }
     ],
     "extension": [

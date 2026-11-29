@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1073054458"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902347438"
       },
       {
@@ -23,20 +27,16 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1104496819"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073054458"
       }
     ],
     "address": [
       {
         "line": [
-          "150 N SYKES CREEK PKWY STE 300"
+          "111 LONGWOOD AVE"
         ],
-        "city": "MERRITT ISLAND",
+        "city": "ROCKLEDGE",
         "state": "FL",
-        "postalCode": "32953-3488"
+        "postalCode": "32955-2827"
       },
       {
         "line": [
@@ -49,11 +49,11 @@
       },
       {
         "line": [
-          "111 LONGWOOD AVE"
+          "150 N SYKES CREEK PKWY STE 300"
         ],
-        "city": "ROCKLEDGE",
+        "city": "MERRITT ISLAND",
         "state": "FL",
-        "postalCode": "32955-2827"
+        "postalCode": "32953-3488"
       }
     ],
     "extension": [

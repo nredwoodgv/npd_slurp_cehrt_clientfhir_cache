@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477851467"
+        "value": "1154739399"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154739399"
+        "value": "1477851467"
       }
     ],
     "address": [
+      {
+        "line": [
+          "420 N LORETTO RD STE 500"
+        ],
+        "city": "LEBANON",
+        "state": "KY",
+        "postalCode": "40033-1633"
+      },
       {
         "line": [
           "201 S 5TH ST",
@@ -41,11 +49,11 @@
       },
       {
         "line": [
-          "420 N LORETTO RD STE 500"
+          "320 N. Loretto RD"
         ],
         "city": "LEBANON",
         "state": "KY",
-        "postalCode": "40033-1633"
+        "postalCode": "40033-1300"
       },
       {
         "line": [
@@ -62,14 +70,6 @@
         "city": "CAMPBELLSVILLE",
         "state": "KY",
         "postalCode": "42718-2536"
-      },
-      {
-        "line": [
-          "320 N. Loretto RD"
-        ],
-        "city": "LEBANON",
-        "state": "KY",
-        "postalCode": "40033-1300"
       }
     ],
     "extension": [

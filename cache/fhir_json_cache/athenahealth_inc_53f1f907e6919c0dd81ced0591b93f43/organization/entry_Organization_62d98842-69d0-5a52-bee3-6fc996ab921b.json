@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427822279"
+        "value": "1336179316"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,18 +22,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336179316"
+        "value": "1427822279"
       }
     ],
     "address": [
-      {
-        "line": [
-          "805 Friendship Road"
-        ],
-        "city": "TALLASSEE",
-        "state": "AL",
-        "postalCode": "36078-1225"
-      },
       {
         "line": [
           "124 South Memorial Drive"
@@ -41,6 +33,14 @@
         "city": "PRATTVILLE",
         "state": "AL",
         "postalCode": "36067-3619"
+      },
+      {
+        "line": [
+          "805 Friendship Road"
+        ],
+        "city": "TALLASSEE",
+        "state": "AL",
+        "postalCode": "36078-1225"
       },
       {
         "line": [
@@ -52,22 +52,6 @@
       },
       {
         "line": [
-          "2105 East South Blvd"
-        ],
-        "city": "MONTGOMERY",
-        "state": "AL",
-        "postalCode": "36116-2409"
-      },
-      {
-        "line": [
-          "500 Hospital Dr"
-        ],
-        "city": "WETUMPKA",
-        "state": "AL",
-        "postalCode": "36092-1625"
-      },
-      {
-        "line": [
           "400 Taylor Road"
         ],
         "city": "MONTGOMERY",
@@ -76,11 +60,27 @@
       },
       {
         "line": [
+          "2105 East South Blvd"
+        ],
+        "city": "MONTGOMERY",
+        "state": "AL",
+        "postalCode": "36116-2409"
+      },
+      {
+        "line": [
           "4145 Carmichael Road"
         ],
         "city": "MONTGOMERY",
         "state": "AL",
         "postalCode": "36106-2803"
+      },
+      {
+        "line": [
+          "500 Hospital Dr"
+        ],
+        "city": "WETUMPKA",
+        "state": "AL",
+        "postalCode": "36092-1625"
       },
       {
         "line": [

@@ -26,21 +26,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477399350"
+        "value": "1558107433"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558107433"
+        "value": "1477399350"
       }
     ],
     "address": [
       {
         "line": [
-          "139 Pearl St"
+          "1719 Nashville Street",
+          "Suite C"
         ],
-        "city": "AUBURN",
+        "city": "RUSSELLVILLE",
         "state": "KY",
-        "postalCode": "42206-5121"
+        "postalCode": "42276-9774"
       },
       {
         "line": [
@@ -52,21 +53,20 @@
       },
       {
         "line": [
+          "139 Pearl St"
+        ],
+        "city": "AUBURN",
+        "state": "KY",
+        "postalCode": "42206-5121"
+      },
+      {
+        "line": [
           "1632 Nashville Street",
           "MOB 3, Suite 203"
         ],
         "city": "RUSSELLVILLE",
         "state": "KY",
         "postalCode": "42276-8783"
-      },
-      {
-        "line": [
-          "1719 Nashville Street",
-          "Suite C"
-        ],
-        "city": "RUSSELLVILLE",
-        "state": "KY",
-        "postalCode": "42276-9774"
       }
     ],
     "extension": [

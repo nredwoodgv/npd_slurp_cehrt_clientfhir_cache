@@ -30,7 +30,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "12345"
+        "value": "1669425716"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -54,23 +54,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669425716"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "12456321"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356369755"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "11111111"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "456789"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -91,6 +79,18 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1356692297"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "456789"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "12345"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1356369755"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -158,18 +158,6 @@
       },
       {
         "system": "phone",
-        "value": "(256)536-9020"
-      },
-      {
-        "system": "phone",
-        "value": "(256)319-9000"
-      },
-      {
-        "system": "phone",
-        "value": "(256)760-0422"
-      },
-      {
-        "system": "phone",
         "value": "(256)265-1000"
       },
       {
@@ -182,7 +170,7 @@
       },
       {
         "system": "phone",
-        "value": "(256)882-3605"
+        "value": "(256)536-9020"
       },
       {
         "system": "phone",
@@ -202,11 +190,23 @@
       },
       {
         "system": "phone",
+        "value": "(256)319-9000"
+      },
+      {
+        "system": "phone",
+        "value": "(256)760-0422"
+      },
+      {
+        "system": "phone",
         "value": "(256)533-4888"
       },
       {
         "system": "phone",
         "value": "(256)705-4294"
+      },
+      {
+        "system": "phone",
+        "value": "(256)882-3605"
       }
     ],
     "address": [
@@ -258,11 +258,12 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "Offsite Referrals or Procedures"
+          "1107 14th Avenue SE",
+          "Suite 200"
         ],
-        "city": "No Address Available",
+        "city": "Decatur",
         "state": "AL",
-        "postalCode": "12345",
+        "postalCode": "35601",
         "country": "USA"
       },
       {
@@ -346,17 +347,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "825 Adams Street SE"
-        ],
-        "city": "Huntsville",
-        "state": "AL",
-        "postalCode": "35801",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "1234 TEST DRIVE"
         ],
         "city": "MUSCLE SHOALS",
@@ -368,32 +358,10 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "3500 Hwy 78E"
-        ],
-        "city": "Jasper",
-        "state": "Al",
-        "postalCode": "35501",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "180 Cox Creek Parkway South, Suite B"
-        ],
-        "city": "Florence",
-        "state": "Al",
-        "postalCode": "35630",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "460 Lanier Road"
+          "111 Research Blvd"
         ],
         "city": "Madison",
-        "state": "Al",
+        "state": "AL",
         "postalCode": "35758",
         "country": "USA"
       },
@@ -401,11 +369,11 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "1751 Veterans Dr, Suite 190"
+          "3500 Hwy 78E"
         ],
-        "city": "Florence",
-        "state": "AL",
-        "postalCode": "35630",
+        "city": "Jasper",
+        "state": "Al",
+        "postalCode": "35501",
         "country": "USA"
       },
       {
@@ -434,47 +402,22 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "4704 Whitesburg Drive",
-          "Suite 100"
+          "1 Hospital Dr"
         ],
         "city": "Huntsville",
         "state": "AL",
-        "postalCode": "35802",
+        "postalCode": "35801",
         "country": "USA"
       },
       {
         "use": "work",
         "type": "postal",
         "line": [
-          "3601 CCI Drive",
-          "Second Floor of CCI"
+          "825 Adams Street SE"
         ],
         "city": "Huntsville",
-        "state": "Al",
-        "postalCode": "35805",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "111 Research Blvd"
-        ],
-        "city": "Madison",
         "state": "AL",
-        "postalCode": "35758",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "1948 Al Hwy 157",
-          "Suite 380"
-        ],
-        "city": "Cullman",
-        "state": "Al",
-        "postalCode": "35058",
+        "postalCode": "35801",
         "country": "USA"
       },
       {
@@ -486,17 +429,6 @@
         "city": "Huntsville",
         "state": "AL",
         "postalCode": "35801",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "3601 CCI Drive"
-        ],
-        "city": "Huntsville",
-        "state": "AL",
-        "postalCode": "35805",
         "country": "USA"
       },
       {
@@ -536,35 +468,34 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "12090 County Line Road",
-          "Suite B"
-        ],
-        "city": "Madison",
-        "state": "Al",
-        "postalCode": "35758",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "1107 14th Avenue SE",
-          "Suite 200"
-        ],
-        "city": "Decatur",
-        "state": "AL",
-        "postalCode": "35601",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "109 Governors Drive"
+          "3601 CCI Drive",
+          "Second Floor of CCI"
         ],
         "city": "Huntsville",
         "state": "Al",
-        "postalCode": "35801",
+        "postalCode": "35805",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "901 Leighton Ave Suite 602"
+        ],
+        "city": "Anniston",
+        "state": "Al",
+        "postalCode": "36207",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "Offsite Referrals or Procedures"
+        ],
+        "city": "No Address Available",
+        "state": "AL",
+        "postalCode": "12345",
         "country": "USA"
       },
       {
@@ -582,11 +513,21 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "9238 Madison Blvd",
-          "Suite 114"
+          "707 West Market Street"
+        ],
+        "city": "Athens",
+        "state": "AL",
+        "postalCode": "356118428",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "460 Lanier Road"
         ],
         "city": "Madison",
-        "state": "AL",
+        "state": "Al",
         "postalCode": "35758",
         "country": "USA"
       },
@@ -594,11 +535,45 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "901 Leighton Ave Suite 602"
+          "1751 Veterans Dr, Suite 190"
         ],
-        "city": "Anniston",
+        "city": "Florence",
+        "state": "AL",
+        "postalCode": "35630",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "3601 CCI Drive"
+        ],
+        "city": "Huntsville",
+        "state": "AL",
+        "postalCode": "35805",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "12090 County Line Road",
+          "Suite B"
+        ],
+        "city": "Madison",
         "state": "Al",
-        "postalCode": "36207",
+        "postalCode": "35758",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "109 Governors Drive"
+        ],
+        "city": "Huntsville",
+        "state": "Al",
+        "postalCode": "35801",
         "country": "USA"
       },
       {
@@ -638,11 +613,22 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "707 West Market Street"
+          "101 Sivley Road"
         ],
-        "city": "Athens",
-        "state": "AL",
-        "postalCode": "356118428",
+        "city": "Huntsville",
+        "state": "Al",
+        "postalCode": "35801",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "180 Cox Creek Parkway South, Suite B"
+        ],
+        "city": "Florence",
+        "state": "Al",
+        "postalCode": "35630",
         "country": "USA"
       },
       {
@@ -660,22 +646,36 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "101 Sivley Road"
+          "4704 Whitesburg Drive",
+          "Suite 100"
         ],
         "city": "Huntsville",
-        "state": "Al",
-        "postalCode": "35801",
+        "state": "AL",
+        "postalCode": "35802",
         "country": "USA"
       },
       {
         "use": "work",
         "type": "postal",
         "line": [
-          "1 Hospital Dr"
+          "1948 Al Hwy 157",
+          "Suite 380"
         ],
-        "city": "Huntsville",
+        "city": "Cullman",
+        "state": "Al",
+        "postalCode": "35058",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "9238 Madison Blvd",
+          "Suite 114"
+        ],
+        "city": "Madison",
         "state": "AL",
-        "postalCode": "35801",
+        "postalCode": "35758",
         "country": "USA"
       }
     ],

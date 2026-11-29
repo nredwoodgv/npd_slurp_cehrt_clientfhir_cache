@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043889967"
+        "value": "1073367546"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073367546"
+        "value": "1043889967"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,19 +32,51 @@
     "address": [
       {
         "line": [
+          "4917 ENCANTO RD PMB 1018"
+        ],
+        "city": "SNOWFLAKE",
+        "state": "AZ",
+        "postalCode": "85937-6075"
+      },
+      {
+        "line": [
+          "3058 BARDSTOWN RD PMB 1226"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40205-3020"
+      },
+      {
+        "line": [
+          "69 Grove Street"
+        ],
+        "city": "NEW CANAAN",
+        "state": "CT",
+        "postalCode": "06840-5325"
+      },
+      {
+        "line": [
+          "1001 FISCHER BLVD SUITE 3 PMB 1048"
+        ],
+        "city": "TOMS RIVER",
+        "state": "NJ",
+        "postalCode": "08753-3818"
+      },
+      {
+        "line": [
+          "1209 S MAIN ST PMB 1023"
+        ],
+        "city": "LINDALE",
+        "state": "TX",
+        "postalCode": "75771-6396"
+      },
+      {
+        "line": [
           "148 E MILWAUKEE ST PMB 1004"
         ],
         "city": "JEFFERSON",
         "state": "WI",
         "postalCode": "53549-1636"
-      },
-      {
-        "line": [
-          "148 E 38TH ST"
-        ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10016-2607"
       },
       {
         "line": [
@@ -57,22 +89,6 @@
       },
       {
         "line": [
-          "1001 FISCHER BLVD SUITE 3 PMB 1048"
-        ],
-        "city": "TOMS RIVER",
-        "state": "NJ",
-        "postalCode": "08753-3818"
-      },
-      {
-        "line": [
-          "69 Grove Street"
-        ],
-        "city": "NEW CANAAN",
-        "state": "CT",
-        "postalCode": "06840-5325"
-      },
-      {
-        "line": [
           "1800 PHOENIX BLVD",
           "STE 128-12 PMB 1532"
         ],
@@ -82,11 +98,11 @@
       },
       {
         "line": [
-          "4917 ENCANTO RD PMB 1018"
+          "148 E 38TH ST"
         ],
-        "city": "SNOWFLAKE",
-        "state": "AZ",
-        "postalCode": "85937-6075"
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10016-2607"
       },
       {
         "line": [
@@ -95,14 +111,6 @@
         "city": "SAN FRANCISCO",
         "state": "CA",
         "postalCode": "94114-2512"
-      },
-      {
-        "line": [
-          "1209 S MAIN ST PMB 1023"
-        ],
-        "city": "LINDALE",
-        "state": "TX",
-        "postalCode": "75771-6396"
       }
     ],
     "extension": [

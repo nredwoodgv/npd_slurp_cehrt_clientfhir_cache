@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023064482"
+        "value": "1225075203"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1225071491"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +30,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811926132"
+        "value": "1023064482"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225071491"
+        "value": "1811926132"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -39,23 +43,11 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1184786329"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225075203"
       }
     ],
     "address": [
       {
         "line": [
-          "13111 N Port Washington Rd"
-        ],
-        "city": "MEQUON",
-        "state": "WI",
-        "postalCode": "53097-2416"
-      },
-      {
-        "line": [
           "13111 N PORT WASHINGTON RD"
         ],
         "city": "MEQUON",
@@ -64,17 +56,9 @@
       },
       {
         "line": [
-          "13111 N PORT WASHINGTON RD"
-        ],
-        "city": "MEQUON",
-        "state": "WI",
-        "postalCode": "53097-2420"
-      },
-      {
-        "line": [
           "13111 N Port Washington Rd"
         ],
-        "city": "Mequon",
+        "city": "MEQUON",
         "state": "WI",
         "postalCode": "53097-2416"
       },
@@ -88,11 +72,27 @@
       },
       {
         "line": [
+          "13111 N Port Washington Rd"
+        ],
+        "city": "Mequon",
+        "state": "WI",
+        "postalCode": "53097-2416"
+      },
+      {
+        "line": [
           "N27W5707 Lincoln Blvd"
         ],
         "city": "Cedarburg",
         "state": "WI",
         "postalCode": "53012-2852"
+      },
+      {
+        "line": [
+          "13111 N PORT WASHINGTON RD"
+        ],
+        "city": "MEQUON",
+        "state": "WI",
+        "postalCode": "53097-2420"
       }
     ],
     "extension": [

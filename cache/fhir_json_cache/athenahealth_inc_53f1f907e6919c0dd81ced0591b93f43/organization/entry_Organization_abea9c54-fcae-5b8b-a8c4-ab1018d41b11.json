@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225251432"
+        "value": "1356090054"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356090054"
+        "value": "1225251432"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,14 +26,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "417 INDUSTRIAL DR"
-        ],
-        "city": "OBERLIN",
-        "state": "LA",
-        "postalCode": "70655-3519"
-      },
       {
         "line": [
           "108 6TH AVE"
@@ -57,6 +49,14 @@
         "city": "REEVES",
         "state": "LA",
         "postalCode": "70658-4500"
+      },
+      {
+        "line": [
+          "417 INDUSTRIAL DR"
+        ],
+        "city": "OBERLIN",
+        "state": "LA",
+        "postalCode": "70655-3519"
       }
     ],
     "extension": [

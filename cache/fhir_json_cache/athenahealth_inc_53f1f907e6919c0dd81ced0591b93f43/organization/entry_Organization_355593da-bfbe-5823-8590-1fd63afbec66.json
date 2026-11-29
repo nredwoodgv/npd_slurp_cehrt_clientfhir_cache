@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194768721"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023204062"
+        "value": "1205137536"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,7 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205137536"
+        "value": "1023204062"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1194768721"
       }
     ],
     "address": [
@@ -37,6 +37,22 @@
         "city": "Bentonville",
         "state": "AR",
         "postalCode": "72712-3217"
+      },
+      {
+        "line": [
+          "609 W Maple"
+        ],
+        "city": "Springdale",
+        "state": "AR",
+        "postalCode": "72764-5335"
+      },
+      {
+        "line": [
+          "4301 Greathouse Springs Road"
+        ],
+        "city": "SPRINGDALE",
+        "state": "AR",
+        "postalCode": "72762-8701"
       },
       {
         "line": [
@@ -51,22 +67,6 @@
           "609 W Maple Ave"
         ],
         "city": "SPRINGDALE",
-        "state": "AR",
-        "postalCode": "72764-5335"
-      },
-      {
-        "line": [
-          "4301 Greathouse Springs Road"
-        ],
-        "city": "SPRINGDALE",
-        "state": "AR",
-        "postalCode": "72762-8701"
-      },
-      {
-        "line": [
-          "609 W Maple"
-        ],
-        "city": "Springdale",
         "state": "AR",
         "postalCode": "72764-5335"
       }

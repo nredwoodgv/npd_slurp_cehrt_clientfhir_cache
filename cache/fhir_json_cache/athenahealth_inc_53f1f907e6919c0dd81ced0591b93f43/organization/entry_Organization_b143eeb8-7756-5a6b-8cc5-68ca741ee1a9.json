@@ -14,21 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       }
     ],
     "address": [
       {
         "line": [
-          "4343 N Josey Lane"
+          "6200 W Parker Rd"
         ],
-        "city": "CARROLLTON",
+        "city": "PLANO",
         "state": "TX",
-        "postalCode": "75010-4603"
+        "postalCode": "75093-8185"
       },
       {
         "line": [
@@ -41,36 +41,11 @@
       },
       {
         "line": [
-          "6200 W Parker Rd"
+          "4343 N Josey Lane"
         ],
-        "city": "PLANO",
+        "city": "CARROLLTON",
         "state": "TX",
-        "postalCode": "75093-8185"
-      },
-      {
-        "line": [
-          "17101 N Dallas Parkway"
-        ],
-        "city": "ADDISON",
-        "state": "TX",
-        "postalCode": "75001-7103"
-      },
-      {
-        "line": [
-          "4005 W 15th ST"
-        ],
-        "city": "PLANO",
-        "state": "TX",
-        "postalCode": "75093-5818"
-      },
-      {
-        "line": [
-          "6149 WINDHAVEN PKWY",
-          "Ste 130"
-        ],
-        "city": "PLANO",
-        "state": "TX",
-        "postalCode": "75093-8274"
+        "postalCode": "75010-4603"
       },
       {
         "line": [
@@ -80,6 +55,22 @@
         "city": "FRISCO",
         "state": "TX",
         "postalCode": "75034-9419"
+      },
+      {
+        "line": [
+          "1401 E Trinity Mills Rd"
+        ],
+        "city": "CARROLLTON",
+        "state": "TX",
+        "postalCode": "75006-1442"
+      },
+      {
+        "line": [
+          "17101 N Dallas Parkway"
+        ],
+        "city": "ADDISON",
+        "state": "TX",
+        "postalCode": "75001-7103"
       },
       {
         "line": [
@@ -108,11 +99,20 @@
       },
       {
         "line": [
-          "1401 E Trinity Mills Rd"
+          "6149 WINDHAVEN PKWY",
+          "Ste 130"
         ],
-        "city": "CARROLLTON",
+        "city": "PLANO",
         "state": "TX",
-        "postalCode": "75006-1442"
+        "postalCode": "75093-8274"
+      },
+      {
+        "line": [
+          "4005 W 15th ST"
+        ],
+        "city": "PLANO",
+        "state": "TX",
+        "postalCode": "75093-5818"
       }
     ],
     "extension": [

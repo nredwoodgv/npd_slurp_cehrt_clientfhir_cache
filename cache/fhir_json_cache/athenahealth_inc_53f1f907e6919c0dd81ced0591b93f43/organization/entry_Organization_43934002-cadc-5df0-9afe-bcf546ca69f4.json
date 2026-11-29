@@ -18,15 +18,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1912607300"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1154792232"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1114344280"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1912607300"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,31 +38,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "180 E REDSTONE AVE STE A"
-        ],
-        "city": "CRESTVIEW",
-        "state": "FL",
-        "postalCode": "32539-5348"
-      },
-      {
-        "line": [
-          "810 Bestgate Rd Suite 220"
-        ],
-        "city": "ANNAPOLIS",
-        "state": "MD",
-        "postalCode": "21401-3033"
-      },
-      {
-        "line": [
-          "1600 Jenks Ave",
-          "Ste 2"
-        ],
-        "city": "PANAMA CITY",
-        "state": "FL",
-        "postalCode": "32405-4740"
-      },
       {
         "line": [
           "4901 Grande Drive"
@@ -96,6 +71,31 @@
         "city": "CRESTVIEW",
         "state": "FL",
         "postalCode": "32539-5348"
+      },
+      {
+        "line": [
+          "180 E REDSTONE AVE STE A"
+        ],
+        "city": "CRESTVIEW",
+        "state": "FL",
+        "postalCode": "32539-5348"
+      },
+      {
+        "line": [
+          "1600 Jenks Ave",
+          "Ste 2"
+        ],
+        "city": "PANAMA CITY",
+        "state": "FL",
+        "postalCode": "32405-4740"
+      },
+      {
+        "line": [
+          "810 Bestgate Rd Suite 220"
+        ],
+        "city": "ANNAPOLIS",
+        "state": "MD",
+        "postalCode": "21401-3033"
       }
     ],
     "extension": [

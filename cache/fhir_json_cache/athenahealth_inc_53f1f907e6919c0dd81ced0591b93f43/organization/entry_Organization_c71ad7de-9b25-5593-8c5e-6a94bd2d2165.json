@@ -14,23 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477888907"
+        "value": "1740515279"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1740515279"
+        "value": "1477888907"
       }
     ],
     "address": [
-      {
-        "line": [
-          "211 CRAWFORD MEMORIAL DRIVE",
-          "E MAIN AND 20TH STREETS"
-        ],
-        "city": "VAN BUREN",
-        "state": "AR",
-        "postalCode": "72956-5321"
-      },
       {
         "line": [
           "E Main and 20th Streets"
@@ -42,6 +33,15 @@
       {
         "line": [
           "E Main and 20th"
+        ],
+        "city": "VAN BUREN",
+        "state": "AR",
+        "postalCode": "72956-5321"
+      },
+      {
+        "line": [
+          "211 CRAWFORD MEMORIAL DRIVE",
+          "E MAIN AND 20TH STREETS"
         ],
         "city": "VAN BUREN",
         "state": "AR",

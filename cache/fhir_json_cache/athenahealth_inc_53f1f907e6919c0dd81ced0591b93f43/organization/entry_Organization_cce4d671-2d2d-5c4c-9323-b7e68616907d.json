@@ -18,15 +18,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1205137536"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1871553073"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1023204062"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205137536"
       }
     ],
     "address": [
@@ -37,22 +37,6 @@
         "city": "SPRINGDALE",
         "state": "AR",
         "postalCode": "72764-9142"
-      },
-      {
-        "line": [
-          "2000 S 42nd St., Suite 100"
-        ],
-        "city": "ROGERS",
-        "state": "AR",
-        "postalCode": "72758-2001"
-      },
-      {
-        "line": [
-          "2000 S. 42nd Street"
-        ],
-        "city": "ROGERS",
-        "state": "AR",
-        "postalCode": "72758-2001"
       },
       {
         "line": [
@@ -69,6 +53,22 @@
         "city": "BENTONVILLE",
         "state": "AR",
         "postalCode": "72713-9256"
+      },
+      {
+        "line": [
+          "2000 S 42nd St., Suite 100"
+        ],
+        "city": "ROGERS",
+        "state": "AR",
+        "postalCode": "72758-2001"
+      },
+      {
+        "line": [
+          "2000 S. 42nd Street"
+        ],
+        "city": "ROGERS",
+        "state": "AR",
+        "postalCode": "72758-2001"
       }
     ],
     "extension": [

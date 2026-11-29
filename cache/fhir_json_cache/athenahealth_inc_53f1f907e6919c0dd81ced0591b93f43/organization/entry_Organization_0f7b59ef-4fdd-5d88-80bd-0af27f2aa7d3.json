@@ -22,38 +22,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104367630"
+        "value": "1902347438"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902347438"
+        "value": "1104367630"
       }
     ],
     "address": [
       {
         "line": [
-          "77 Warren Street",
-          "5th Floor"
+          "400 NORTH BEACON ST"
         ],
-        "city": "BRIGHTON",
+        "city": "WATERTOWN",
         "state": "MA",
-        "postalCode": "02135-3601"
-      },
-      {
-        "line": [
-          "13840 US HWY 1"
-        ],
-        "city": "SEBASTIAN",
-        "state": "FL",
-        "postalCode": "32958-3296"
-      },
-      {
-        "line": [
-          "3745 11TH CIR STE 105"
-        ],
-        "city": "VERO BEACH",
-        "state": "FL",
-        "postalCode": "32960-4838"
+        "postalCode": "02472-5788"
       },
       {
         "line": [
@@ -65,6 +48,23 @@
       },
       {
         "line": [
+          "77 Warren Street",
+          "5th Floor"
+        ],
+        "city": "BRIGHTON",
+        "state": "MA",
+        "postalCode": "02135-3601"
+      },
+      {
+        "line": [
+          "3745 11TH CIR STE 105"
+        ],
+        "city": "VERO BEACH",
+        "state": "FL",
+        "postalCode": "32960-4838"
+      },
+      {
+        "line": [
           "7765 144th Street, Suite 6"
         ],
         "city": "SEBASTIAN",
@@ -73,11 +73,11 @@
       },
       {
         "line": [
-          "77 Warren Street"
+          "13840 US HWY 1"
         ],
-        "city": "BRIGHTON",
-        "state": "MA",
-        "postalCode": "02135-3601"
+        "city": "SEBASTIAN",
+        "state": "FL",
+        "postalCode": "32958-3296"
       },
       {
         "line": [
@@ -89,11 +89,11 @@
       },
       {
         "line": [
-          "400 NORTH BEACON ST"
+          "77 Warren Street"
         ],
-        "city": "WATERTOWN",
+        "city": "BRIGHTON",
         "state": "MA",
-        "postalCode": "02472-5788"
+        "postalCode": "02135-3601"
       }
     ],
     "extension": [

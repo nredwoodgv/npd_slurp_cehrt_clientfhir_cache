@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124100961"
+        "value": "1346322187"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346322187"
+        "value": "1124100961"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2907 MCINTIRE DR SUITE C"
-        ],
-        "city": "BLOOMINGTON",
-        "state": "IN",
-        "postalCode": "47403-4224"
-      },
       {
         "line": [
           "2400 NORTHPARK DR"
@@ -37,6 +29,14 @@
         "city": "COLUMBUS",
         "state": "IN",
         "postalCode": "47203-4467"
+      },
+      {
+        "line": [
+          "2907 MCINTIRE DR SUITE C"
+        ],
+        "city": "BLOOMINGTON",
+        "state": "IN",
+        "postalCode": "47403-4224"
       },
       {
         "line": [

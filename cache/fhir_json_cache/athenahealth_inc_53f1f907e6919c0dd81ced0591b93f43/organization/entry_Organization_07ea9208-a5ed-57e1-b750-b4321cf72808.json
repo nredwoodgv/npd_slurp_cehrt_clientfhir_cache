@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457782898"
+        "value": "1245633528"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073944419"
+        "value": "1457782898"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1245633528"
+        "value": "1073944419"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,14 +38,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "1602 SKIPWITH ROAD"
-        ],
-        "city": "HENRICO",
-        "state": "VA",
-        "postalCode": "23229-5205"
-      },
       {
         "line": [
           "7101 JAHNKE ROAD"
@@ -56,11 +48,19 @@
       },
       {
         "line": [
-          "1401 JOHNSTON-WILLIS DRIVE"
+          "2621 GROVE AVENUE"
         ],
         "city": "RICHMOND",
         "state": "VA",
-        "postalCode": "23235-4730"
+        "postalCode": "23220-4308"
+      },
+      {
+        "line": [
+          "1602 SKIPWITH ROAD"
+        ],
+        "city": "HENRICO",
+        "state": "VA",
+        "postalCode": "23229-5205"
       },
       {
         "line": [
@@ -69,6 +69,14 @@
         "city": "HENRICO",
         "state": "VA",
         "postalCode": "23294-4301"
+      },
+      {
+        "line": [
+          "1401 JOHNSTON-WILLIS DRIVE"
+        ],
+        "city": "RICHMOND",
+        "state": "VA",
+        "postalCode": "23235-4730"
       },
       {
         "line": [
@@ -85,14 +93,6 @@
         "city": "HOPEWELL",
         "state": "VA",
         "postalCode": "23860-2937"
-      },
-      {
-        "line": [
-          "2621 GROVE AVENUE"
-        ],
-        "city": "RICHMOND",
-        "state": "VA",
-        "postalCode": "23220-4308"
       }
     ],
     "extension": [

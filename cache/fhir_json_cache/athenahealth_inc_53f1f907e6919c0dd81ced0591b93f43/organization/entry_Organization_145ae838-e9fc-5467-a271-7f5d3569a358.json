@@ -14,15 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669421277"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1063422137"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164934295"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,88 +22,37 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1629580758"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164934295"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1336665991"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629580758"
+        "value": "1669421277"
       }
     ],
     "address": [
       {
         "line": [
-          "2222 W. Lexington Ave"
+          "5215 Holy Cross Parkway"
+        ],
+        "city": "MISHAWAKA",
+        "state": "IN",
+        "postalCode": "46545-1469"
+      },
+      {
+        "line": [
+          "5218 BECK DR STE 10"
         ],
         "city": "ELKHART",
         "state": "IN",
-        "postalCode": "46514-1420"
-      },
-      {
-        "line": [
-          "900 I Street"
-        ],
-        "city": "LA PORTE",
-        "state": "IN",
-        "postalCode": "46350-5533"
-      },
-      {
-        "line": [
-          "1915 Lake"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-9366"
-      },
-      {
-        "line": [
-          "53990 Carmichael Drive",
-          "STE 100"
-        ],
-        "city": "SOUTH BEND",
-        "state": "IN",
-        "postalCode": "46635-1585"
-      },
-      {
-        "line": [
-          "53990 Carmichael Drive",
-          "Suite 100"
-        ],
-        "city": "SOUTH BEND",
-        "state": "IN",
-        "postalCode": "46635-1585"
-      },
-      {
-        "line": [
-          "615 N. Michigan Street"
-        ],
-        "city": "SOUTH BEND",
-        "state": "IN",
-        "postalCode": "46601-1033"
-      },
-      {
-        "line": [
-          "53880 Carmichael Drive"
-        ],
-        "city": "SOUTH BEND",
-        "state": "IN",
-        "postalCode": "46635-1567"
-      },
-      {
-        "line": [
-          "1020 High Road"
-        ],
-        "city": "BREMEN",
-        "state": "IN",
-        "postalCode": "46506-0008"
-      },
-      {
-        "line": [
-          "2349 Lake Ave",
-          "Suite 201"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-7830"
+        "postalCode": "46516-9132"
       },
       {
         "line": [
@@ -123,11 +64,150 @@
       },
       {
         "line": [
-          "230 E Day Road"
+          "303 S. Nappanee St."
+        ],
+        "city": "ELKHART",
+        "state": "IN",
+        "postalCode": "46514-2066"
+      },
+      {
+        "line": [
+          "BLOCK"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46601-1033"
+      },
+      {
+        "line": [
+          "60160 Bodnar Blvd"
         ],
         "city": "MISHAWAKA",
         "state": "IN",
-        "postalCode": "46545-3408"
+        "postalCode": "46544-9214"
+      },
+      {
+        "line": [
+          "53880 CARMICHAEL DR"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46635-1567"
+      },
+      {
+        "line": [
+          "615 N. Michigan"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46601-1033"
+      },
+      {
+        "line": [
+          "SURGERY TEPLATE"
+        ],
+        "city": "MISHAWAKA",
+        "state": "IN",
+        "postalCode": "46545-1969"
+      },
+      {
+        "line": [
+          "900 I Street"
+        ],
+        "city": "LA PORTE",
+        "state": "IN",
+        "postalCode": "46350-5533"
+      },
+      {
+        "line": [
+          "611 E. Douglas Rd",
+          "Suite 128"
+        ],
+        "city": "MISHAWAKA",
+        "state": "IN",
+        "postalCode": "46545-1464"
+      },
+      {
+        "line": [
+          "53880 Carmichael Drive"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46635-1567"
+      },
+      {
+        "line": [
+          "1915 Lake Ave"
+        ],
+        "city": "PLYMOUTH",
+        "state": "IN",
+        "postalCode": "46563-9366"
+      },
+      {
+        "line": [
+          "60160 Bodnard Blvd"
+        ],
+        "city": "MISHAWAKA",
+        "state": "IN",
+        "postalCode": "46544-9214"
+      },
+      {
+        "line": [
+          "303 S NAPPANEE ST",
+          "STE F"
+        ],
+        "city": "ELKHART",
+        "state": "IN",
+        "postalCode": "46514-2066"
+      },
+      {
+        "line": [
+          "2222 West Lexington Ave"
+        ],
+        "city": "ELKHART",
+        "state": "IN",
+        "postalCode": "46514-1420"
+      },
+      {
+        "line": [
+          "60205 Bodnar Boulevard"
+        ],
+        "city": "MISHAWAKA",
+        "state": "IN",
+        "postalCode": "46544-9338"
+      },
+      {
+        "line": [
+          "600 East Boulevard"
+        ],
+        "city": "ELKHART",
+        "state": "IN",
+        "postalCode": "46514-1329"
+      },
+      {
+        "line": [
+          "SCHEDULE TEMPLATE"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46601-1033"
+      },
+      {
+        "line": [
+          "2349 LAKE AVE STE 201"
+        ],
+        "city": "PLYMOUTH",
+        "state": "IN",
+        "postalCode": "46563-7837"
+      },
+      {
+        "line": [
+          "53990 Carmichael Drive",
+          "STE 100"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46635-1585"
       },
       {
         "line": [
@@ -147,52 +227,44 @@
       },
       {
         "line": [
-          "53880 Carmichael Drive"
+          "1020 High Road"
         ],
-        "city": "SOUTH BEND",
+        "city": "BREMEN",
         "state": "IN",
-        "postalCode": "46615-1567"
+        "postalCode": "46506-0008"
       },
       {
         "line": [
-          "60160 Bodnar Blvd"
+          "335 Florence Avenue"
         ],
-        "city": "MISHAWAKA",
+        "city": "GRANGER",
         "state": "IN",
-        "postalCode": "46544-9214"
+        "postalCode": "46530-8049"
       },
       {
         "line": [
-          "600 East Boulevard"
-        ],
-        "city": "ELKHART",
-        "state": "IN",
-        "postalCode": "46514-1329"
-      },
-      {
-        "line": [
-          "611 E. Douglas Rd",
-          "Suite 128"
-        ],
-        "city": "MISHAWAKA",
-        "state": "IN",
-        "postalCode": "46545-1464"
-      },
-      {
-        "line": [
-          "1915 Lake Ave"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-9366"
-      },
-      {
-        "line": [
-          "5215 Holy Cross Parkway"
+          "SCHEDULE TEMPLATE"
         ],
         "city": "MISHAWAKA",
         "state": "IN",
         "postalCode": "46545-1469"
+      },
+      {
+        "line": [
+          "2222 W. Lexington Ave"
+        ],
+        "city": "ELKHART",
+        "state": "IN",
+        "postalCode": "46514-1420"
+      },
+      {
+        "line": [
+          "2349 Lake Ave",
+          "Suite 201"
+        ],
+        "city": "PLYMOUTH",
+        "state": "IN",
+        "postalCode": "46563-7830"
       },
       {
         "line": [
@@ -204,43 +276,19 @@
       },
       {
         "line": [
-          "53880 CARMICHAEL DR"
+          "615 N. Michigan Street"
         ],
         "city": "SOUTH BEND",
         "state": "IN",
-        "postalCode": "46635-1567"
+        "postalCode": "46601-1033"
       },
       {
         "line": [
-          "303 S. Nappanee St."
-        ],
-        "city": "ELKHART",
-        "state": "IN",
-        "postalCode": "46514-2066"
-      },
-      {
-        "line": [
-          "2349 LAKE AVE STE 201"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-7837"
-      },
-      {
-        "line": [
-          "5218 BECK DR STE 10"
-        ],
-        "city": "ELKHART",
-        "state": "IN",
-        "postalCode": "46516-9132"
-      },
-      {
-        "line": [
-          "SCHEDULE TEMPLATE"
+          "230 E Day Road"
         ],
         "city": "MISHAWAKA",
         "state": "IN",
-        "postalCode": "46545-1469"
+        "postalCode": "46545-3408"
       },
       {
         "line": [
@@ -261,31 +309,6 @@
       },
       {
         "line": [
-          "60205 Bodnar Boulevard"
-        ],
-        "city": "MISHAWAKA",
-        "state": "IN",
-        "postalCode": "46544-9338"
-      },
-      {
-        "line": [
-          "BLOCK"
-        ],
-        "city": "SOUTH BEND",
-        "state": "IN",
-        "postalCode": "46601-1033"
-      },
-      {
-        "line": [
-          "303 S NAPPANEE ST",
-          "STE F"
-        ],
-        "city": "ELKHART",
-        "state": "IN",
-        "postalCode": "46514-2066"
-      },
-      {
-        "line": [
           "100 West Navarre Street"
         ],
         "city": "SOUTH BEND",
@@ -294,11 +317,12 @@
       },
       {
         "line": [
-          "SCHEDULE TEMPLATE"
+          "53990 Carmichael Drive",
+          "Suite 100"
         ],
         "city": "SOUTH BEND",
         "state": "IN",
-        "postalCode": "46601-1033"
+        "postalCode": "46635-1585"
       },
       {
         "line": [
@@ -311,43 +335,19 @@
       },
       {
         "line": [
-          "SURGERY TEPLATE"
+          "1915 Lake"
         ],
-        "city": "MISHAWAKA",
+        "city": "PLYMOUTH",
         "state": "IN",
-        "postalCode": "46545-1969"
+        "postalCode": "46563-9366"
       },
       {
         "line": [
-          "60160 Bodnard Blvd"
-        ],
-        "city": "MISHAWAKA",
-        "state": "IN",
-        "postalCode": "46544-9214"
-      },
-      {
-        "line": [
-          "615 N. Michigan"
+          "53880 Carmichael Drive"
         ],
         "city": "SOUTH BEND",
         "state": "IN",
-        "postalCode": "46601-1033"
-      },
-      {
-        "line": [
-          "335 Florence Avenue"
-        ],
-        "city": "GRANGER",
-        "state": "IN",
-        "postalCode": "46530-8049"
-      },
-      {
-        "line": [
-          "2222 West Lexington Ave"
-        ],
-        "city": "ELKHART",
-        "state": "IN",
-        "postalCode": "46514-1420"
+        "postalCode": "46615-1567"
       }
     ],
     "extension": [

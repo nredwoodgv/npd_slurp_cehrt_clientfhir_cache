@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1851037162"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1821391442"
       },
       {
@@ -22,18 +26,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295655587"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851037162"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1285511170"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1295655587"
       }
     ],
     "address": [
+      {
+        "line": [
+          "431 MASON PARK BLVD STE C"
+        ],
+        "city": "KATY",
+        "state": "TX",
+        "postalCode": "77450-6234"
+      },
       {
         "line": [
           "6319 S Fairview"
@@ -44,28 +52,19 @@
       },
       {
         "line": [
+          "1880 N STONEBRIDGE DR"
+        ],
+        "city": "MCKINNEY",
+        "state": "TX",
+        "postalCode": "75071-7438"
+      },
+      {
+        "line": [
           "4615 UNIVERSITY DR"
         ],
         "city": "DURHAM",
         "state": "NC",
         "postalCode": "27707-3458"
-      },
-      {
-        "line": [
-          "885 GOLD HILL RD"
-        ],
-        "city": "FORT MILL",
-        "state": "SC",
-        "postalCode": "29708-7946"
-      },
-      {
-        "line": [
-          "233 S 13TH ST",
-          "STE 1100"
-        ],
-        "city": "LINCOLN",
-        "state": "NE",
-        "postalCode": "68508-2003"
       },
       {
         "line": [
@@ -78,11 +77,19 @@
       },
       {
         "line": [
-          "431 MASON PARK BLVD STE C"
+          "233 S 13TH ST"
         ],
-        "city": "KATY",
-        "state": "TX",
-        "postalCode": "77450-6234"
+        "city": "LINCOLN",
+        "state": "NE",
+        "postalCode": "68508-2003"
+      },
+      {
+        "line": [
+          "885 GOLD HILL RD"
+        ],
+        "city": "FORT MILL",
+        "state": "SC",
+        "postalCode": "29708-7946"
       },
       {
         "line": [
@@ -94,11 +101,12 @@
       },
       {
         "line": [
-          "1233 N MAYFAIR RD"
+          "233 S 13TH ST",
+          "STE 1100"
         ],
-        "city": "MILWAUKEE",
-        "state": "WI",
-        "postalCode": "53226-3255"
+        "city": "LINCOLN",
+        "state": "NE",
+        "postalCode": "68508-2003"
       },
       {
         "line": [
@@ -111,19 +119,11 @@
       },
       {
         "line": [
-          "233 S 13TH ST"
+          "1233 N MAYFAIR RD"
         ],
-        "city": "LINCOLN",
-        "state": "NE",
-        "postalCode": "68508-2003"
-      },
-      {
-        "line": [
-          "1880 N STONEBRIDGE DR"
-        ],
-        "city": "MCKINNEY",
-        "state": "TX",
-        "postalCode": "75071-7438"
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "postalCode": "53226-3255"
       }
     ],
     "extension": [

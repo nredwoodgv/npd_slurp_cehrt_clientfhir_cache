@@ -286,6 +286,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1467430447"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1922079094"
       },
       {
@@ -331,10 +335,6 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1558807859"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1467430447"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -3338,6 +3338,17 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "12 East 86th Street"
+        ],
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10028",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "1050 Clove Road"
         ],
         "city": "Staten Island",
@@ -4723,17 +4734,6 @@
         "city": "Bronx",
         "state": "NY",
         "postalCode": "10469",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "12 East 86th Street"
-        ],
-        "city": "New York",
-        "state": "NY",
-        "postalCode": "10028",
         "country": "USA"
       },
       {

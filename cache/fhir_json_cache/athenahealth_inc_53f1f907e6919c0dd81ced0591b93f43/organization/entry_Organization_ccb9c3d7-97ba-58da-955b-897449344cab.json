@@ -14,63 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558344978"
+        "value": "1417987124"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417987124"
+        "value": "1558344978"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3625 UNIVERSITY BLVD S"
-        ],
-        "city": "JACKSONVILLE",
-        "state": "FL",
-        "postalCode": "32216-4207"
-      },
-      {
-        "line": [
-          "2 Shircliff Way, Suite 400"
-        ],
-        "city": "JACKSONVILLE",
-        "state": "FL",
-        "postalCode": "32204-4765"
-      },
-      {
-        "line": [
-          "390 EH COURT"
-        ],
-        "city": "BRUNSWICK",
-        "state": "GA",
-        "postalCode": "31520-2198"
-      },
-      {
-        "line": [
-          "1324 KING ST",
-          "SUITE 200"
-        ],
-        "city": "JACKSONVILLE",
-        "state": "FL",
-        "postalCode": "32204-4735"
-      },
-      {
-        "line": [
-          "232 PONTE VEDRA PARK DR"
-        ],
-        "city": "PONTE VEDRA BEACH",
-        "state": "FL",
-        "postalCode": "32082-6600"
-      },
-      {
-        "line": [
-          "1127 16TH AVE S"
-        ],
-        "city": "JACKSONVILLE BEACH",
-        "state": "FL",
-        "postalCode": "32250-3213"
-      },
       {
         "line": [
           "159 N 3RD ST"
@@ -78,6 +29,14 @@
         "city": "MACCLENNY",
         "state": "FL",
         "postalCode": "32063-2103"
+      },
+      {
+        "line": [
+          "2561 OAK ST"
+        ],
+        "city": "JACKSONVILLE",
+        "state": "FL",
+        "postalCode": "32204-4559"
       },
       {
         "line": [
@@ -106,6 +65,14 @@
       },
       {
         "line": [
+          "3625 UNIVERSITY BLVD S"
+        ],
+        "city": "JACKSONVILLE",
+        "state": "FL",
+        "postalCode": "32216-4207"
+      },
+      {
+        "line": [
           "2035 PROFESSIONAL CENTER DR",
           "SUITE C"
         ],
@@ -115,11 +82,44 @@
       },
       {
         "line": [
-          "2561 OAK ST"
+          "232 PONTE VEDRA PARK DR"
+        ],
+        "city": "PONTE VEDRA BEACH",
+        "state": "FL",
+        "postalCode": "32082-6600"
+      },
+      {
+        "line": [
+          "1127 16TH AVE S"
+        ],
+        "city": "JACKSONVILLE BEACH",
+        "state": "FL",
+        "postalCode": "32250-3213"
+      },
+      {
+        "line": [
+          "2 Shircliff Way, Suite 400"
         ],
         "city": "JACKSONVILLE",
         "state": "FL",
-        "postalCode": "32204-4559"
+        "postalCode": "32204-4765"
+      },
+      {
+        "line": [
+          "1324 KING ST",
+          "SUITE 200"
+        ],
+        "city": "JACKSONVILLE",
+        "state": "FL",
+        "postalCode": "32204-4735"
+      },
+      {
+        "line": [
+          "390 EH COURT"
+        ],
+        "city": "BRUNSWICK",
+        "state": "GA",
+        "postalCode": "31520-2198"
       }
     ],
     "extension": [

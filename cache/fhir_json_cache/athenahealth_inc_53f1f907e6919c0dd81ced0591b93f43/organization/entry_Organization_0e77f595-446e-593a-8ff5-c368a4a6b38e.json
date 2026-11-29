@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578580346"
+        "value": "1366469132"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790889194"
+        "value": "1578580346"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,13 +34,13 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366469132"
+        "value": "1790889194"
       }
     ],
     "address": [
       {
         "line": [
-          "200 E FAIRMAN AVE"
+          "200 E Fairman Ave"
         ],
         "city": "WATSEKA",
         "state": "IL",
@@ -56,23 +56,7 @@
       },
       {
         "line": [
-          "200 E Fairman Ave"
-        ],
-        "city": "WATSEKA",
-        "state": "IL",
-        "postalCode": "60970-1644"
-      },
-      {
-        "line": [
-          "701 E ORANGE"
-        ],
-        "city": "HOOPESTON",
-        "state": "IL",
-        "postalCode": "60942-1820"
-      },
-      {
-        "line": [
-          "200 FAIRMAN AVE"
+          "200 E FAIRMAN AVE"
         ],
         "city": "WATSEKA",
         "state": "IL",
@@ -88,11 +72,27 @@
       },
       {
         "line": [
+          "701 E ORANGE"
+        ],
+        "city": "HOOPESTON",
+        "state": "IL",
+        "postalCode": "60942-1820"
+      },
+      {
+        "line": [
           "200 LAIRD LANE"
         ],
         "city": "WATSEKA",
         "state": "IL",
         "postalCode": "60970-7568"
+      },
+      {
+        "line": [
+          "701 E ORANGE ST"
+        ],
+        "city": "HOOPESTON",
+        "state": "IL",
+        "postalCode": "60942-1801"
       },
       {
         "line": [
@@ -105,6 +105,14 @@
       {
         "line": [
           "200 Fairman"
+        ],
+        "city": "WATSEKA",
+        "state": "IL",
+        "postalCode": "60970-1644"
+      },
+      {
+        "line": [
+          "200 FAIRMAN AVE"
         ],
         "city": "WATSEKA",
         "state": "IL",
@@ -125,14 +133,6 @@
         "city": "WATSEKA",
         "state": "IL",
         "postalCode": "60970-1644"
-      },
-      {
-        "line": [
-          "701 E ORANGE ST"
-        ],
-        "city": "HOOPESTON",
-        "state": "IL",
-        "postalCode": "60942-1801"
       }
     ],
     "extension": [

@@ -14,22 +14,79 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1467850743"
+        "value": "1871265694"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871265694"
+        "value": "1467850743"
       }
     ],
     "address": [
       {
         "line": [
-          "5646 Read Blvd.",
+          "1101 MEDICAL CENTER BLVD"
+        ],
+        "city": "MARRERO",
+        "state": "LA",
+        "postalCode": "70072-3147"
+      },
+      {
+        "line": [
+          "5646 Read Blvd., Suite 550",
           "Suite 380"
         ],
         "city": "NEW ORLEANS",
         "state": "LA",
+        "postalCode": "70127-7824"
+      },
+      {
+        "line": [
+          "5646 READ BLVD",
+          "STE 380"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
         "postalCode": "70127-3148"
+      },
+      {
+        "line": [
+          "3801 BIENVILLE ST"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70119-5251"
+      },
+      {
+        "line": [
+          "1514 JEFFERSON HWY"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70121-2429"
+      },
+      {
+        "line": [
+          "3525 PRYTANIA ST"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70115-3500"
+      },
+      {
+        "line": [
+          "535 C0MMERCE ST"
+        ],
+        "city": "GRETNA",
+        "state": "LA",
+        "postalCode": "70056-7316"
+      },
+      {
+        "line": [
+          "306 W JUDGE PEREZ DR"
+        ],
+        "city": "CHALMETTE",
+        "state": "LA",
+        "postalCode": "70043-4904"
       },
       {
         "line": [
@@ -41,11 +98,20 @@
       },
       {
         "line": [
-          "6900 CHEF MENTEUR HWY"
+          "1400 LINDBERG DR"
+        ],
+        "city": "SLIDELL",
+        "state": "LA",
+        "postalCode": "70458-8056"
+      },
+      {
+        "line": [
+          "5646 Read Boulevard",
+          "Suite 380"
         ],
         "city": "NEW ORLEANS",
         "state": "LA",
-        "postalCode": "70126-5216"
+        "postalCode": "70127-3148"
       },
       {
         "line": [
@@ -54,6 +120,22 @@
         "city": "NEW ORLEANS",
         "state": "LA",
         "postalCode": "70128-1751"
+      },
+      {
+        "line": [
+          "6900 CHEF MENTEUR HWY"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70126-5216"
+      },
+      {
+        "line": [
+          "3801 Bienville Ave"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70119-5251"
       },
       {
         "line": [
@@ -70,95 +152,6 @@
         "city": "NEW ORLEANS",
         "state": "LA",
         "postalCode": "70115-3718"
-      },
-      {
-        "line": [
-          "5646 READ BLVD STE 380"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70127-3148"
-      },
-      {
-        "line": [
-          "1444 LINDBERG DR STE 150"
-        ],
-        "city": "SLIDELL",
-        "state": "LA",
-        "postalCode": "70458-8056"
-      },
-      {
-        "line": [
-          "4021 Cadillac st"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70122-1116"
-      },
-      {
-        "line": [
-          "4023 BEHRMAN PL"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70114-0932"
-      },
-      {
-        "line": [
-          "1400 LINDBERG DR"
-        ],
-        "city": "SLIDELL",
-        "state": "LA",
-        "postalCode": "70458-8056"
-      },
-      {
-        "line": [
-          "306 W JUDGE PEREZ DR"
-        ],
-        "city": "CHALMETTE",
-        "state": "LA",
-        "postalCode": "70043-4904"
-      },
-      {
-        "line": [
-          "3801 Bienville Ave"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70119-5251"
-      },
-      {
-        "line": [
-          "3801 BIENVILLE ST."
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70119-5251"
-      },
-      {
-        "line": [
-          "5620 Read Blvd.",
-          "6th floor"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70127-7824"
-      },
-      {
-        "line": [
-          "3525 PRYTANIA ST"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70115-3500"
-      },
-      {
-        "line": [
-          "5626 Read Blvd"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70127-7824"
       },
       {
         "line": [
@@ -179,8 +172,15 @@
       },
       {
         "line": [
-          "4023 Behrman Place",
-          "Suite M1"
+          "6900 Chef Menteur Hwy"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70126-5216"
+      },
+      {
+        "line": [
+          "4023 BEHRMAN PL"
         ],
         "city": "NEW ORLEANS",
         "state": "LA",
@@ -197,94 +197,11 @@
       },
       {
         "line": [
-          "1101 MEDICAL CENTER BLVD"
-        ],
-        "city": "MARRERO",
-        "state": "LA",
-        "postalCode": "70072-3147"
-      },
-      {
-        "line": [
-          "3801 BIENVILLE ST"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70119-5251"
-      },
-      {
-        "line": [
-          "5646 Read Boulevard",
-          "Suite 380"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70127-3148"
-      },
-      {
-        "line": [
-          "5646 READ BLVD",
-          "Suite 380"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70127-3140"
-      },
-      {
-        "line": [
-          "535 C0MMERCE ST"
-        ],
-        "city": "GRETNA",
-        "state": "LA",
-        "postalCode": "70056-7316"
-      },
-      {
-        "line": [
-          "6900 Chef Menteur Hwy"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70126-5216"
-      },
-      {
-        "line": [
-          "5646 Read Blvd., Suite 550",
-          "Suite 380"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70127-7824"
-      },
-      {
-        "line": [
-          "1514 JEFFERSON HWY"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70121-2429"
-      },
-      {
-        "line": [
           "6600 FRANKLIN AVE STE A5"
         ],
         "city": "NEW ORLEANS",
         "state": "LA",
         "postalCode": "70122-5715"
-      },
-      {
-        "line": [
-          "1100 POYDRAS ST"
-        ],
-        "city": "NEW ORLEANS",
-        "state": "LA",
-        "postalCode": "70163-1101"
-      },
-      {
-        "line": [
-          "1806 LINDBERG DR STE E"
-        ],
-        "city": "SLIDELL",
-        "state": "LA",
-        "postalCode": "70458-8163"
       },
       {
         "line": [
@@ -297,15 +214,83 @@
       },
       {
         "line": [
-          "2430 Paris Road"
+          "1100 POYDRAS ST"
         ],
-        "city": "CHALMETTE",
+        "city": "NEW ORLEANS",
         "state": "LA",
-        "postalCode": "70043-4904"
+        "postalCode": "70163-1101"
+      },
+      {
+        "line": [
+          "5646 READ BLVD",
+          "Suite 380"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70127-3140"
+      },
+      {
+        "line": [
+          "5646 Read Blvd",
+          "SUITE 360"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70127-3148"
+      },
+      {
+        "line": [
+          "5626 Read Blvd"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70127-7824"
+      },
+      {
+        "line": [
+          "4023 Behrman Place",
+          "Suite M1"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70114-0932"
+      },
+      {
+        "line": [
+          "1806 LINDBERG DR STE E"
+        ],
+        "city": "SLIDELL",
+        "state": "LA",
+        "postalCode": "70458-8163"
       },
       {
         "line": [
           "5646 Read Blvd"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70127-3148"
+      },
+      {
+        "line": [
+          "4021 Cadillac st"
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70122-1116"
+      },
+      {
+        "line": [
+          "3801 BIENVILLE ST."
+        ],
+        "city": "NEW ORLEANS",
+        "state": "LA",
+        "postalCode": "70119-5251"
+      },
+      {
+        "line": [
+          "5646 Read Blvd.",
+          "Suite 380"
         ],
         "city": "NEW ORLEANS",
         "state": "LA",
@@ -322,12 +307,28 @@
       },
       {
         "line": [
-          "5646 Read Blvd",
-          "SUITE 360"
+          "2430 Paris Road"
+        ],
+        "city": "CHALMETTE",
+        "state": "LA",
+        "postalCode": "70043-4904"
+      },
+      {
+        "line": [
+          "1444 LINDBERG DR STE 150"
+        ],
+        "city": "SLIDELL",
+        "state": "LA",
+        "postalCode": "70458-8056"
+      },
+      {
+        "line": [
+          "5620 Read Blvd.",
+          "6th floor"
         ],
         "city": "NEW ORLEANS",
         "state": "LA",
-        "postalCode": "70127-3148"
+        "postalCode": "70127-7824"
       }
     ],
     "extension": [

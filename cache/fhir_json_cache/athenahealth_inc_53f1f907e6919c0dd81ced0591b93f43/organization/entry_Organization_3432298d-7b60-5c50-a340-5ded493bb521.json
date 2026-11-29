@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1295397032"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1871801688"
       },
       {
@@ -22,34 +26,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124586938"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1861054744"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295397032"
+        "value": "1124586938"
       }
     ],
     "address": [
-      {
-        "line": [
-          "54 Chickering Dr. Ste A"
-        ],
-        "city": "Brattleboro",
-        "state": "VT",
-        "postalCode": "05301-8805"
-      },
-      {
-        "line": [
-          "4614 Memorial Drive"
-        ],
-        "city": "SAINT JOHNSBURY",
-        "state": "VT",
-        "postalCode": "05819-8780"
-      },
       {
         "line": [
           "655 Main Street",
@@ -61,11 +45,11 @@
       },
       {
         "line": [
-          "214 Main St"
+          "54 Chickering Dr. Ste A"
         ],
-        "city": "VERGENNES",
+        "city": "Brattleboro",
         "state": "VT",
-        "postalCode": "05491-1157"
+        "postalCode": "05301-8805"
       },
       {
         "line": [
@@ -77,11 +61,12 @@
       },
       {
         "line": [
-          "17 Catherine Street"
+          "31 Lower Main Street",
+          "Suite 3"
         ],
-        "city": "SAINT ALBANS",
+        "city": "MORRISVILLE",
         "state": "VT",
-        "postalCode": "05478-2205"
+        "postalCode": "05661-6100"
       },
       {
         "line": [
@@ -93,20 +78,35 @@
       },
       {
         "line": [
+          "17 Catherine Street"
+        ],
+        "city": "SAINT ALBANS",
+        "state": "VT",
+        "postalCode": "05478-2205"
+      },
+      {
+        "line": [
+          "214 Main St"
+        ],
+        "city": "VERGENNES",
+        "state": "VT",
+        "postalCode": "05491-1157"
+      },
+      {
+        "line": [
+          "4614 Memorial Drive"
+        ],
+        "city": "SAINT JOHNSBURY",
+        "state": "VT",
+        "postalCode": "05819-8780"
+      },
+      {
+        "line": [
           "368 River Street"
         ],
         "city": "SPRINGFIELD",
         "state": "VT",
         "postalCode": "05156-2242"
-      },
-      {
-        "line": [
-          "31 Lower Main Street",
-          "Suite 3"
-        ],
-        "city": "MORRISVILLE",
-        "state": "VT",
-        "postalCode": "05661-6100"
       }
     ],
     "extension": [

@@ -14,11 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437584299"
+        "value": "1912084187"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164500088"
+        "value": "1174600332"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437584299"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +30,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164500088"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1659443828"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1083078711"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174600332"
+        "value": "1124554068"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -39,29 +51,9 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1710065735"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659443828"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124554068"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1912084187"
       }
     ],
     "address": [
-      {
-        "line": [
-          "660 S MOUNT JULIET RD STE 211"
-        ],
-        "city": "MOUNT JULIET",
-        "state": "TN",
-        "postalCode": "37122-3973"
-      },
       {
         "line": [
           "115 Willard Hagan Drive",
@@ -70,57 +62,6 @@
         "city": "LEBANON",
         "state": "TN",
         "postalCode": "37090-1234"
-      },
-      {
-        "line": [
-          "555 Hartsville Pike"
-        ],
-        "city": "GALLATIN",
-        "state": "TN",
-        "postalCode": "37066-2400"
-      },
-      {
-        "line": [
-          "394 Harding Place",
-          "Suite 100"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37211-3947"
-      },
-      {
-        "line": [
-          "9160 CAROTHERS PKWY",
-          "STE 100"
-        ],
-        "city": "FRANKLIN",
-        "state": "TN",
-        "postalCode": "37067-6689"
-      },
-      {
-        "line": [
-          "1411 W Baddour Pkwy"
-        ],
-        "city": "LEBANON",
-        "state": "TN",
-        "postalCode": "37087-2513"
-      },
-      {
-        "line": [
-          "5655 Frist Blvd"
-        ],
-        "city": "HERMITAGE",
-        "state": "TN",
-        "postalCode": "37076-2053"
-      },
-      {
-        "line": [
-          "1321 Murfreesboro Rd",
-          "Suite 510"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37217-2655"
       },
       {
         "line": [
@@ -133,11 +74,36 @@
       },
       {
         "line": [
-          "100 COVEY DR STE 103"
+          "3085 SPARTA ST"
+        ],
+        "city": "MCMINNVILLE",
+        "state": "TN",
+        "postalCode": "37110-1364"
+      },
+      {
+        "line": [
+          "9160 CAROTHERS PKWY",
+          "STE 100"
         ],
         "city": "FRANKLIN",
         "state": "TN",
-        "postalCode": "37067-5603"
+        "postalCode": "37067-6689"
+      },
+      {
+        "line": [
+          "555 Hartsville Pike"
+        ],
+        "city": "GALLATIN",
+        "state": "TN",
+        "postalCode": "37066-2400"
+      },
+      {
+        "line": [
+          "1411 W Baddour Pkwy"
+        ],
+        "city": "LEBANON",
+        "state": "TN",
+        "postalCode": "37087-2513"
       },
       {
         "line": [
@@ -150,20 +116,53 @@
       },
       {
         "line": [
-          "Perimeter Medical Center - Antioch",
-          "3320 PERIMETER HILL DR"
+          "1001 HEALTH PARK DR",
+          "STE 101"
         ],
-        "city": "NASHVILLE",
+        "city": "BRENTWOOD",
         "state": "TN",
-        "postalCode": "37211-4123"
+        "postalCode": "37027-5804"
       },
       {
         "line": [
-          "3085 SPARTA ST"
+          "6262 Veterans Pkwy"
         ],
-        "city": "MCMINNVILLE",
+        "city": "COLUMBUS",
+        "state": "GA",
+        "postalCode": "31909-3540"
+      },
+      {
+        "line": [
+          "5655 Frist Blvd"
+        ],
+        "city": "HERMITAGE",
         "state": "TN",
-        "postalCode": "37110-1364"
+        "postalCode": "37076-2053"
+      },
+      {
+        "line": [
+          "100 COVEY DR STE 103"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postalCode": "37067-5603"
+      },
+      {
+        "line": [
+          "394 Harding Place",
+          "Suite 100"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37211-3947"
+      },
+      {
+        "line": [
+          "660 S MOUNT JULIET RD STE 211"
+        ],
+        "city": "MOUNT JULIET",
+        "state": "TN",
+        "postalCode": "37122-3973"
       },
       {
         "line": [
@@ -176,20 +175,21 @@
       },
       {
         "line": [
-          "6262 Veterans Pkwy"
+          "Perimeter Medical Center - Antioch",
+          "3320 PERIMETER HILL DR"
         ],
-        "city": "COLUMBUS",
-        "state": "GA",
-        "postalCode": "31909-3540"
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37211-4123"
       },
       {
         "line": [
-          "1001 HEALTH PARK DR",
-          "STE 101"
+          "1321 Murfreesboro Rd",
+          "Suite 510"
         ],
-        "city": "BRENTWOOD",
+        "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37027-5804"
+        "postalCode": "37217-2655"
       }
     ],
     "extension": [

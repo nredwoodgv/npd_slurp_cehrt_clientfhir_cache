@@ -22,15 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497095681"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1639366685"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1477724995"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497095681"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,19 +40,19 @@
     "address": [
       {
         "line": [
-          "6615 SAINT PHILLIP ST"
-        ],
-        "city": "MANSURA",
-        "state": "LA",
-        "postalCode": "71350-0900"
-      },
-      {
-        "line": [
           "6615 St Phillip Street"
         ],
         "city": "MANSURA",
         "state": "LA",
         "postalCode": "71350-4451"
+      },
+      {
+        "line": [
+          "6615 SAINT PHILLIP ST"
+        ],
+        "city": "MANSURA",
+        "state": "LA",
+        "postalCode": "71350-0900"
       }
     ],
     "extension": [

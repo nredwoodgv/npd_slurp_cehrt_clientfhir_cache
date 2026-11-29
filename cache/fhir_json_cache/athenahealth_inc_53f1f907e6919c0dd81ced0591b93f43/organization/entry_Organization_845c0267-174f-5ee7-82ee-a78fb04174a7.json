@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821349317"
+        "value": "1629398219"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629398219"
+        "value": "1821349317"
       }
     ],
     "address": [
@@ -32,11 +32,12 @@
       },
       {
         "line": [
-          "29 CRAFTS ST STE 400"
+          "1 PEARL ST",
+          "STE 1500"
         ],
-        "city": "NEWTON",
+        "city": "BROCKTON",
         "state": "MA",
-        "postalCode": "02458-1393"
+        "postalCode": "02301-2872"
       },
       {
         "line": [
@@ -48,20 +49,19 @@
       },
       {
         "line": [
+          "29 CRAFTS ST STE 400"
+        ],
+        "city": "NEWTON",
+        "state": "MA",
+        "postalCode": "02458-1393"
+      },
+      {
+        "line": [
           "2110 DORCHESTER AVENUE SUITE 203"
         ],
         "city": "DORCHESTER CENTER",
         "state": "MA",
         "postalCode": "02124-5628"
-      },
-      {
-        "line": [
-          "1 PEARL ST",
-          "STE 1500"
-        ],
-        "city": "BROCKTON",
-        "state": "MA",
-        "postalCode": "02301-2872"
       }
     ],
     "extension": [

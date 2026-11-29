@@ -18,7 +18,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316279375"
+        "value": "1144782632"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,15 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174976492"
+        "value": "1962004093"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821176934"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1265071765"
+        "value": "1376884692"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,19 +42,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376884692"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1740368877"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962004093"
+        "value": "1821176934"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1144782632"
+        "value": "1265071765"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1316279375"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174976492"
       }
     ],
     "address": [
@@ -72,11 +72,12 @@
       },
       {
         "line": [
-          "4207 Park Avenue"
+          "1661 Airport Road",
+          "SUITE F"
         ],
         "city": "HOT SPRINGS NATIONAL PARK",
         "state": "AR",
-        "postalCode": "71901-9473"
+        "postalCode": "71913-8184"
       },
       {
         "line": [
@@ -97,20 +98,19 @@
       },
       {
         "line": [
+          "4207 Park Avenue"
+        ],
+        "city": "HOT SPRINGS NATIONAL PARK",
+        "state": "AR",
+        "postalCode": "71901-9473"
+      },
+      {
+        "line": [
           "507 MOUNTAIN VIEW RD"
         ],
         "city": "GLENWOOD",
         "state": "AR",
         "postalCode": "71943-9147"
-      },
-      {
-        "line": [
-          "1661 Airport Road",
-          "SUITE F"
-        ],
-        "city": "HOT SPRINGS NATIONAL PARK",
-        "state": "AR",
-        "postalCode": "71913-8184"
       }
     ],
     "extension": [

@@ -18,6 +18,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1548739170"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1396201000"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073175956"
       },
       {
@@ -26,18 +34,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548739170"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1598225021"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396201000"
       }
     ],
     "address": [
+      {
+        "line": [
+          "167 ACADEMY ST STE B"
+        ],
+        "city": "PRESQUE ISLE",
+        "state": "ME",
+        "postalCode": "04769-3167"
+      },
       {
         "line": [
           "26B Enfield Rd",
@@ -46,6 +54,14 @@
         "city": "LINCOLN",
         "state": "ME",
         "postalCode": "04457-1190"
+      },
+      {
+        "line": [
+          "51 HIGH ST STE 1"
+        ],
+        "city": "DEXTER",
+        "state": "ME",
+        "postalCode": "04930-1326"
       },
       {
         "line": [
@@ -72,22 +88,6 @@
         "city": "BREWER",
         "state": "ME",
         "postalCode": "04412-1543"
-      },
-      {
-        "line": [
-          "51 HIGH ST STE 1"
-        ],
-        "city": "DEXTER",
-        "state": "ME",
-        "postalCode": "04930-1326"
-      },
-      {
-        "line": [
-          "167 ACADEMY ST STE B"
-        ],
-        "city": "PRESQUE ISLE",
-        "state": "ME",
-        "postalCode": "04769-3167"
       }
     ],
     "extension": [

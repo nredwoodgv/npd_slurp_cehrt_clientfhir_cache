@@ -14,6 +14,18 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1487183612"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1477724995"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497095681"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578139705"
       },
       {
@@ -22,25 +34,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477724995"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487183612"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1639366685"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497095681"
       }
     ],
     "address": [
       {
         "line": [
           "457 W WADDIL ST"
+        ],
+        "city": "MARKSVILLE",
+        "state": "LA",
+        "postalCode": "71351-2619"
+      },
+      {
+        "line": [
+          "457 West Wadill Street"
         ],
         "city": "MARKSVILLE",
         "state": "LA",
@@ -56,40 +64,7 @@
       },
       {
         "line": [
-          "1007 SYCAMORE ST"
-        ],
-        "city": "COTTONPORT",
-        "state": "LA",
-        "postalCode": "71327-3403"
-      },
-      {
-        "line": [
-          "457 West Wadill Street"
-        ],
-        "city": "MARKSVILLE",
-        "state": "LA",
-        "postalCode": "71351-2619"
-      },
-      {
-        "line": [
           "1007 SYCAMORE STREET"
-        ],
-        "city": "COTTONPORT",
-        "state": "LA",
-        "postalCode": "71327-3403"
-      },
-      {
-        "line": [
-          "6615 SAINT PHILLIP ST"
-        ],
-        "city": "MANSURA",
-        "state": "LA",
-        "postalCode": "71350-0900"
-      },
-      {
-        "line": [
-          "1007 Sycamore St",
-          "Suite B"
         ],
         "city": "COTTONPORT",
         "state": "LA",
@@ -102,6 +77,31 @@
         "city": "SIMMESPORT",
         "state": "LA",
         "postalCode": "71369-2181"
+      },
+      {
+        "line": [
+          "1007 SYCAMORE ST"
+        ],
+        "city": "COTTONPORT",
+        "state": "LA",
+        "postalCode": "71327-3403"
+      },
+      {
+        "line": [
+          "1007 Sycamore St",
+          "Suite B"
+        ],
+        "city": "COTTONPORT",
+        "state": "LA",
+        "postalCode": "71327-3403"
+      },
+      {
+        "line": [
+          "6615 SAINT PHILLIP ST"
+        ],
+        "city": "MANSURA",
+        "state": "LA",
+        "postalCode": "71350-0900"
       }
     ],
     "extension": [

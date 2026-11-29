@@ -22,15 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629417324"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1033598503"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1023474780"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1629417324"
       }
     ],
     "address": [
@@ -44,19 +44,11 @@
       },
       {
         "line": [
-          "17550 E Main Street"
+          "115 A HIGHWAY 12 W"
         ],
-        "city": "LOUISVILLE",
+        "city": "STARKVILLE",
         "state": "MS",
-        "postalCode": "39339-2772"
-      },
-      {
-        "line": [
-          "177 N Columbus Ave"
-        ],
-        "city": "LOUISVILLE",
-        "state": "MS",
-        "postalCode": "39339-2611"
+        "postalCode": "39759-3760"
       },
       {
         "line": [
@@ -68,11 +60,19 @@
       },
       {
         "line": [
-          "115 A HIGHWAY 12 W"
+          "177 N Columbus Ave"
         ],
-        "city": "STARKVILLE",
+        "city": "LOUISVILLE",
         "state": "MS",
-        "postalCode": "39759-3760"
+        "postalCode": "39339-2611"
+      },
+      {
+        "line": [
+          "17550 E Main Street"
+        ],
+        "city": "LOUISVILLE",
+        "state": "MS",
+        "postalCode": "39339-2772"
       }
     ],
     "extension": [

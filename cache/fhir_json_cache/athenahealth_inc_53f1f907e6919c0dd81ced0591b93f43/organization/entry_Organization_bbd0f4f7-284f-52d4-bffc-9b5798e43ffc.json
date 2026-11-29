@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699365072"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821041617"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639506470"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982352357"
+        "value": "1992994214"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,47 +22,34 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992994214"
+        "value": "1639506470"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1699365072"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1952703373"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1821041617"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982352357"
       }
     ],
     "address": [
       {
         "line": [
-          "1141 N ROAD ST",
-          "STE I"
+          "6261 N La Cholla Blvd",
+          "Suite 277"
         ],
-        "city": "ELIZABETH CITY",
-        "state": "NC",
-        "postalCode": "27909-3354"
-      },
-      {
-        "line": [
-          "60  Franklin St"
-        ],
-        "city": "MORRISTOWN",
-        "state": "NJ",
-        "postalCode": "07960-5306"
-      },
-      {
-        "line": [
-          "200 PERIMETER PARK DR",
-          "SUITE C"
-        ],
-        "city": "MORRISVILLE",
-        "state": "NC",
-        "postalCode": "27560-9714"
-      },
-      {
-        "line": [
-          "1560 Turf Lane"
-        ],
-        "city": "EAST LANSING",
-        "state": "MI",
-        "postalCode": "48823-6392"
+        "city": "TUCSON",
+        "state": "AZ",
+        "postalCode": "85741-3564"
       },
       {
         "line": [
@@ -87,6 +62,40 @@
       },
       {
         "line": [
+          "200 PERIMETER PARK DR",
+          "SUITE C"
+        ],
+        "city": "MORRISVILLE",
+        "state": "NC",
+        "postalCode": "27560-9714"
+      },
+      {
+        "line": [
+          "1141 N ROAD ST",
+          "STE I"
+        ],
+        "city": "ELIZABETH CITY",
+        "state": "NC",
+        "postalCode": "27909-3354"
+      },
+      {
+        "line": [
+          "6100 Harris Parkway"
+        ],
+        "city": "FORT WORTH",
+        "state": "TX",
+        "postalCode": "76132-6109"
+      },
+      {
+        "line": [
+          "60  Franklin St"
+        ],
+        "city": "MORRISTOWN",
+        "state": "NJ",
+        "postalCode": "07960-5306"
+      },
+      {
+        "line": [
           "828 HEALTHY WAY",
           "STE 330"
         ],
@@ -96,20 +105,11 @@
       },
       {
         "line": [
-          "6261 N La Cholla Blvd",
-          "Suite 277"
+          "1560 Turf Lane"
         ],
-        "city": "TUCSON",
-        "state": "AZ",
-        "postalCode": "85741-3564"
-      },
-      {
-        "line": [
-          "6100 Harris Parkway"
-        ],
-        "city": "FORT WORTH",
-        "state": "TX",
-        "postalCode": "76132-6109"
+        "city": "EAST LANSING",
+        "state": "MI",
+        "postalCode": "48823-6392"
       }
     ],
     "extension": [

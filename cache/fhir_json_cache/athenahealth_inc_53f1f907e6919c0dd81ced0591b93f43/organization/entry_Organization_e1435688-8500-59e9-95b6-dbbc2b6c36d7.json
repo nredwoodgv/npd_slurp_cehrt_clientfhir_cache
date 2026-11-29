@@ -14,11 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326067315"
+        "value": "1639108822"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336175462"
+        "value": "1831495613"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326067315"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,19 +30,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598703043"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639108822"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1821196148"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366981805"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,24 +38,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831495613"
+        "value": "1366981805"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598703043"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1336175462"
       }
     ],
     "address": [
       {
         "line": [
-          "260 Midway Medical Park",
-          "Ste 100"
+          "4221 FORT HENRY DRIVE",
+          "Ste 1"
         ],
-        "city": "BRISTOL",
-        "state": "TN",
-        "postalCode": "37620-1602"
-      },
-      {
-        "line": [],
         "city": "KINGSPORT",
         "state": "TN",
-        "postalCode": "37660-5904"
+        "postalCode": "37663-2256"
       },
       {
         "line": [],
@@ -73,20 +67,12 @@
       },
       {
         "line": [
-          "338 COEBURN AVE SW"
+          "260 Midway Medical Park",
+          "Ste 100"
         ],
-        "city": "NORTON",
-        "state": "VA",
-        "postalCode": "24273-2606"
-      },
-      {
-        "line": [
-          "4221 FORT HENRY DRIVE",
-          "Ste 1"
-        ],
-        "city": "KINGSPORT",
+        "city": "BRISTOL",
         "state": "TN",
-        "postalCode": "37663-2256"
+        "postalCode": "37620-1602"
       },
       {
         "line": [
@@ -102,6 +88,20 @@
         "city": "BRISTOL",
         "state": "TN",
         "postalCode": "37620-7429"
+      },
+      {
+        "line": [],
+        "city": "KINGSPORT",
+        "state": "TN",
+        "postalCode": "37660-5904"
+      },
+      {
+        "line": [
+          "338 COEBURN AVE SW"
+        ],
+        "city": "NORTON",
+        "state": "VA",
+        "postalCode": "24273-2606"
       }
     ],
     "extension": [

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649228966"
+        "value": "1013031368"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013031368"
+        "value": "1649228966"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,14 +30,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "1901 TATE SPRINGS ROAD"
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24501-1109"
-      },
       {
         "line": [
           "OAK VASSAR MEDICAL BLDG",
@@ -49,11 +41,20 @@
       },
       {
         "line": [
-          "2010 ATHERHOLT RD"
+          "1901 TATE SPRINGS ROAD"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-1106"
+        "postalCode": "24501-1109"
+      },
+      {
+        "line": [
+          "OAK VASSAR MEDICAL BLDG",
+          "1330 OAKE LANE SUITE 100"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24503-2513"
       },
       {
         "line": [
@@ -65,8 +66,7 @@
       },
       {
         "line": [
-          "OAK VASSAR MEDICAL BLDG",
-          "1330 OAKE LANE SUITE 100"
+          "3300 RIVERMONT AVENUE"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
@@ -82,11 +82,11 @@
       },
       {
         "line": [
-          "3300 RIVERMONT AVENUE"
+          "2010 ATHERHOLT RD"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24503-2513"
+        "postalCode": "24501-1106"
       }
     ],
     "extension": [

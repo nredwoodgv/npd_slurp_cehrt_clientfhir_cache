@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366752560"
+        "value": "1861935975"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861935975"
+        "value": "1366752560"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2490 S WOODWORTH LOOP STE 200"
-        ],
-        "city": "PALMER",
-        "state": "AK",
-        "postalCode": "99645-7410"
-      },
       {
         "line": [
           "2500 S WOODWORTH LOOP"
@@ -40,15 +32,31 @@
       },
       {
         "line": [
-          "209 W EVERGREEN AVE STE B"
+          "2490 S WOODWORTH LOOP STE 250"
         ],
         "city": "PALMER",
         "state": "AK",
-        "postalCode": "99645-6952"
+        "postalCode": "99645-7407"
       },
       {
         "line": [
           "2490 S WOODWORTH LOOP SUITE 100"
+        ],
+        "city": "PALMER",
+        "state": "AK",
+        "postalCode": "99645-7410"
+      },
+      {
+        "line": [
+          "4001 Cane Ridge Parkway"
+        ],
+        "city": "ANTIOCH",
+        "state": "TN",
+        "postalCode": "37013-2971"
+      },
+      {
+        "line": [
+          "2490 S WOODWORTH LOOP STE 200"
         ],
         "city": "PALMER",
         "state": "AK",
@@ -64,14 +72,6 @@
       },
       {
         "line": [
-          "4001 Cane Ridge Parkway"
-        ],
-        "city": "ANTIOCH",
-        "state": "TN",
-        "postalCode": "37013-2971"
-      },
-      {
-        "line": [
           "1011 Main Street"
         ],
         "city": "SPRING HILL",
@@ -80,11 +80,11 @@
       },
       {
         "line": [
-          "2490 S WOODWORTH LOOP STE 250"
+          "209 W EVERGREEN AVE STE B"
         ],
         "city": "PALMER",
         "state": "AK",
-        "postalCode": "99645-7407"
+        "postalCode": "99645-6952"
       }
     ],
     "extension": [

@@ -18,7 +18,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013031368"
+        "value": "1932402484"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,26 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1932402484"
+        "value": "1013031368"
       }
     ],
     "address": [
-      {
-        "line": [
-          "125 NATIONWIDE DRIVE"
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24502-9998"
-      },
-      {
-        "line": [
-          "130 ENTERPRISE DRIVE"
-        ],
-        "city": "DANVILLE",
-        "state": "VA",
-        "postalCode": "24540-4070"
-      },
       {
         "line": [
           "2410 ATHERHOLT ORAD"
@@ -53,6 +37,14 @@
         "city": "LYNCHBURG",
         "state": "VA",
         "postalCode": "24501-2148"
+      },
+      {
+        "line": [
+          "935 S MAIN STREET"
+        ],
+        "city": "FARMVILLE",
+        "state": "VA",
+        "postalCode": "23901-2211"
       },
       {
         "line": [
@@ -72,11 +64,19 @@
       },
       {
         "line": [
-          "935 S MAIN STREET"
+          "130 ENTERPRISE DRIVE"
         ],
-        "city": "FARMVILLE",
+        "city": "DANVILLE",
         "state": "VA",
-        "postalCode": "23901-2211"
+        "postalCode": "24540-4070"
+      },
+      {
+        "line": [
+          "125 NATIONWIDE DRIVE"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24502-9998"
       }
     ],
     "extension": [

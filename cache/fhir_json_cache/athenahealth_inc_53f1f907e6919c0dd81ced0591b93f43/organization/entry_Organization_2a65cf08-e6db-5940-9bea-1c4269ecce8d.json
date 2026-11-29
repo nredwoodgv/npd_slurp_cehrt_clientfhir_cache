@@ -14,38 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1700105079"
+        "value": "1588157424"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588157424"
+        "value": "1700105079"
       }
     ],
     "address": [
       {
         "line": [
-          "744 Empire St.",
-          "Suite 160"
+          "2362 MARITIME DR",
+          "STE 120"
         ],
-        "city": "FAIRFIELD",
+        "city": "ELK GROVE",
         "state": "CA",
-        "postalCode": "94533-5562"
+        "postalCode": "95758-3651"
       },
       {
         "line": [
-          "180 Grand Avenue, Suite 225"
+          "1670 Corporate Circle, Suite 100"
         ],
-        "city": "OAKLAND",
+        "city": "PETALUMA",
         "state": "CA",
-        "postalCode": "94612-3769"
-      },
-      {
-        "line": [
-          "5601 Arnold Rd, Suite 200"
-        ],
-        "city": "DUBLIN",
-        "state": "CA",
-        "postalCode": "94568-7724"
+        "postalCode": "94954-6947"
       },
       {
         "line": [
@@ -65,20 +57,28 @@
       },
       {
         "line": [
-          "2362 MARITIME DR",
-          "STE 120"
+          "5601 Arnold Rd, Suite 200"
         ],
-        "city": "ELK GROVE",
+        "city": "DUBLIN",
         "state": "CA",
-        "postalCode": "95758-3651"
+        "postalCode": "94568-7724"
       },
       {
         "line": [
-          "1670 Corporate Circle, Suite 100"
+          "180 Grand Avenue, Suite 225"
         ],
-        "city": "PETALUMA",
+        "city": "OAKLAND",
         "state": "CA",
-        "postalCode": "94954-6947"
+        "postalCode": "94612-3769"
+      },
+      {
+        "line": [
+          "744 Empire St.",
+          "Suite 160"
+        ],
+        "city": "FAIRFIELD",
+        "state": "CA",
+        "postalCode": "94533-5562"
       }
     ],
     "extension": [

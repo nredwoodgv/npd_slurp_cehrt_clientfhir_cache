@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477429389"
+        "value": "1124253083"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073489985"
+        "value": "1477429389"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124253083"
+        "value": "1073489985"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -48,11 +48,28 @@
       },
       {
         "line": [
+          "1690 HOLDEN ROAD",
+          "Suite C"
+        ],
+        "city": "LOGAN",
+        "state": "WV",
+        "postalCode": "25601-7026"
+      },
+      {
+        "line": [
           "384 AIRPORT RD"
         ],
         "city": "CHAPMANVILLE",
         "state": "WV",
         "postalCode": "25508-4013"
+      },
+      {
+        "line": [
+          "384 AIRPORT RD"
+        ],
+        "city": "CHAPMANVILLE",
+        "state": "WV",
+        "postalCode": "25508-9202"
       },
       {
         "line": [
@@ -69,23 +86,6 @@
         "city": "CHAPMANVILLE",
         "state": "WV",
         "postalCode": "25508-9998"
-      },
-      {
-        "line": [
-          "384 AIRPORT RD"
-        ],
-        "city": "CHAPMANVILLE",
-        "state": "WV",
-        "postalCode": "25508-9202"
-      },
-      {
-        "line": [
-          "1690 HOLDEN ROAD",
-          "Suite C"
-        ],
-        "city": "LOGAN",
-        "state": "WV",
-        "postalCode": "25601-7026"
       }
     ],
     "extension": [

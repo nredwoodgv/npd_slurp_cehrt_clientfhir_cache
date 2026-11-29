@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962429878"
+        "value": "1700240884"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1700240884"
+        "value": "1962429878"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2500 CANYON RD BLDG C UNIT 2"
-        ],
-        "city": "BULLHEAD CITY",
-        "state": "AZ",
-        "postalCode": "86442-8642"
-      },
       {
         "line": [
           "2735 SILVER CREEK RD"
@@ -47,12 +39,26 @@
         "postalCode": "86442-5948"
       },
       {
-        "line": [
-          "2500 CANYON RD BLDG B"
-        ],
+        "line": [],
         "city": "BULLHEAD CITY",
         "state": "AZ",
         "postalCode": "86442-8624"
+      },
+      {
+        "line": [
+          "2500 CANYON RD BLDG C UNIT 2"
+        ],
+        "city": "BULLHEAD CITY",
+        "state": "AZ",
+        "postalCode": "86442-8642"
+      },
+      {
+        "line": [
+          "4001 Cane Ridge Parkway"
+        ],
+        "city": "ANTIOCH",
+        "state": "TN",
+        "postalCode": "37013-2971"
       },
       {
         "line": [
@@ -64,14 +70,8 @@
       },
       {
         "line": [
-          "4001 Cane Ridge Parkway"
+          "2500 CANYON RD BLDG B"
         ],
-        "city": "ANTIOCH",
-        "state": "TN",
-        "postalCode": "37013-2971"
-      },
-      {
-        "line": [],
         "city": "BULLHEAD CITY",
         "state": "AZ",
         "postalCode": "86442-8624"

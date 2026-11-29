@@ -18,10 +18,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881850956"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396046637"
       },
       {
@@ -34,18 +30,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881850956"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1225034234"
       }
     ],
     "address": [
-      {
-        "line": [
-          "533 West Carlton St"
-        ],
-        "city": "WAUCHULA",
-        "state": "FL",
-        "postalCode": "33873-3407"
-      },
       {
         "line": [
           "735 South 5th Ave"
@@ -56,7 +48,7 @@
       },
       {
         "line": [
-          "533 W Carlton St"
+          "533 WEST CARLTON ST"
         ],
         "city": "WAUCHULA",
         "state": "FL",
@@ -72,7 +64,15 @@
       },
       {
         "line": [
-          "533 WEST CARLTON ST"
+          "533 W Carlton St"
+        ],
+        "city": "WAUCHULA",
+        "state": "FL",
+        "postalCode": "33873-3407"
+      },
+      {
+        "line": [
+          "533 West Carlton St"
         ],
         "city": "WAUCHULA",
         "state": "FL",

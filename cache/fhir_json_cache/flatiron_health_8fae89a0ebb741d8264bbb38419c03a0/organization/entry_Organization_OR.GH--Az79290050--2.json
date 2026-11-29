@@ -94,6 +94,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881212553"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1689910986"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1992756779"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "14016064"
       },
       {
@@ -119,18 +131,6 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1306894399"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881212553"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689910986"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992756779"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -374,6 +374,18 @@
       },
       {
         "system": "phone",
+        "value": "(423)648-2362"
+      },
+      {
+        "system": "phone",
+        "value": "(423)648-2388"
+      },
+      {
+        "system": "phone",
+        "value": "(931)815-0032"
+      },
+      {
+        "system": "phone",
         "value": "(931)342-1753"
       },
       {
@@ -395,18 +407,6 @@
       {
         "system": "phone",
         "value": "(931)680-0602"
-      },
-      {
-        "system": "phone",
-        "value": "(423)648-2362"
-      },
-      {
-        "system": "phone",
-        "value": "(423)648-2388"
-      },
-      {
-        "system": "phone",
-        "value": "(931)815-0032"
       },
       {
         "system": "phone",
@@ -821,6 +821,41 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "4645 Battlefield Parkway"
+        ],
+        "city": "Ringgold",
+        "state": "GA",
+        "postalCode": "30736",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2200 E Third Street",
+          "Suite 100"
+        ],
+        "city": "Chattanooga",
+        "state": "TN",
+        "postalCode": "37404",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1589 Sparta St",
+          "Suite 203"
+        ],
+        "city": "McMinnville",
+        "state": "TN",
+        "postalCode": "37110",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "647 Dunlop Lane",
           "Suite 200"
         ],
@@ -897,41 +932,6 @@
         "city": "Smithville",
         "state": "TN",
         "postalCode": "37166",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "4645 Battlefield Parkway"
-        ],
-        "city": "Ringgold",
-        "state": "GA",
-        "postalCode": "30736",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "2200 E Third Street",
-          "Suite 100"
-        ],
-        "city": "Chattanooga",
-        "state": "TN",
-        "postalCode": "37404",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "1589 Sparta St",
-          "Suite 203"
-        ],
-        "city": "McMinnville",
-        "state": "TN",
-        "postalCode": "37110",
         "country": "USA"
       },
       {

@@ -14,18 +14,27 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225585037"
+        "value": "1871140475"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871140475"
+        "value": "1225585037"
       }
     ],
     "address": [
       {
         "line": [
-          "88 Stuart crossing",
-          "suite 88"
+          "88 Stuart Rd",
+          "Suite 88"
+        ],
+        "city": "FORT OGLETHORPE",
+        "state": "GA",
+        "postalCode": "30742-4047"
+      },
+      {
+        "line": [
+          "88 Stuart road",
+          "SUITE 88"
         ],
         "city": "FORT OGLETHORPE",
         "state": "GA",
@@ -38,6 +47,50 @@
         "city": "SIGNAL MOUNTAIN",
         "state": "TN",
         "postalCode": "37377-3126"
+      },
+      {
+        "line": [
+          "329 ault rd",
+          "suite b"
+        ],
+        "city": "SIGNAL MOUNTAIN",
+        "state": "TN",
+        "postalCode": "37377-3126"
+      },
+      {
+        "line": [
+          "88 STUART RD STE 88"
+        ],
+        "city": "FORT OGLETHORPE",
+        "state": "GA",
+        "postalCode": "30742-4047"
+      },
+      {
+        "line": [
+          "329 ault Road",
+          "suite b"
+        ],
+        "city": "SIGNAL MOUNTAIN",
+        "state": "TN",
+        "postalCode": "37377-3126"
+      },
+      {
+        "line": [
+          "88 Stuart Rd.",
+          "suite 88"
+        ],
+        "city": "FORT OGLETHORPE",
+        "state": "GA",
+        "postalCode": "30742-4047"
+      },
+      {
+        "line": [
+          "88 Stuart Road",
+          "Suite 88"
+        ],
+        "city": "FORT OGLETHORPE",
+        "state": "GA",
+        "postalCode": "30742-4047"
       },
       {
         "line": [
@@ -58,50 +111,6 @@
       },
       {
         "line": [
-          "88 Stuart Road",
-          "Suite 88"
-        ],
-        "city": "FORT OGLETHORPE",
-        "state": "GA",
-        "postalCode": "30742-4047"
-      },
-      {
-        "line": [
-          "88 STUART RD STE 88"
-        ],
-        "city": "FORT OGLETHORPE",
-        "state": "GA",
-        "postalCode": "30742-4047"
-      },
-      {
-        "line": [
-          "329 Ault Road",
-          "SuiteB"
-        ],
-        "city": "SIGNAL MOUNTAIN",
-        "state": "TN",
-        "postalCode": "37377-3153"
-      },
-      {
-        "line": [
-          "88 Stuart road",
-          "SUITE 88"
-        ],
-        "city": "FORT OGLETHORPE",
-        "state": "GA",
-        "postalCode": "30742-4047"
-      },
-      {
-        "line": [
-          "329 ault rd",
-          "suite b"
-        ],
-        "city": "SIGNAL MOUNTAIN",
-        "state": "TN",
-        "postalCode": "37377-3126"
-      },
-      {
-        "line": [
           "1776 GENERATIONS WAY"
         ],
         "city": "OOLTEWAH",
@@ -118,17 +127,17 @@
       },
       {
         "line": [
-          "329 ault Road",
-          "suite b"
+          "329 Ault Road",
+          "SuiteB"
         ],
         "city": "SIGNAL MOUNTAIN",
         "state": "TN",
-        "postalCode": "37377-3126"
+        "postalCode": "37377-3153"
       },
       {
         "line": [
-          "88 Stuart Rd",
-          "Suite 88"
+          "88 Stuart crossing",
+          "suite 88"
         ],
         "city": "FORT OGLETHORPE",
         "state": "GA",
@@ -138,15 +147,6 @@
         "line": [
           "88 stuart rd",
           "#88"
-        ],
-        "city": "FORT OGLETHORPE",
-        "state": "GA",
-        "postalCode": "30742-4047"
-      },
-      {
-        "line": [
-          "88 Stuart Rd.",
-          "suite 88"
         ],
         "city": "FORT OGLETHORPE",
         "state": "GA",

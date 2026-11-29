@@ -14,14 +14,23 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790103869"
+        "value": "1326072943"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326072943"
+        "value": "1790103869"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1301 Barbara Jordan Blvd",
+          "STE 307"
+        ],
+        "city": "AUSTIN",
+        "state": "TX",
+        "postalCode": "78723-3080"
+      },
       {
         "line": [
           "11111 Research Blvd Suite 210"
@@ -32,11 +41,28 @@
       },
       {
         "line": [
+          "1301 Medical Pkwy",
+          "STE 200"
+        ],
+        "city": "CEDAR PARK",
+        "state": "TX",
+        "postalCode": "78613-2529"
+      },
+      {
+        "line": [
           "4910 Mueller Blvd Ste 100"
         ],
         "city": "Austin",
         "state": "TX",
         "postalCode": "78723-3079"
+      },
+      {
+        "line": [
+          "4314 Medical Pkwy Ste 200"
+        ],
+        "city": "Austin",
+        "state": "TX",
+        "postalCode": "78756-3332"
       },
       {
         "line": [
@@ -53,32 +79,6 @@
         "city": "CEDAR PARK",
         "state": "TX",
         "postalCode": "78613-2305"
-      },
-      {
-        "line": [
-          "1301 Barbara Jordan Blvd",
-          "STE 307"
-        ],
-        "city": "AUSTIN",
-        "state": "TX",
-        "postalCode": "78723-3080"
-      },
-      {
-        "line": [
-          "4314 Medical Pkwy Ste 200"
-        ],
-        "city": "Austin",
-        "state": "TX",
-        "postalCode": "78756-3332"
-      },
-      {
-        "line": [
-          "1301 Medical Pkwy",
-          "STE 200"
-        ],
-        "city": "CEDAR PARK",
-        "state": "TX",
-        "postalCode": "78613-2529"
       }
     ],
     "extension": [

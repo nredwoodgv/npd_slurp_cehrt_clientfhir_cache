@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790143766"
+        "value": "1659921740"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,15 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770941742"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659921740"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902264971"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1790143766"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1770943631"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,25 +38,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689034548"
+        "value": "1770941742"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770943631"
+        "value": "1689034548"
       }
     ],
     "address": [
       {
         "line": [
-          "1315 Roberts St"
-        ],
-        "city": "CAMDEN",
-        "state": "SC",
-        "postalCode": "29020-3076"
-      },
-      {
-        "line": [
-          "1315 Roberts St"
+          "1315 ROBERTS ST"
         ],
         "city": "CAMDEN",
         "state": "SC",
@@ -72,6 +64,14 @@
       },
       {
         "line": [
+          "216 E Marion St"
+        ],
+        "city": "KERSHAW",
+        "state": "SC",
+        "postalCode": "29067-1442"
+      },
+      {
+        "line": [
           "710 Dewitt Dr"
         ],
         "city": "LUGOFF",
@@ -80,27 +80,11 @@
       },
       {
         "line": [
-          "1800 Roberts St"
+          "1315 Roberts St"
         ],
         "city": "CAMDEN",
         "state": "SC",
-        "postalCode": "29020-3759"
-      },
-      {
-        "line": [
-          "2689 Hwy 1 South"
-        ],
-        "city": "ELGIN",
-        "state": "SC",
-        "postalCode": "29045-9055"
-      },
-      {
-        "line": [
-          "216 E Marion St"
-        ],
-        "city": "KERSHAW",
-        "state": "SC",
-        "postalCode": "29067-1442"
+        "postalCode": "29020-3076"
       },
       {
         "line": [
@@ -112,11 +96,27 @@
       },
       {
         "line": [
-          "1315 ROBERTS ST"
+          "2689 Hwy 1 South"
+        ],
+        "city": "ELGIN",
+        "state": "SC",
+        "postalCode": "29045-9055"
+      },
+      {
+        "line": [
+          "1315 Roberts St"
         ],
         "city": "CAMDEN",
         "state": "SC",
         "postalCode": "29020-3737"
+      },
+      {
+        "line": [
+          "1800 Roberts St"
+        ],
+        "city": "CAMDEN",
+        "state": "SC",
+        "postalCode": "29020-3759"
       }
     ],
     "extension": [

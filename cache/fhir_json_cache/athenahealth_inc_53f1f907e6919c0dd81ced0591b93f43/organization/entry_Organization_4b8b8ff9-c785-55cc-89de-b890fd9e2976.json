@@ -14,14 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548567498"
+        "value": "1386911006"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386911006"
+        "value": "1548567498"
       }
     ],
     "address": [
+      {
+        "line": [
+          "4005 Mission Oaks Blvd."
+        ],
+        "city": "CAMARILLO",
+        "state": "CA",
+        "postalCode": "93012-5156"
+      },
+      {
+        "line": [
+          "4009 Mission Oaks Blvd"
+        ],
+        "city": "CAMARILLO",
+        "state": "CA",
+        "postalCode": "93012-5156"
+      },
       {
         "line": [
           "4005 MISSION OAKS BLVD"
@@ -32,11 +48,19 @@
       },
       {
         "line": [
-          "4005 Mission Oaks Blvd."
+          "23621 PARK SORRENTO STE 100"
         ],
-        "city": "CAMARILLO",
+        "city": "CALABASAS",
         "state": "CA",
-        "postalCode": "93012-5156"
+        "postalCode": "91302-1395"
+      },
+      {
+        "line": [
+          "2241 WANKEL WAY STE A"
+        ],
+        "city": "OXNARD",
+        "state": "CA",
+        "postalCode": "93030-0191"
       },
       {
         "line": [
@@ -49,15 +73,6 @@
       },
       {
         "line": [
-          "4005 Mission Oak Blvd.,",
-          "Unit A"
-        ],
-        "city": "CAMARILLO",
-        "state": "CA",
-        "postalCode": "93012-5156"
-      },
-      {
-        "line": [
           "3510 N MOORPARK RD"
         ],
         "city": "THOUSAND OAKS",
@@ -66,27 +81,12 @@
       },
       {
         "line": [
-          "23621 PARK SORRENTO STE 100"
-        ],
-        "city": "CALABASAS",
-        "state": "CA",
-        "postalCode": "91302-1395"
-      },
-      {
-        "line": [
-          "4009 Mission Oaks Blvd"
+          "4005 Mission Oak Blvd.,",
+          "Unit A"
         ],
         "city": "CAMARILLO",
         "state": "CA",
         "postalCode": "93012-5156"
-      },
-      {
-        "line": [
-          "2241 WANKEL WAY STE A"
-        ],
-        "city": "OXNARD",
-        "state": "CA",
-        "postalCode": "93030-0191"
       },
       {
         "line": [

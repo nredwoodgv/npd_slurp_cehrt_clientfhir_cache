@@ -14,45 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750166898"
+        "value": "1124248752"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124248752"
+        "value": "1750166898"
       }
     ],
     "address": [
       {
         "line": [
-          "1400 HOSPITAL DR"
-        ],
-        "city": "HURRICANE",
-        "state": "WV",
-        "postalCode": "25526-9202"
-      },
-      {
-        "line": [
-          "1306 KANAWHA BLVD"
+          "3200 MACCORKLE AVE SE"
         ],
         "city": "CHARLESTON",
         "state": "WV",
-        "postalCode": "25301-3000"
-      },
-      {
-        "line": [
-          "1220 LEE ST E SUITE 201"
-        ],
-        "city": "CHARLESTON",
-        "state": "WV",
-        "postalCode": "25301-0001"
-      },
-      {
-        "line": [
-          "800 PENNSYLVANIA AVENUE"
-        ],
-        "city": "CHARLESTON",
-        "state": "WV",
-        "postalCode": "25302-3351"
+        "postalCode": "25304-1227"
       },
       {
         "line": [
@@ -72,14 +48,6 @@
       },
       {
         "line": [
-          "9 COURTNEY DR"
-        ],
-        "city": "CHARLESTON",
-        "state": "WV",
-        "postalCode": "25304-2699"
-      },
-      {
-        "line": [
           "1311 VIRGINIA ST E"
         ],
         "city": "CHARLESTON",
@@ -88,7 +56,15 @@
       },
       {
         "line": [
-          "9 courtney drive"
+          "424 DIVISION ST"
+        ],
+        "city": "SOUTH CHARLESTON",
+        "state": "WV",
+        "postalCode": "25309-1400"
+      },
+      {
+        "line": [
+          "9 COURTNEY DR"
         ],
         "city": "CHARLESTON",
         "state": "WV",
@@ -104,6 +80,14 @@
       },
       {
         "line": [
+          "1400 HOSPITAL DR"
+        ],
+        "city": "HURRICANE",
+        "state": "WV",
+        "postalCode": "25526-9202"
+      },
+      {
+        "line": [
           "333 LAIDLEY ST"
         ],
         "city": "CHARLESTON",
@@ -112,19 +96,35 @@
       },
       {
         "line": [
-          "3200 MACCORKLE AVE SE"
+          "1220 LEE ST E SUITE 201"
         ],
         "city": "CHARLESTON",
         "state": "WV",
-        "postalCode": "25304-1227"
+        "postalCode": "25301-0001"
       },
       {
         "line": [
-          "424 DIVISION ST"
+          "1306 KANAWHA BLVD"
         ],
-        "city": "SOUTH CHARLESTON",
+        "city": "CHARLESTON",
         "state": "WV",
-        "postalCode": "25309-1400"
+        "postalCode": "25301-3000"
+      },
+      {
+        "line": [
+          "800 PENNSYLVANIA AVENUE"
+        ],
+        "city": "CHARLESTON",
+        "state": "WV",
+        "postalCode": "25302-3351"
+      },
+      {
+        "line": [
+          "9 courtney drive"
+        ],
+        "city": "CHARLESTON",
+        "state": "WV",
+        "postalCode": "25304-2699"
       }
     ],
     "extension": [

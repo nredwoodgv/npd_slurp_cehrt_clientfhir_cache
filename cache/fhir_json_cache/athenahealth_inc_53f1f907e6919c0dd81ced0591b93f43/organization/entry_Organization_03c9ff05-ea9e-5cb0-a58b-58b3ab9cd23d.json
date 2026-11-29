@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063872596"
+        "value": "1477874337"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477874337"
+        "value": "1811516925"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,17 +30,41 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811516925"
+        "value": "1063872596"
       }
     ],
     "address": [
       {
         "line": [
-          "201 AVALON AVENUE"
+          "1751 VETERANS DR"
         ],
-        "city": "MUSCLE SHOALS",
+        "city": "FLORENCE",
         "state": "AL",
-        "postalCode": "35661-2805"
+        "postalCode": "35630-4930"
+      },
+      {
+        "line": [
+          "42030 HIGHWAY 195 STE C"
+        ],
+        "city": "HALEYVILLE",
+        "state": "AL",
+        "postalCode": "35565-7054"
+      },
+      {
+        "line": [
+          "1701 VETERANS DR"
+        ],
+        "city": "FLORENCE",
+        "state": "AL",
+        "postalCode": "35630-4928"
+      },
+      {
+        "line": [
+          "1607 S LOCUST AVE"
+        ],
+        "city": "LAWRENCEBURG",
+        "state": "TN",
+        "postalCode": "38464-4011"
       },
       {
         "line": [
@@ -61,47 +85,7 @@
       },
       {
         "line": [
-          "1701 VETERANS DR"
-        ],
-        "city": "FLORENCE",
-        "state": "AL",
-        "postalCode": "35630-4928"
-      },
-      {
-        "line": [
-          "42030 HIGHWAY 195 STE C"
-        ],
-        "city": "HALEYVILLE",
-        "state": "AL",
-        "postalCode": "35565-7054"
-      },
-      {
-        "line": [
           "1751 VETERANS DR SUITE 205"
-        ],
-        "city": "FLORENCE",
-        "state": "AL",
-        "postalCode": "35630-4930"
-      },
-      {
-        "line": [
-          "426 E DR HICKS BLVD"
-        ],
-        "city": "FLORENCE",
-        "state": "AL",
-        "postalCode": "35630-5763"
-      },
-      {
-        "line": [
-          "1607 S LOCUST AVE"
-        ],
-        "city": "LAWRENCEBURG",
-        "state": "TN",
-        "postalCode": "38464-4011"
-      },
-      {
-        "line": [
-          "1751 Veterans Dr"
         ],
         "city": "FLORENCE",
         "state": "AL",
@@ -117,11 +101,19 @@
       },
       {
         "line": [
-          "1751 VETERANS DR"
+          "426 E DR HICKS BLVD"
         ],
         "city": "FLORENCE",
         "state": "AL",
-        "postalCode": "35630-4930"
+        "postalCode": "35630-5763"
+      },
+      {
+        "line": [
+          "201 AVALON AVENUE"
+        ],
+        "city": "MUSCLE SHOALS",
+        "state": "AL",
+        "postalCode": "35661-2805"
       },
       {
         "line": [
@@ -130,6 +122,14 @@
         "city": "MUSCLE SHOALS",
         "state": "AL",
         "postalCode": "35661-2805"
+      },
+      {
+        "line": [
+          "1751 Veterans Dr"
+        ],
+        "city": "FLORENCE",
+        "state": "AL",
+        "postalCode": "35630-4930"
       }
     ],
     "extension": [

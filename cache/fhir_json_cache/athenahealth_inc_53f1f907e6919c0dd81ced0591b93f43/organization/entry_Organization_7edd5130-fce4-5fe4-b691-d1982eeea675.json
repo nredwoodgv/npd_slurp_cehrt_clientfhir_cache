@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154625606"
+        "value": "1740387042"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1740387042"
+        "value": "1154625606"
       }
     ],
     "address": [
@@ -32,11 +32,11 @@
       },
       {
         "line": [
-          "480 DD Rd."
+          "208 S KOSSOTH"
         ],
-        "city": "COLUMBIA",
+        "city": "MILLSTADT",
         "state": "IL",
-        "postalCode": "62236-3837"
+        "postalCode": "62260-1564"
       },
       {
         "line": [
@@ -45,6 +45,14 @@
         "city": "MILLSTADT",
         "state": "IL",
         "postalCode": "62260-1564"
+      },
+      {
+        "line": [
+          "480 DD Rd."
+        ],
+        "city": "COLUMBIA",
+        "state": "IL",
+        "postalCode": "62236-3837"
       },
       {
         "line": [
@@ -61,14 +69,6 @@
         "city": "WATERLOO",
         "state": "IL",
         "postalCode": "62298-2032"
-      },
-      {
-        "line": [
-          "208 S KOSSOTH"
-        ],
-        "city": "MILLSTADT",
-        "state": "IL",
-        "postalCode": "62260-1564"
       }
     ],
     "extension": [

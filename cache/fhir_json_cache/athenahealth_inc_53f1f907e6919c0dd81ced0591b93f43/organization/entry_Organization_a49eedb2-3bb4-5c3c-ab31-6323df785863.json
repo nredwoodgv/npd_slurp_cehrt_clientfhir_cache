@@ -14,23 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649798075"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730520875"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568912400"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1831990662"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831674811"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598384745"
+        "value": "1649798075"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,18 +30,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598384745"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730520875"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1104828383"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1568912400"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831674811"
       }
     ],
     "address": [
-      {
-        "line": [
-          "105 Chambliss Dr."
-        ],
-        "city": "HARDINSBURG",
-        "state": "KY",
-        "postalCode": "40143-2501"
-      },
       {
         "line": [
           "207 FAIRGROUNDS RD"
@@ -65,6 +57,14 @@
         "city": "HARDINSBURG",
         "state": "KY",
         "postalCode": "40143-2585"
+      },
+      {
+        "line": [
+          "105 Chambliss Dr."
+        ],
+        "city": "HARDINSBURG",
+        "state": "KY",
+        "postalCode": "40143-2501"
       }
     ],
     "extension": [

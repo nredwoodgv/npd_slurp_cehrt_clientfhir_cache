@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154841021"
+        "value": "1295443000"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295443000"
+        "value": "1154841021"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -36,6 +36,22 @@
       },
       {
         "line": [
+          "120 GATEWAY CORPORATE BLVD"
+        ],
+        "city": "COLUMBIA",
+        "state": "SC",
+        "postalCode": "29203-9611"
+      },
+      {
+        "line": [
+          "730 STONEY LANDING ROAD"
+        ],
+        "city": "MONCKS CORNER",
+        "state": "SC",
+        "postalCode": "29461-2950"
+      },
+      {
+        "line": [
           "316 CALHOUN STREET"
         ],
         "city": "CHARLESTON",
@@ -44,11 +60,19 @@
       },
       {
         "line": [
-          "120 GATEWAY CORPORATE BLVD"
+          "2435 FOREST DRIVE"
         ],
         "city": "COLUMBIA",
         "state": "SC",
-        "postalCode": "29203-9611"
+        "postalCode": "29204-2026"
+      },
+      {
+        "line": [
+          "2095 HENRY TECKLENBURG DRIVE"
+        ],
+        "city": "CHARLESTON",
+        "state": "SC",
+        "postalCode": "29414-5733"
       },
       {
         "line": [
@@ -68,35 +92,11 @@
       },
       {
         "line": [
-          "2095 HENRY TECKLENBURG DRIVE"
-        ],
-        "city": "CHARLESTON",
-        "state": "SC",
-        "postalCode": "29414-5733"
-      },
-      {
-        "line": [
-          "730 STONEY LANDING ROAD"
-        ],
-        "city": "MONCKS CORNER",
-        "state": "SC",
-        "postalCode": "29461-2950"
-      },
-      {
-        "line": [
           "7832 RIVERS AVE"
         ],
         "city": "NORTH CHARLESTON",
         "state": "SC",
         "postalCode": "29406-4016"
-      },
-      {
-        "line": [
-          "2435 FOREST DRIVE"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29204-2026"
       }
     ],
     "extension": [

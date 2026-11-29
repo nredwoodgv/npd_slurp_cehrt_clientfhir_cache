@@ -22,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649875816"
+        "value": "1063282879"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063282879"
+        "value": "1649875816"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -36,11 +36,28 @@
     "address": [
       {
         "line": [
+          "2755 South Highway 14",
+          "Entrance A"
+        ],
+        "city": "GREER",
+        "state": "SC",
+        "postalCode": "29650-4926"
+      },
+      {
+        "line": [
           "950 N Glebe"
         ],
         "city": "ARLINGTON",
         "state": "VA",
         "postalCode": "22203-1824"
+      },
+      {
+        "line": [
+          "830 S Buncombe Road"
+        ],
+        "city": "GREER",
+        "state": "SC",
+        "postalCode": "29650-2400"
       },
       {
         "line": [
@@ -60,20 +77,11 @@
       },
       {
         "line": [
-          "391 Serpentine Drive",
-          "#200"
+          "1309 Hunt Street"
         ],
-        "city": "SPARTANBURG",
+        "city": "NEWBERRY",
         "state": "SC",
-        "postalCode": "29303-3079"
-      },
-      {
-        "line": [
-          "250 Westmoreland Road"
-        ],
-        "city": "GREER",
-        "state": "SC",
-        "postalCode": "29651-9013"
+        "postalCode": "29108-3035"
       },
       {
         "line": [
@@ -85,36 +93,12 @@
       },
       {
         "line": [
-          "2755 South Highway 14",
-          "Entrance A"
-        ],
-        "city": "GREER",
-        "state": "SC",
-        "postalCode": "29650-4926"
-      },
-      {
-        "line": [
-          "3 St. Francis Drive"
+          "105 Halton Village Circle",
+          "Suite B"
         ],
         "city": "GREENVILLE",
         "state": "SC",
-        "postalCode": "29601-3971"
-      },
-      {
-        "line": [
-          "830 S Buncombe Road"
-        ],
-        "city": "GREER",
-        "state": "SC",
-        "postalCode": "29650-2400"
-      },
-      {
-        "line": [
-          "1309 Hunt Street"
-        ],
-        "city": "NEWBERRY",
-        "state": "SC",
-        "postalCode": "29108-3035"
+        "postalCode": "29607-6832"
       },
       {
         "line": [
@@ -123,6 +107,14 @@
         "city": "GREENVILLE",
         "state": "SC",
         "postalCode": "29607-5254"
+      },
+      {
+        "line": [
+          "250 Westmoreland Road"
+        ],
+        "city": "GREER",
+        "state": "SC",
+        "postalCode": "29651-9013"
       },
       {
         "line": [
@@ -150,12 +142,20 @@
       },
       {
         "line": [
-          "105 Halton Village Circle",
-          "Suite B"
+          "391 Serpentine Drive",
+          "#200"
+        ],
+        "city": "SPARTANBURG",
+        "state": "SC",
+        "postalCode": "29303-3079"
+      },
+      {
+        "line": [
+          "3 St. Francis Drive"
         ],
         "city": "GREENVILLE",
         "state": "SC",
-        "postalCode": "29607-6832"
+        "postalCode": "29601-3971"
       }
     ],
     "extension": [

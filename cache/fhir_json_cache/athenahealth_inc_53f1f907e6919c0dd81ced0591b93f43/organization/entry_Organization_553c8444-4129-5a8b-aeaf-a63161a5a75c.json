@@ -14,18 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184808008"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720157290"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629872734"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1205949757"
       },
       {
@@ -34,30 +22,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1184808008"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1629872734"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1053596536"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912543836"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1720157290"
       }
     ],
     "address": [
-      {
-        "line": [
-          "130 Mallard Street"
-        ],
-        "city": "GREENVILLE",
-        "state": "SC",
-        "postalCode": "29611-4046"
-      },
-      {
-        "line": [
-          "1 Memorial Medical Drive"
-        ],
-        "city": "GREENVILLE",
-        "state": "SC",
-        "postalCode": "29605-4407"
-      },
       {
         "line": [
           "1133 Pendleton St."
@@ -68,11 +52,27 @@
       },
       {
         "line": [
+          "130 Mallard Street"
+        ],
+        "city": "GREENVILLE",
+        "state": "SC",
+        "postalCode": "29611-4046"
+      },
+      {
+        "line": [
           "111 A Berry Avenue"
         ],
         "city": "GREER",
         "state": "SC",
         "postalCode": "29651-1307"
+      },
+      {
+        "line": [
+          "1 Memorial Medical Drive"
+        ],
+        "city": "GREENVILLE",
+        "state": "SC",
+        "postalCode": "29605-4407"
       },
       {
         "line": [

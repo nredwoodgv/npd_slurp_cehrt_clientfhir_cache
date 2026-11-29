@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1609852813"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1861188914"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1679291496"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1609852813"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,11 +32,29 @@
     "address": [
       {
         "line": [
+          "4907 Spring Avenue",
+          "STE 103"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75210-1316"
+      },
+      {
+        "line": [
           "3900 Junius Street, Suite 300"
         ],
         "city": "DALLAS",
         "state": "TX",
         "postalCode": "75246-1602"
+      },
+      {
+        "line": [
+          "4907 Spring Avenue,",
+          "STE 103"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75210-1316"
       }
     ],
     "extension": [

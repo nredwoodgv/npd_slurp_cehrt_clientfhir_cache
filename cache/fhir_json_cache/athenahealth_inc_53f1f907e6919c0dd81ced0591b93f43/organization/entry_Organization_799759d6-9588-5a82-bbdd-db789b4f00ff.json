@@ -22,22 +22,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689061467"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1700048360"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164961579"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689061426"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1447335690"
       },
       {
@@ -46,7 +30,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1700048360"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1689061426"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164961579"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1225467814"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1689061467"
       }
     ],
     "address": [
@@ -68,20 +68,20 @@
       },
       {
         "line": [
-          "515 S Main"
-        ],
-        "city": "CHELSEA",
-        "state": "MI",
-        "postalCode": "48118-1140"
-      },
-      {
-        "line": [
           "14650 E Old US 12",
           "Suite 302-4"
         ],
         "city": "CHELSEA",
         "state": "MI",
         "postalCode": "48118-1399"
+      },
+      {
+        "line": [
+          "515 S Main"
+        ],
+        "city": "CHELSEA",
+        "state": "MI",
+        "postalCode": "48118-1140"
       }
     ],
     "extension": [

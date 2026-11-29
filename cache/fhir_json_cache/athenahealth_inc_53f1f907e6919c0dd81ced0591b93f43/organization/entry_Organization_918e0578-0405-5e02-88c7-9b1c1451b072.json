@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861622268"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790915395"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1790711158"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659307791"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,26 +22,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1790915395"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861622268"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1659307791"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1992722482"
       }
     ],
     "address": [
-      {
-        "line": [
-          "COOL SPRINGS"
-        ],
-        "city": "FRANKLIN",
-        "state": "TN",
-        "postalCode": "37067-1704"
-      },
-      {
-        "line": [
-          "1011 Main Street"
-        ],
-        "city": "SPRING HILL",
-        "state": "TN",
-        "postalCode": "37174-4531"
-      },
       {
         "line": [
           "1880 Fairgrounds Rd"
@@ -64,27 +48,19 @@
       },
       {
         "line": [
-          "2200 HIGHWAY 61 N STE 1400"
-        ],
-        "city": "VICKSBURG",
-        "state": "MS",
-        "postalCode": "39183-8246"
-      },
-      {
-        "line": [
-          "47 S FOURTH ST"
-        ],
-        "city": "ROLLING FORK",
-        "state": "MS",
-        "postalCode": "39159-5146"
-      },
-      {
-        "line": [
           "350 CROSSGATES BLVD"
         ],
         "city": "BRANDON",
         "state": "MS",
         "postalCode": "39042-2601"
+      },
+      {
+        "line": [
+          "COOL SPRINGS"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postalCode": "37067-1704"
       },
       {
         "line": [
@@ -104,11 +80,35 @@
       },
       {
         "line": [
+          "2200 HIGHWAY 61 N STE 1400"
+        ],
+        "city": "VICKSBURG",
+        "state": "MS",
+        "postalCode": "39183-8246"
+      },
+      {
+        "line": [
+          "47 S FOURTH ST"
+        ],
+        "city": "ROLLING FORK",
+        "state": "MS",
+        "postalCode": "39159-5146"
+      },
+      {
+        "line": [
           "107 FRONT ST STE 1200"
         ],
         "city": "VIDALIA",
         "state": "LA",
         "postalCode": "71373-2834"
+      },
+      {
+        "line": [
+          "1011 Main Street"
+        ],
+        "city": "SPRING HILL",
+        "state": "TN",
+        "postalCode": "37174-4531"
       }
     ],
     "extension": [

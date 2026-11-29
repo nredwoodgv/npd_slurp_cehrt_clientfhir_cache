@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619236791"
+        "value": "1174858302"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174858302"
+        "value": "1669702163"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,22 +26,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497982805"
+        "value": "1619236791"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669702163"
+        "value": "1497982805"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1005 COLLEGE VIEW DRIVE"
-        ],
-        "city": "RIVERTON",
-        "state": "WY",
-        "postalCode": "82501-2289"
-      },
       {
         "line": [
           "1320 Bishop Randall drive"
@@ -52,11 +44,11 @@
       },
       {
         "line": [
-          "150 CHASE DR"
+          "1005 COLLEGE VIEW DRIVE"
         ],
-        "city": "LANDER",
+        "city": "RIVERTON",
         "state": "WY",
-        "postalCode": "82520-3425"
+        "postalCode": "82501-2289"
       },
       {
         "line": [
@@ -68,11 +60,19 @@
       },
       {
         "line": [
-          "2100 West Sunset Dr."
+          "2100 West Sunset Driv"
         ],
         "city": "RIVERTON",
         "state": "WY",
         "postalCode": "82501-9999"
+      },
+      {
+        "line": [
+          "150 CHASE DR"
+        ],
+        "city": "LANDER",
+        "state": "WY",
+        "postalCode": "82520-3425"
       },
       {
         "line": [
@@ -84,7 +84,7 @@
       },
       {
         "line": [
-          "2100 West Sunset Driv"
+          "2100 West Sunset Dr."
         ],
         "city": "RIVERTON",
         "state": "WY",
