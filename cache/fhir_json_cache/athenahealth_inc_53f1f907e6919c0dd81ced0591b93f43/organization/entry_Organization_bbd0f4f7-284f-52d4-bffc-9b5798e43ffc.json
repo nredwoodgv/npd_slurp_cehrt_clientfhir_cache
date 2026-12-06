@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992994214"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1386823243"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639506470"
+        "value": "1992994214"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952703373"
+        "value": "1639506470"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982352357"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,19 +38,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982352357"
+        "value": "1952703373"
       }
     ],
     "address": [
-      {
-        "line": [
-          "6261 N La Cholla Blvd",
-          "Suite 277"
-        ],
-        "city": "TUCSON",
-        "state": "AZ",
-        "postalCode": "85741-3564"
-      },
       {
         "line": [
           "5323 4TH AVENUE CIRCLE",
@@ -62,12 +53,12 @@
       },
       {
         "line": [
-          "200 PERIMETER PARK DR",
-          "SUITE C"
+          "6261 N La Cholla Blvd",
+          "Suite 277"
         ],
-        "city": "MORRISVILLE",
-        "state": "NC",
-        "postalCode": "27560-9714"
+        "city": "TUCSON",
+        "state": "AZ",
+        "postalCode": "85741-3564"
       },
       {
         "line": [
@@ -80,11 +71,20 @@
       },
       {
         "line": [
-          "6100 Harris Parkway"
+          "200 PERIMETER PARK DR",
+          "SUITE C"
         ],
-        "city": "FORT WORTH",
-        "state": "TX",
-        "postalCode": "76132-6109"
+        "city": "MORRISVILLE",
+        "state": "NC",
+        "postalCode": "27560-9714"
+      },
+      {
+        "line": [
+          "1560 Turf Lane"
+        ],
+        "city": "EAST LANSING",
+        "state": "MI",
+        "postalCode": "48823-6392"
       },
       {
         "line": [
@@ -96,20 +96,20 @@
       },
       {
         "line": [
+          "6100 Harris Parkway"
+        ],
+        "city": "FORT WORTH",
+        "state": "TX",
+        "postalCode": "76132-6109"
+      },
+      {
+        "line": [
           "828 HEALTHY WAY",
           "STE 330"
         ],
         "city": "VIRGINIA BEACH",
         "state": "VA",
         "postalCode": "23462-7958"
-      },
-      {
-        "line": [
-          "1560 Turf Lane"
-        ],
-        "city": "EAST LANSING",
-        "state": "MI",
-        "postalCode": "48823-6392"
       }
     ],
     "extension": [

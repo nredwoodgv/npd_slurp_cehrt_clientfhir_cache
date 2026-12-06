@@ -22,6 +22,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174720692"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000000000"
       },
       {
@@ -59,6 +63,10 @@
       {
         "system": "phone",
         "value": "(775)329-0222"
+      },
+      {
+        "system": "phone",
+        "value": "(361)887-0067"
       },
       {
         "system": "phone",
@@ -126,6 +134,17 @@
         "city": "Carson City",
         "state": "NV",
         "postalCode": "89706",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1625 Rodd Field Rd Ste 100"
+        ],
+        "city": "Corpus Christi",
+        "state": "TX",
+        "postalCode": "78412",
         "country": "USA"
       },
       {

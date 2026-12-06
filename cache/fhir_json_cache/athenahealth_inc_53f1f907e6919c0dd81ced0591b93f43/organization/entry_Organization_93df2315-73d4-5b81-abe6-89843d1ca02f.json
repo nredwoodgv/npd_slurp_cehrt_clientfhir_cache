@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588226328"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1548739170"
       },
       {
@@ -26,25 +22,30 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588226328"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073175956"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316253875"
+        "value": "1598225021"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598225021"
+        "value": "1316253875"
       }
     ],
     "address": [
       {
         "line": [
-          "167 ACADEMY ST STE B"
+          "41 Acme Rd",
+          "Suite 3"
         ],
-        "city": "PRESQUE ISLE",
+        "city": "BREWER",
         "state": "ME",
-        "postalCode": "04769-3167"
+        "postalCode": "04412-1543"
       },
       {
         "line": [
@@ -57,11 +58,20 @@
       },
       {
         "line": [
-          "51 HIGH ST STE 1"
+          "409 Alfred St",
+          "Units 4-5"
         ],
-        "city": "DEXTER",
+        "city": "BIDDEFORD",
         "state": "ME",
-        "postalCode": "04930-1326"
+        "postalCode": "04005-3756"
+      },
+      {
+        "line": [
+          "167 ACADEMY ST STE B"
+        ],
+        "city": "PRESQUE ISLE",
+        "state": "ME",
+        "postalCode": "04769-3167"
       },
       {
         "line": [
@@ -73,21 +83,11 @@
       },
       {
         "line": [
-          "409 Alfred St",
-          "Units 4-5"
+          "51 HIGH ST STE 1"
         ],
-        "city": "BIDDEFORD",
+        "city": "DEXTER",
         "state": "ME",
-        "postalCode": "04005-3756"
-      },
-      {
-        "line": [
-          "41 Acme Rd",
-          "Suite 3"
-        ],
-        "city": "BREWER",
-        "state": "ME",
-        "postalCode": "04412-1543"
+        "postalCode": "04930-1326"
       }
     ],
     "extension": [

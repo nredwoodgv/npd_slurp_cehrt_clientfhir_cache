@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588997233"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1275290694"
       },
       {
@@ -22,15 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588997233"
+        "value": "1962025148"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1730412388"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962025148"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,19 +40,20 @@
     "address": [
       {
         "line": [
+          "201 University Oaks Blvd",
+          "STE 1260"
+        ],
+        "city": "Round Rock",
+        "state": "TX",
+        "postalCode": "78665-2437"
+      },
+      {
+        "line": [
           "3800 W.S. Young Ste 201"
         ],
         "city": "KILLEEN",
         "state": "TX",
         "postalCode": "76542-3340"
-      },
-      {
-        "line": [
-          "800 W Central Tx Expressway Suite 155"
-        ],
-        "city": "Harker Heights",
-        "state": "TX",
-        "postalCode": "76548-1995"
       },
       {
         "line": [
@@ -73,12 +74,11 @@
       },
       {
         "line": [
-          "201 University Oaks Blvd",
-          "STE 1260"
+          "800 W Central Tx Expressway Suite 155"
         ],
-        "city": "Round Rock",
+        "city": "Harker Heights",
         "state": "TX",
-        "postalCode": "78665-2437"
+        "postalCode": "76548-1995"
       },
       {
         "line": [
@@ -90,20 +90,20 @@
       },
       {
         "line": [
-          "1101 Wolf Lakes Drive, Suite 225, Georgetown"
-        ],
-        "city": "GEORGETOWN",
-        "state": "TX",
-        "postalCode": "78628-3778"
-      },
-      {
-        "line": [
           "201 University Oak Blvd",
           "STE 1260"
         ],
         "city": "ROUND ROCK",
         "state": "TX",
         "postalCode": "78665-2437"
+      },
+      {
+        "line": [
+          "1101 Wolf Lakes Drive, Suite 225, Georgetown"
+        ],
+        "city": "GEORGETOWN",
+        "state": "TX",
+        "postalCode": "78628-3778"
       }
     ],
     "extension": [

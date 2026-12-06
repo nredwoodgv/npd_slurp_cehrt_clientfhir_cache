@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1740682921"
+        "value": "1184994162"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184994162"
+        "value": "1740682921"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,14 +26,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "2 Blackberry Lane"
-        ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-2300"
-      },
       {
         "line": [
           "140 Hospital Drive"
@@ -44,20 +36,28 @@
       },
       {
         "line": [
-          "100 Hospital Drive"
-        ],
-        "city": "Bennington",
-        "state": "VT",
-        "postalCode": "05201-5004"
-      },
-      {
-        "line": [
           "100 Hospital Drive",
           "Box 62"
         ],
         "city": "BENNINGTON",
         "state": "VT",
         "postalCode": "05201-5015"
+      },
+      {
+        "line": [
+          "2 Blackberry Lane"
+        ],
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2300"
+      },
+      {
+        "line": [
+          "100 Hospital Drive"
+        ],
+        "city": "Bennington",
+        "state": "VT",
+        "postalCode": "05201-5004"
       },
       {
         "line": [

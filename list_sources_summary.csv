@@ -2,6 +2,7 @@ list_source,api_developer_name,distinct_url_count
 https://1up.health/fhir-endpoint-directory,1upHealth,40
 https://306056.fs1.hubspotusercontent-na1.net/hubfs/306056/ICP_R4.json,Nextech,1
 https://306056.fs1.hubspotusercontent-na1.net/hubfs/306056/NexCloud_R4.json,Nextech,1
+https://ac-fhir.harrisambulatory.com/endpoints/r4,"CareTracker, Inc.",1134
 https://admin.carefluence.com/onc/servicebaseurl.json,Carefluence,1
 https://admin.nthtechnology.com/fhir_endpoints.php/json,"Nth Technologies, Inc.",18
 https://aidbox.cx360.net/service-base-urls,Core Solutions Inc,1
@@ -11,24 +12,23 @@ https://api-datamanager.carecloud.com/fhirurl/Organization,"CareCloud Health, In
 https://api-datamanager.carecloud.com/fhirurl/Organization,"CareCloud, Inc.",1
 https://api-datamanager.carecloud.com/fhirurl/Organization,Meridian Medical Management,1
 https://api-gateway.alpha.awscarbonhealth.com/hapi-fhir/fhir/Bundle/$publication,"Carbon Health Technologies, Inc.",2
-https://api-portal.navigatingcare.com/service-base-urls,"Navigating Cancer, LLC",1
+https://api-portal.navigatingcare.com/service-base-urls,"Navigating Cancer, LLC",2
 https://api.azaleahealth.com/fhir/R4/Endpoint,Azalea Health,18
-https://api.cbh4.crediblebh.com/fhir,"Qualifacts Systems, LLC",619
+https://api.cbh4.crediblebh.com/fhir,"Qualifacts Systems, LLC",620
 https://api.commure.com/fhir/onc/base.json,Commure (d/b/a Athelas),1
 https://api.cybermedehr.com/endpoint-bundle,Cybermed Health Inc,1
 https://api.enablemyhealth.com/api/r4/Groups,EnableDoc LLC,1
 https://api.geniusdoc.com:4434/GDAPIData/EndpointBundle,"GeniusDoc, Inc.",1
-https://api.medconnecthealth.com/fhir/r4/endpoints,"MedConnect, Inc.",38
+https://api.medconnecthealth.com/fhir/r4/endpoints,"MedConnect, Inc.",53
 https://api.mhdi10xasayd.com/medhost-developer-composition/v1/fhir-base-service-url-bundle,MEDHOST,128
 https://api.moyae.com/service-url,"Moyae, Inc.",1
 https://api.novoclinical.com/.well-known/bundle,"NovoMedici, LLC",1
 https://api.qualifacts.org/api/fhir/r4/endpoints,"Qualifacts Systems, LLC",479
 https://api.sevocity.com/api/patients/v1/Endpoint,"Sevocity, a division of Conceptual MindWorks, Inc",449
 https://apidocs.onemedical.io/1LifeServiceBaseURLBundle.json,"1Life Healthcare, Inc",1
-https://apigateway.emdscloud.com:7443/infor/CustomerApi/fhir/g10,CompuGroup Medical US,1
 https://app-70202.on-aptible.com/endpoints,Healthie,1
 https://app.azaleahealth.com/fhir/R4/Endpoint,Azalea Health,25
-https://app.meldrx.com/api/Directories/fhir/endpoints,Darena Solutions LLC dba Darena Health,1678
+https://app.meldrx.com/api/Directories/fhir/endpoints,Darena Solutions LLC dba Darena Health,1813
 https://app.smartemr.com/fhir_sburl/,"VIPA Health Solutions, LLC",1
 https://applications.op.healthcare/api/v2/atlas-format/Endpoint?_revinclude=Endpoint:organization,Office Practicum,1
 https://apps.ehana.com/kapu/fhir-server/ValidURLs.json,eHana,1
@@ -60,19 +60,19 @@ https://dhpresentation.youruprise.com/fhir/r4/endpoints,VisionWeb,4
 https://docs.canvasmedical.com/assets/static/fhir-service-base-urls-production.json,"Canvas Medical, Inc.",76
 https://docs.fire.ly/projects/Firely-Server/en/latest/_static/g10/EndpointBundleFirely.json,Firely USA Inc.,2
 https://doxpodfhir-prod-cus-app01.azurewebsites.net/api,DOX EMR,15
-https://drchrono-fhirpresentation.everhealthsoftware.com/fhir/r4/endpoints,drchrono Inc.,117
+https://drchrono-fhirpresentation.everhealthsoftware.com/fhir/r4/endpoints,drchrono Inc.,118
 https://drsdoc.com/ValidURLs.json,"Keiser Computers, Inc.",1
 https://dynamicfhirpresentation.dynamicfhirsandbox.com/fhir/r4/endpoints,"Dynamic Health IT, Inc",11
 https://ehealthline.com/FHIRservice%20Base%20URL%20EHL.json,"E*HealthLine.com, Inc.",1
 https://ehifhir.ehiconnect.com/fhir/r4/endpoints,Enable Healthcare Inc.,219
-https://ehrwebapi.cutecharts.com/radywebapi/endpoint,"Radysans, Inc",1
+https://ehrwebapi.cutecharts.com/radywebapi/endpoint,"Radysans, Inc",6
 https://ehryourway.com/content/fhir-service-urls.json,"Adaptamed, LLC",2
 https://emrfhirpresentation.aarista.com/fhir/r4/endpoints,Aarista Technology LLC,2
 https://ensorahealth.com/onc/echo/fhir/r4/Endpoint,The Echo Group,1
 https://facilityportal.vohrawoundteam.com/vohra-service-urls.json,"Vohra Wound Physicians Management, LLC",1
 https://falcon.imperiumsoft.biz/docs/FhirBaseURL/falcon-service-base-urls.json,HCRCM LLC,1
 https://fhir-api.golunar.com,"Lunar Systems, Inc.",308
-https://fhir-apis.meditech.com/v1/brands,"Medical Information Technology, Inc. (MEDITECH)",457
+https://fhir-apis.meditech.com/v1/brands,"Medical Information Technology, Inc. (MEDITECH)",454
 https://fhir-app-portal.aidbox.app/service-base-urls,"Health Samurai, Inc.",2
 https://fhir-dev.cloudmd365.com/public-base-url-info,"Softbir, Inc.",1
 https://fhir-dev.edvak.com/fhir/.well-known/service-base-url.json,Edvak Technologies Inc,1
@@ -87,16 +87,16 @@ https://fhir.allegiancemd.io/R4/urls/endpoints.json,"AllegianceMD Software, Inc.
 https://fhir.compulinkadvantage.com/endpoints,Compulink Healthcare Solutions,5
 https://fhir.cozeva.com/r4Endpoints.json,"Applied Research Works, Inc.",1
 https://fhir.digidms.com/fhir.json,"DigiDMS, Inc.",1
-https://fhir.eclinicalworks.com/ecwopendev/global/practiceList,"eClinicalWorks, LLC",18319
+https://fhir.eclinicalworks.com/ecwopendev/global/practiceList,"eClinicalWorks, LLC",18354
 https://fhir.elationemr.com/fhir/fhir-base-url,"Elation Health, Inc.",1
 https://fhir.ethizo.com/api/4.0.0/service_based_url,"DocToMe, Inc.",1
 https://fhir.footholdtechnology.com/Endpoint,"Foothold Technology, Inc.",19
 https://fhir.genensys.com/fhir/ServiceBaseURLs.json,Genensys LLC,1
-https://fhir.maximeyes.com/api/maximeyes.com/R4/PracticeBundle,First Insight Corporation,431
+https://fhir.maximeyes.com/api/maximeyes.com/R4/PracticeBundle,First Insight Corporation,433
 https://fhir.maximus.care/api/service_based_url,MaxRemind Inc,1
 https://fhir.mdland.net/ai/MDLandServiceBaseURLBundle.json,MDLAND,1
 https://fhir.mdnavigatorclinical.com/fhirurlpublication/api/endpoint,Benchmark Systems,62
-https://fhir.medent.com/fhir/resources/ServiceBaseURL.php,"medent - Community Computer Service, Inc.",56
+https://fhir.medent.com/fhir/resources/ServiceBaseURL.php,"medent - Community Computer Service, Inc.",62
 https://fhir.meditouchehr.com/api/fhir/r4/endpoint,NextGen Healthcare,1
 https://fhir.mhealthaz.com/servceurlsmedaz.json,"MedAZ.Net, LLC",1
 https://fhir.mkoss.com/FhirDocs/downloadJSON,Mendelson Kornblum Orthopedic & Spine Specialists,1
@@ -117,15 +117,17 @@ https://fhirapi.asp.md:3030/aspmd/fhirserver/endpoints.asp,ASP.MD Inc.,1
 https://fhirapi.cursahealth.com/r4/service_based_url,CursaHealth LLC,1
 https://fhirapi.endosoft.com/apiendpoints.json,"EndoSoft, LLC",1
 https://fhirapi.medcaremso.com/api/R4/BaseUrls,Medcare MSO,2
+https://fhirapi.naiacorp.net/fhir/r4/endpoints,"CloudCraft, LLC",2
 https://fhirapis-qa2.patientfirst.com/service-base-urls,Patient First,1
 https://fhirbackup.emedpractice.com:8443/emedicalpracticebundle.json,eMedPractice LLC,1
 https://fhirendpoint.curemd.net/fhir/DEFAULT/Bundle/ServiceBaseURLs,"CureMD.com, Inc.",882
 https://fhirjuno-prod-web.dssinc.com/fhir/r4/endpoints,Juno Health,2
 https://fhirpresentation.pcsdataxchg.com/fhir/r4/endpoints,Prime Clinical Systems,3
 https://fhirpresentationdev.axxessweb.com/fhir/r4/endpoints,Axxess,1
-https://fhirpt.officeally.com/fhir/r4/endpoints,"Office Ally, LLC",14105
+https://fhirpt.officeally.com/fhir/r4/endpoints,"Office Ally, LLC",14116
 https://fhirservice.staging.psychplus.dev/fhir/r4/v3/service-based-url,Galaxy,1
 https://fhirservr4-apim.azure-api.net/smart/service-base,"Prime DataQ Health, LLC",1
+https://fhirurls.prognocis.com/fhirurlpublication/api/endpoint,Bizmatics Inc.,914
 https://fusion.helixbeat.com/fhir/R4/,Helixbeat,1
 https://gsehrwebapi.geniussolutions.com/content/json/bundlevalidation/bundlevalidation.json,Genius Solutions Inc.,1
 https://hapi.omnimd.com/fhir/servicebaseurls,OmniMD Inc.,1
@@ -133,6 +135,7 @@ https://hcswebportal.corporate.hcsinc.net/HCSClinicals_FHIR/api/Endpoint?connect
 https://help.relimedsolutions.com/fhir/r4-endpoint-bundle.json,"ReLi Med Solutions, LLC",54
 https://ihs4dhapim.ihs.gov/base-url/base-url,Indian Health Service,2
 https://inpracsys.com/wp-content/uploads/2024/12/FhirServiceBaseBundleV10.json,InPracSys,1
+https://interop.ehnote.com/fhir/servicebaseurl.json,"EHNOTE,INC",1
 https://interoperability.hcsc.com/s/provider-directory-api,Unknown,1
 https://irp.cdn-website.com/b9c8e2cb/files/uploaded/fhir-endpoints-79e491b6.json,MedPharm Services LLC,1
 https://isalus-fhirpresentation.everhealthsoftware.com/fhir/r4/endpoints,iSALUS Healthcare,82
@@ -152,13 +155,13 @@ https://oauth.ipatientcare.net/api/FHIREndpoint,AssureCare LLC,66
 https://oauth.patientwebportal.com/Fhir/DownloadBundle,"MicroFour, Inc.",1
 https://oauth.practicesuite.com/SmartOnFHIR/ValidURLs.json,"PracticeSuite, Inc.",13
 https://oauth.smartmd.com/SmartOnFHIR/ValidURLs.json,"SMARTMD Technologies, Inc.",1
+https://oauth.webedoctor.com:9445/SmartOnFHIR/validurls.json,"WEBeDoctor, Inc.",1
 https://objectivemedicalsystems.com/wp-content/uploads/2025/09/fhir-endpoints-g-10-bundle-2.json,"Objective Medical Systems, LLC",1
 https://onc.fhir.clynyx.com/service-base-urls.json,Rigel Networks,1
 https://oncapi.medvantage.tech/service-base-url-list,CRITERION TECH PRIVATE LIMITED,1
 https://onetouchemr.com/ServiceBaseURLS.json,"OT EMR, Inc.",8
-https://open-api.clinicomp.com:8445/fhir/Organization?_include=Organization:endpoint,"CliniComp, Intl.",1
 https://open.epic.com/Endpoints/Brands,Epic Systems Corporation,779
-https://open.platform.veradigm.com/fhirendpoints/download/R4?endpointFilter=Patient,"Veradigm, LLC",1900
+https://open.platform.veradigm.com/fhirendpoints/download/R4?endpointFilter=Patient,"Veradigm, LLC",1902
 https://patagoniahealth.com/hubfs/FHIRBaseURL.json,Patagonia Health,1
 https://patient360.anthem.com/P360Member/fhir,"CareEvolution, Inc.",58
 https://patientportal.streamlinemd.com/FHIRReg/Servicebaseurl.json,"StreamlineMD, LLC",1
@@ -184,12 +187,11 @@ https://retinex-apim.azure-api.net/smart/service-base,"Retinex, Inc.",1
 https://revolutionehr.dynamicfhir.com/fhir/r4/endpoints,"Health Innovation Technologies, Inc.",228
 https://royalsolutionsgroup.com/web/company/cert/FHIRBundleEndpoint.json,"Royal Health, Inc.",1
 https://sandbox.pai.healthcare/preview/fhir/servicebaseurls,"Practice Alternatives, Inc.",1
-https://service-base-urls.api.fhir.athena.io/athena-fhir-service-base-urls.json,"athenahealth, Inc.",23509
+https://service-base-urls.api.fhir.athena.io/athena-fhir-service-base-urls.json,"athenahealth, Inc.",23533
 https://services.ezemrx.com/ezEMRx/fhir/ezemrxBundleValid.json,ezEMRx Inc,1
 https://services.fhir.nextgen.com/FhirServiceBaseBundle-R4,NextGen Healthcare,1
 https://smartonfhir.myeyecarerecords.com/fhir/Organization?_include=Organization:endpoint&type=prov&_format=application/fhir+json,"Optivate Health, LLC",43
 https://spacinternational.com/ValidURLs.json,Sargas Pharmaceutical Adherence and Compliance International,1
-https://staging.pemr.com:93/api/service_base_url/examples/testBundleValid,"Physicians EMR, LLC",1
 https://static.glaceemr.com/endpoints/urls.json,Glenwood Systems LLC,567
 https://tenzing.api.prod.bridgepatientportal.com/fhir/r4/service-base-url,Tenzing Medical LLC,1
 https://testauth.strateqhealth.com/SmartOnFHIR/ValidURLs.json,"Strateq Health, Inc.",1
@@ -212,7 +214,7 @@ https://www.medonehp.com/files/FHIR_Valid%20URLs.json,Memry Health,1
 https://www.medplum.com/onc/base.json,Medplum,1
 https://www.open-emr.org/files/openemr-service-base-urls.json,OpenEMR Foundation,6
 https://www.pcesystems.com/api_list.json,PCE Systems,1
-https://www.practicefusion.com/assets/static_files/ServiceBaseURLs.json,Practice Fusion,7190
+https://www.practicefusion.com/assets/static_files/ServiceBaseURLs.json,Practice Fusion,7196
 https://www.provider.care/FHIR/MDVitaFHIRUrls.json,"Health Care 2000, Inc.",6
 https://www.secureemrplus.com/fhirurlpublication/api/endpoint,Inmediata Health Group LLC,32
 https://www.systemedx.com/API/endpoint.json,Systemedx Inc,1

@@ -98,6 +98,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1706590962"
       },
       {
@@ -111,10 +115,6 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "999999999"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -918,6 +918,10 @@
       },
       {
         "system": "phone",
+        "value": "(111)111-1111"
+      },
+      {
+        "system": "phone",
         "value": "(727)842-8411"
       },
       {
@@ -1271,10 +1275,6 @@
       {
         "system": "phone",
         "value": "(239)174-8200"
-      },
-      {
-        "system": "phone",
-        "value": "(111)111-1111"
       },
       {
         "system": "phone",
@@ -4067,6 +4067,28 @@
         "city": "Oviedo",
         "state": "FL",
         "postalCode": "32765",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2890 Center Point Drive"
+        ],
+        "city": "Fort Myers",
+        "state": "FL",
+        "postalCode": "33916",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2890 Center Pointe Drive"
+        ],
+        "city": "Fort Myers",
+        "state": "FL",
+        "postalCode": "33916",
         "country": "USA"
       },
       {
@@ -10352,17 +10374,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "2890 Center Point Drive"
-        ],
-        "city": "Fort Myers",
-        "state": "FL",
-        "postalCode": "33916",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "88 W Kaley Street"
         ],
         "city": "Orlando",
@@ -11070,17 +11081,6 @@
         "city": "Sarasota",
         "state": "FL",
         "postalCode": "34232",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "2890 Center Pointe Drive"
-        ],
-        "city": "Fort Myers",
-        "state": "FL",
-        "postalCode": "33916",
         "country": "USA"
       },
       {

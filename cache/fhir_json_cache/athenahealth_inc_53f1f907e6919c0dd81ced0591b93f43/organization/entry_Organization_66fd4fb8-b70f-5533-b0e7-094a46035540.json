@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326147380"
+        "value": "1235238296"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,23 +26,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003152430"
+        "value": "1326147380"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235238296"
+        "value": "1003152430"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1110 Columbine Dr,",
-          "Suite 100"
-        ],
-        "city": "HOLTON",
-        "state": "KS",
-        "postalCode": "66436-8824"
-      },
       {
         "line": [
           "1110 Columbine Dr."
@@ -61,6 +52,23 @@
       },
       {
         "line": [
+          "1110 Columbine Dr,",
+          "Suite 100"
+        ],
+        "city": "HOLTON",
+        "state": "KS",
+        "postalCode": "66436-8824"
+      },
+      {
+        "line": [
+          "725 Iowa Ave"
+        ],
+        "city": "HOLTON",
+        "state": "KS",
+        "postalCode": "66436-1628"
+      },
+      {
+        "line": [
           "1121 W 7th St."
         ],
         "city": "HOLTON",
@@ -75,14 +83,6 @@
         "city": "HOLTON",
         "state": "KS",
         "postalCode": "66436-8841"
-      },
-      {
-        "line": [
-          "725 Iowa Ave"
-        ],
-        "city": "HOLTON",
-        "state": "KS",
-        "postalCode": "66436-1628"
       },
       {
         "line": [

@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1134154750"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073615456"
       },
       {
@@ -23,28 +27,16 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1548211311"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1134154750"
       }
     ],
     "address": [
       {
         "line": [
-          "6150 E. Broad St"
+          "745 West State Street"
         ],
         "city": "COLUMBUS",
         "state": "OH",
-        "postalCode": "43213-1574"
-      },
-      {
-        "line": [
-          "150 Taylor Station Road, Suite 200"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-4470"
+        "postalCode": "43222-1515"
       },
       {
         "line": [
@@ -56,19 +48,19 @@
       },
       {
         "line": [
+          "6150 E. Broad St"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-1574"
+      },
+      {
+        "line": [
           "150 Taylor Station Rd Ste 200"
         ],
         "city": "COLUMBUS",
         "state": "OH",
         "postalCode": "43213-4470"
-      },
-      {
-        "line": [
-          "745 West State Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43222-1515"
       },
       {
         "line": [
@@ -78,6 +70,14 @@
         "city": "WESTERVILLE",
         "state": "OH",
         "postalCode": "43082-7027"
+      },
+      {
+        "line": [
+          "150 Taylor Station Road, Suite 200"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-4470"
       }
     ],
     "extension": [

@@ -14,7 +14,19 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1689034548"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1770941742"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1770943631"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1659885754"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,26 +42,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659885754"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1689030595"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689034548"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770941742"
       }
     ],
     "address": [
       {
         "line": [
-          "2601 Laurel St",
-          "Suite 120"
+          "2601 Laurel St.",
+          "Suite 230"
         ],
         "city": "COLUMBIA",
         "state": "SC",
@@ -57,8 +57,8 @@
       },
       {
         "line": [
-          "2601 Laurel St.",
-          "Suite 230"
+          "2601 Laurel St",
+          "Suite 120"
         ],
         "city": "COLUMBIA",
         "state": "SC",

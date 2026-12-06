@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336625540"
+        "value": "1669909388"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669909388"
+        "value": "1336625540"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -36,28 +36,35 @@
     "address": [
       {
         "line": [
-          "971 BIRCH ST"
-        ],
-        "city": "BENTON",
-        "state": "KY",
-        "postalCode": "42025-1301"
-      },
-      {
-        "line": [
-          "35150 Nankin Blvd",
-          "STE 103"
-        ],
-        "city": "WESTLAND",
-        "state": "MI",
-        "postalCode": "48185-2091"
-      },
-      {
-        "line": [
           "1000 S 12th Street"
         ],
         "city": "MURRAY",
         "state": "KY",
         "postalCode": "42071-9303"
+      },
+      {
+        "line": [
+          "3600 West Boulevard"
+        ],
+        "city": "KOKOMO",
+        "state": "IN",
+        "postalCode": "46902-5992"
+      },
+      {
+        "line": [
+          "825 N MERIDIAN ST"
+        ],
+        "city": "GREENTOWN",
+        "state": "IN",
+        "postalCode": "46936-1263"
+      },
+      {
+        "line": [
+          "2905 W Sycamore St"
+        ],
+        "city": "KOKOMO",
+        "state": "IN",
+        "postalCode": "46901-4078"
       },
       {
         "line": [
@@ -70,43 +77,11 @@
       },
       {
         "line": [
-          "1250 RADIO RD"
-        ],
-        "city": "ALMO",
-        "state": "KY",
-        "postalCode": "42020-9404"
-      },
-      {
-        "line": [
-          "640 BYPASS RD"
-        ],
-        "city": "CADIZ",
-        "state": "KY",
-        "postalCode": "42211-8585"
-      },
-      {
-        "line": [
-          "125 S CLARK ST STE 900"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60603-4043"
-      },
-      {
-        "line": [
           "800 N St. Joseph Drive"
         ],
         "city": "KOKOMO",
         "state": "IN",
         "postalCode": "46901-1983"
-      },
-      {
-        "line": [
-          "2200 S Dixon Rd"
-        ],
-        "city": "KOKOMO",
-        "state": "IN",
-        "postalCode": "46902-6406"
       },
       {
         "line": [
@@ -118,14 +93,6 @@
       },
       {
         "line": [
-          "825 N MERIDIAN ST"
-        ],
-        "city": "GREENTOWN",
-        "state": "IN",
-        "postalCode": "46936-1263"
-      },
-      {
-        "line": [
           "1517 W BROADWAY"
         ],
         "city": "MAYFIELD",
@@ -134,27 +101,19 @@
       },
       {
         "line": [
-          "2905 W Sycamore St"
+          "2200 S Dixon Rd"
         ],
         "city": "KOKOMO",
         "state": "IN",
-        "postalCode": "46901-4078"
+        "postalCode": "46902-6406"
       },
       {
         "line": [
-          "656 WALSTON RD"
+          "125 S CLARK ST STE 900"
         ],
-        "city": "ALMO",
-        "state": "KY",
-        "postalCode": "42020-9261"
-      },
-      {
-        "line": [
-          "9365 COUNSELORS ROW STE 210"
-        ],
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "postalCode": "46240-6418"
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60603-4043"
       },
       {
         "line": [
@@ -166,6 +125,31 @@
       },
       {
         "line": [
+          "9365 COUNSELORS ROW",
+          "STE 210"
+        ],
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "postalCode": "46240-6418"
+      },
+      {
+        "line": [
+          "971 BIRCH ST"
+        ],
+        "city": "BENTON",
+        "state": "KY",
+        "postalCode": "42025-1301"
+      },
+      {
+        "line": [
+          "656 WALSTON RD"
+        ],
+        "city": "ALMO",
+        "state": "KY",
+        "postalCode": "42020-9261"
+      },
+      {
+        "line": [
           "212 CRESTVIEW LN"
         ],
         "city": "ALMO",
@@ -174,19 +158,46 @@
       },
       {
         "line": [
-          "329 RAINBOW DR"
+          "1250 RADIO RD"
         ],
-        "city": "KOKOMO",
-        "state": "IN",
-        "postalCode": "46902-3869"
+        "city": "ALMO",
+        "state": "KY",
+        "postalCode": "42020-9404"
       },
       {
         "line": [
-          "3600 West Boulevard"
+          "325 W WALNUT ST",
+          "STE 600"
         ],
-        "city": "KOKOMO",
-        "state": "IN",
-        "postalCode": "46902-5992"
+        "city": "LEBANON",
+        "state": "KY",
+        "postalCode": "40033-1378"
+      },
+      {
+        "line": [
+          "35055 W 12 MILE RD",
+          "Ste 250"
+        ],
+        "city": "FARMINGTON",
+        "state": "MI",
+        "postalCode": "48331-3208"
+      },
+      {
+        "line": [
+          "35150 Nankin Blvd",
+          "STE 103"
+        ],
+        "city": "WESTLAND",
+        "state": "MI",
+        "postalCode": "48185-2091"
+      },
+      {
+        "line": [
+          "640 BYPASS RD"
+        ],
+        "city": "CADIZ",
+        "state": "KY",
+        "postalCode": "42211-8585"
       },
       {
         "line": [
@@ -206,29 +217,19 @@
       },
       {
         "line": [
-          "35055 W 12 MILE RD",
-          "Ste 250"
-        ],
-        "city": "FARMINGTON",
-        "state": "MI",
-        "postalCode": "48331-3208"
-      },
-      {
-        "line": [
-          "325 W WALNUT ST",
-          "STE 600"
-        ],
-        "city": "LEBANON",
-        "state": "KY",
-        "postalCode": "40033-1378"
-      },
-      {
-        "line": [
           "2757 ERWIN RD"
         ],
         "city": "MURRAY",
         "state": "KY",
         "postalCode": "42071-7021"
+      },
+      {
+        "line": [
+          "329 RAINBOW DR"
+        ],
+        "city": "KOKOMO",
+        "state": "IN",
+        "postalCode": "46902-3869"
       }
     ],
     "extension": [

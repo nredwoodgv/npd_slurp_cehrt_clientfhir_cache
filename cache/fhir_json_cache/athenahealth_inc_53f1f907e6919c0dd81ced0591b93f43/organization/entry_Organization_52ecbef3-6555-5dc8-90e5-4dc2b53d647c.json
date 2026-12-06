@@ -14,11 +14,19 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588226328"
+        "value": "1861118846"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1285388546"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588226328"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598225021"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -27,14 +35,6 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396201000"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861118846"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598225021"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -52,38 +52,12 @@
       },
       {
         "line": [
-          "462 Hegeman Ave"
+          "655 Main Street",
+          "Suite 2"
         ],
-        "city": "COLCHESTER",
+        "city": "BENNINGTON",
         "state": "VT",
-        "postalCode": "05446-3187"
-      },
-      {
-        "line": [
-          "409 Alfred St",
-          "Units 4 & 5"
-        ],
-        "city": "BIDDEFORD",
-        "state": "ME",
-        "postalCode": "04005-3756"
-      },
-      {
-        "line": [
-          "54 Chickering Dr.",
-          "Suite A"
-        ],
-        "city": "BRATTLEBORO",
-        "state": "VT",
-        "postalCode": "05301-8805"
-      },
-      {
-        "line": [
-          "31 Lower Main Street",
-          "Suite 3"
-        ],
-        "city": "MORRISVILLE",
-        "state": "VT",
-        "postalCode": "05661-6100"
+        "postalCode": "05201-2225"
       },
       {
         "line": [
@@ -104,12 +78,12 @@
       },
       {
         "line": [
-          "41 Acme Rd",
-          "Suite 3"
+          "54 Chickering Dr.",
+          "Suite A"
         ],
-        "city": "BREWER",
-        "state": "ME",
-        "postalCode": "04412-1543"
+        "city": "BRATTLEBORO",
+        "state": "VT",
+        "postalCode": "05301-8805"
       },
       {
         "line": [
@@ -122,12 +96,38 @@
       },
       {
         "line": [
-          "655 Main Street",
-          "Suite 2"
+          "41 Acme Rd",
+          "Suite 3"
         ],
-        "city": "BENNINGTON",
+        "city": "BREWER",
+        "state": "ME",
+        "postalCode": "04412-1543"
+      },
+      {
+        "line": [
+          "409 Alfred St",
+          "Units 4 & 5"
+        ],
+        "city": "BIDDEFORD",
+        "state": "ME",
+        "postalCode": "04005-3756"
+      },
+      {
+        "line": [
+          "31 Lower Main Street",
+          "Suite 3"
+        ],
+        "city": "MORRISVILLE",
         "state": "VT",
-        "postalCode": "05201-2225"
+        "postalCode": "05661-6100"
+      },
+      {
+        "line": [
+          "462 Hegeman Ave"
+        ],
+        "city": "COLCHESTER",
+        "state": "VT",
+        "postalCode": "05446-3187"
       }
     ],
     "extension": [

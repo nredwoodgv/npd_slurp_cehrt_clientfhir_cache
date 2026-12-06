@@ -14,43 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366515496"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629272968"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902979081"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174537500"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1376644922"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114133485"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588737266"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942317631"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730117805"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114962461"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,15 +22,47 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114366333"
+        "value": "1366515496"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457663197"
+        "value": "1588737266"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174537500"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730117805"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1942317631"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902979081"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1629272968"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1114962461"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1114133485"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912965088"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1386716520"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -78,26 +74,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376820605"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1700831500"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386716520"
+        "value": "1376820605"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1457663197"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1114366333"
       }
     ],
     "address": [
-      {
-        "line": [
-          "64580 VAN DYKE SUTIE C"
-        ],
-        "city": "Washington",
-        "state": "MI",
-        "postalCode": "48095-2811"
-      },
       {
         "line": [
           "30795 23 MILE ROAD STE 207"
@@ -108,12 +100,11 @@
       },
       {
         "line": [
-          "20225 NINE MILE",
-          "SUITE A"
+          "64580 VAN DYKE SUTIE C"
         ],
-        "city": "ST CLAIR SHORES",
+        "city": "Washington",
         "state": "MI",
-        "postalCode": "48080-1775"
+        "postalCode": "48095-2811"
       },
       {
         "line": [
@@ -121,6 +112,15 @@
           "A2"
         ],
         "city": "SAINT CLAIR SHORES",
+        "state": "MI",
+        "postalCode": "48080-1775"
+      },
+      {
+        "line": [
+          "20225 NINE MILE",
+          "SUITE A"
+        ],
+        "city": "ST CLAIR SHORES",
         "state": "MI",
         "postalCode": "48080-1775"
       }

@@ -14,14 +14,40 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760566350"
+        "value": "1508818618"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508818618"
+        "value": "1760566350"
       }
     ],
     "address": [
+      {
+        "line": [
+          "115 Lincoln Street"
+        ],
+        "city": "FRAMINGHAM",
+        "state": "MA",
+        "postalCode": "01702-6358"
+      },
+      {
+        "line": [
+          "61 Lincoln St",
+          "Suite 101"
+        ],
+        "city": "FRAMINGHAM",
+        "state": "MA",
+        "postalCode": "01702-8264"
+      },
+      {
+        "line": [
+          "85 Lincoln Street",
+          "Ste 410"
+        ],
+        "city": "FRAMINGHAM",
+        "state": "MA",
+        "postalCode": "01702-8200"
+      },
       {
         "line": [
           "67 Union Street"
@@ -45,32 +71,6 @@
         "city": "FRAMINGHAM",
         "state": "MA",
         "postalCode": "01702-7033"
-      },
-      {
-        "line": [
-          "115 Lincoln Street"
-        ],
-        "city": "FRAMINGHAM",
-        "state": "MA",
-        "postalCode": "01702-6358"
-      },
-      {
-        "line": [
-          "85 Lincoln Street",
-          "Ste 410"
-        ],
-        "city": "FRAMINGHAM",
-        "state": "MA",
-        "postalCode": "01702-8200"
-      },
-      {
-        "line": [
-          "61 Lincoln St",
-          "Suite 101"
-        ],
-        "city": "FRAMINGHAM",
-        "state": "MA",
-        "postalCode": "01702-8264"
       }
     ],
     "extension": [

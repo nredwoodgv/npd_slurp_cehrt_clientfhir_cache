@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891755351"
+        "value": "1043501448"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043501448"
+        "value": "1891755351"
       }
     ],
     "address": [
@@ -29,14 +29,6 @@
         "city": "DOWNERS GROVE",
         "state": "IL",
         "postalCode": "60515-1500"
-      },
-      {
-        "line": [
-          "1044 N FRANCISCO"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60622-2743"
       },
       {
         "line": [
@@ -63,21 +55,29 @@
       },
       {
         "line": [
-          "3000 N HALSTED ST",
-          "SUITE 611"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60657-5188"
-      },
-      {
-        "line": [
           "2222 W DIVISION ST",
           "STE 355"
         ],
         "city": "CHICAGO",
         "state": "IL",
         "postalCode": "60622-2996"
+      },
+      {
+        "line": [
+          "1044 N FRANCISCO"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60622-2743"
+      },
+      {
+        "line": [
+          "3000 N HALSTED ST",
+          "SUITE 611"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60657-5188"
       }
     ],
     "extension": [

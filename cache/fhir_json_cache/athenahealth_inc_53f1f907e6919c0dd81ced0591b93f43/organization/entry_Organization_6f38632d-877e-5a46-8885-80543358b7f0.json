@@ -14,30 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1841878006"
+        "value": "1992383145"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992383145"
+        "value": "1841878006"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2435 Forest Dr"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29204-2026"
-      },
-      {
-        "line": [
-          "120 Gateway Corporate Blvd Columbia"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29203-9611"
-      },
       {
         "line": [
           "124 Battleship Road"
@@ -45,14 +29,6 @@
         "city": "CAMDEN",
         "state": "SC",
         "postalCode": "29020-2060"
-      },
-      {
-        "line": [
-          "1315 Roberts Street"
-        ],
-        "city": "CAMDEN",
-        "state": "SC",
-        "postalCode": "29020-3737"
       },
       {
         "line": [
@@ -64,7 +40,31 @@
       },
       {
         "line": [
+          "2435 Forest Dr"
+        ],
+        "city": "COLUMBIA",
+        "state": "SC",
+        "postalCode": "29204-2026"
+      },
+      {
+        "line": [
           "120 Gateway Corporate Blvd"
+        ],
+        "city": "COLUMBIA",
+        "state": "SC",
+        "postalCode": "29203-9611"
+      },
+      {
+        "line": [
+          "1315 Roberts Street"
+        ],
+        "city": "CAMDEN",
+        "state": "SC",
+        "postalCode": "29020-3737"
+      },
+      {
+        "line": [
+          "120 Gateway Corporate Blvd Columbia"
         ],
         "city": "COLUMBIA",
         "state": "SC",

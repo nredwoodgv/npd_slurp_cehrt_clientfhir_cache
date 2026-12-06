@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619095718"
+        "value": "1164540555"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164818977"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,17 +30,53 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164818977"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164540555"
+        "value": "1619095718"
       }
     ],
     "address": [
       {
         "line": [
+          "3559 PINE ST."
+        ],
+        "city": "DECKERVILLE",
+        "state": "MI",
+        "postalCode": "48427-7703"
+      },
+      {
+        "line": [
+          "3559 Pine Street"
+        ],
+        "city": "DECKERVILLE",
+        "state": "MI",
+        "postalCode": "48427-1111"
+      },
+      {
+        "line": [
           "3559 PINE ST"
+        ],
+        "city": "DECKERVILLE",
+        "state": "MI",
+        "postalCode": "48427-1111"
+      },
+      {
+        "line": [
+          "3559 Pine Street"
+        ],
+        "city": "DECKERVILLE",
+        "state": "MI",
+        "postalCode": "48427-7703"
+      },
+      {
+        "line": [
+          "3559 PINE ST"
+        ],
+        "city": "DECKERVILLE",
+        "state": "MI",
+        "postalCode": "48427-7703"
+      },
+      {
+        "line": [
+          "2030 Black River St."
         ],
         "city": "DECKERVILLE",
         "state": "MI",
@@ -57,46 +97,6 @@
         "city": "DECKERVILLE",
         "state": "MI",
         "postalCode": "48427-9425"
-      },
-      {
-        "line": [
-          "3559 PINE ST"
-        ],
-        "city": "DECKERVILLE",
-        "state": "MI",
-        "postalCode": "48427-7703"
-      },
-      {
-        "line": [
-          "3559 Pine Street"
-        ],
-        "city": "DECKERVILLE",
-        "state": "MI",
-        "postalCode": "48427-7703"
-      },
-      {
-        "line": [
-          "3559 Pine Street"
-        ],
-        "city": "DECKERVILLE",
-        "state": "MI",
-        "postalCode": "48427-1111"
-      },
-      {
-        "line": [
-          "3559 PINE ST."
-        ],
-        "city": "DECKERVILLE",
-        "state": "MI",
-        "postalCode": "48427-7703"
-      },
-      {
-        "line": [
-          "2030 Black River St."
-        ],
-        "city": "DECKERVILLE",
-        "state": "MI",
-        "postalCode": "48427-1111"
       }
     ],
     "extension": [

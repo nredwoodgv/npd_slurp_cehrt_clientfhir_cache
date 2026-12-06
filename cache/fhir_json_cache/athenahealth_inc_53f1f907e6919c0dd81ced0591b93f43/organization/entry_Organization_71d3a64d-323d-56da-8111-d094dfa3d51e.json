@@ -18,10 +18,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396046637"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1881850956"
       },
       {
@@ -31,17 +27,13 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1164698809"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1396046637"
       }
     ],
     "address": [
-      {
-        "line": [
-          "4421 Sun n Lake Blvd Ste B"
-        ],
-        "city": "SEBRING",
-        "state": "FL",
-        "postalCode": "33872-2172"
-      },
       {
         "line": [
           "5909 US Highway 27 N"
@@ -57,6 +49,14 @@
         "city": "LAKE PLACID",
         "state": "FL",
         "postalCode": "33852-7904"
+      },
+      {
+        "line": [
+          "4421 Sun n Lake Blvd Ste B"
+        ],
+        "city": "SEBRING",
+        "state": "FL",
+        "postalCode": "33872-2172"
       }
     ],
     "extension": [

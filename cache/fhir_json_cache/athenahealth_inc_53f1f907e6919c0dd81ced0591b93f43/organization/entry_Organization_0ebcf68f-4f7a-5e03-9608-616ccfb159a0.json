@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508677519"
+        "value": "1134939333"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1134939333"
+        "value": "1508677519"
       }
     ],
     "address": [
@@ -38,7 +38,7 @@
         ],
         "city": "LIVINGSTON",
         "state": "NJ",
-        "postalCode": "07039-4903"
+        "postalCode": "07039-4915"
       },
       {
         "line": [
@@ -47,7 +47,7 @@
         ],
         "city": "LIVINGSTON",
         "state": "NJ",
-        "postalCode": "07039-4915"
+        "postalCode": "07039-4903"
       },
       {
         "line": [
@@ -78,29 +78,12 @@
       },
       {
         "line": [
-          "70 S ORANGE AVE Suite 235"
-        ],
-        "city": "LIVINGSTON",
-        "state": "NJ",
-        "postalCode": "07039-4910"
-      },
-      {
-        "line": [
           "70 South Orange Avenue",
           "STE 235"
         ],
         "city": "LIVINGSTON",
         "state": "NJ",
         "postalCode": "07039-4910"
-      },
-      {
-        "line": [
-          "70 S ORANGE AVE",
-          "ST 235"
-        ],
-        "city": "LIVINGSTON",
-        "state": "NJ",
-        "postalCode": "07039-4915"
       },
       {
         "line": [
@@ -113,7 +96,24 @@
       },
       {
         "line": [
+          "70 S ORANGE AVE",
+          "ST 235"
+        ],
+        "city": "LIVINGSTON",
+        "state": "NJ",
+        "postalCode": "07039-4915"
+      },
+      {
+        "line": [
           "70 S ORANGE AVE"
+        ],
+        "city": "LIVINGSTON",
+        "state": "NJ",
+        "postalCode": "07039-4910"
+      },
+      {
+        "line": [
+          "70 S ORANGE AVE Suite 235"
         ],
         "city": "LIVINGSTON",
         "state": "NJ",

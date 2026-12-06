@@ -14,21 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       }
     ],
     "address": [
       {
         "line": [
-          "101 North US HWY 75"
+          "4616 US Hwy 75",
+          "Ste 170"
         ],
         "city": "DENISON",
         "state": "TX",
-        "postalCode": "75020-1544"
+        "postalCode": "75020-4582"
       },
       {
         "line": [
@@ -41,30 +42,12 @@
       },
       {
         "line": [
-          "9401 LBJ Frwy.",
-          "Ste 320"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75243-4546"
-      },
-      {
-        "line": [
-          "4616 US Hwy 75",
-          "Ste 170"
-        ],
-        "city": "DENISON",
-        "state": "TX",
-        "postalCode": "75020-4582"
-      },
-      {
-        "line": [
-          "124 East Hwy 80",
+          "3600 MATLOCK RD",
           "Ste 104"
         ],
-        "city": "FORNEY",
+        "city": "ARLINGTON",
         "state": "TX",
-        "postalCode": "75126-8607"
+        "postalCode": "76015-3679"
       },
       {
         "line": [
@@ -76,12 +59,20 @@
       },
       {
         "line": [
-          "3600 MATLOCK RD",
-          "Ste 104"
+          "101 North US HWY 75"
         ],
-        "city": "ARLINGTON",
+        "city": "DENISON",
         "state": "TX",
-        "postalCode": "76015-3679"
+        "postalCode": "75020-1544"
+      },
+      {
+        "line": [
+          "9401 LBJ Frwy.",
+          "Ste 320"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75243-4546"
       },
       {
         "line": [
@@ -91,6 +82,15 @@
         "city": "PLANO",
         "state": "TX",
         "postalCode": "75024-2741"
+      },
+      {
+        "line": [
+          "124 East Hwy 80",
+          "Ste 104"
+        ],
+        "city": "FORNEY",
+        "state": "TX",
+        "postalCode": "75126-8607"
       }
     ],
     "extension": [

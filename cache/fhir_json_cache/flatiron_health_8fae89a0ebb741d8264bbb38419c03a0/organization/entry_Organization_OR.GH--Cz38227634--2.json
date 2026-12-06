@@ -399,6 +399,10 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1154461622"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972523348"
       }
     ],
     "active": true,
@@ -858,6 +862,10 @@
       },
       {
         "system": "phone",
+        "value": "(631)676-7390"
+      },
+      {
+        "system": "phone",
         "value": "(631)998-2500"
       },
       {
@@ -947,10 +955,6 @@
       {
         "system": "phone",
         "value": "(516)482-0080"
-      },
-      {
-        "system": "phone",
-        "value": "(631)676-7390"
       },
       {
         "system": "phone",
@@ -1087,6 +1091,10 @@
       {
         "system": "phone",
         "value": "(347)899-8041"
+      },
+      {
+        "system": "phone",
+        "value": "(631)689-8333"
       }
     ],
     "address": [
@@ -2726,17 +2734,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "41 Bay Avenue"
-        ],
-        "city": "East Moriches",
-        "state": "NY",
-        "postalCode": "11940",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "248-18 Union Turnpike"
         ],
         "city": "Bellerose",
@@ -3343,6 +3340,17 @@
         "city": "New York",
         "state": "NY",
         "postalCode": "10028",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "518 Hawkins Avenue"
+        ],
+        "city": "Lake Ronkonkoma",
+        "state": "NY",
+        "postalCode": "11779",
         "country": "USA"
       },
       {
@@ -4497,17 +4505,6 @@
         "city": "Port Jefferson",
         "state": "NY",
         "postalCode": "11777",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "518 Hawkins Avenue"
-        ],
-        "city": "Lake Ronkonkoma",
-        "state": "NY",
-        "postalCode": "11779",
         "country": "USA"
       },
       {
@@ -6151,6 +6148,40 @@
         "city": "Brooklyn",
         "state": "NY",
         "postalCode": "11215",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "41 Bay Avenue"
+        ],
+        "city": "East Moriches",
+        "state": "NY",
+        "postalCode": "11940",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "101 Nicolls Road"
+        ],
+        "city": "Stony Brook",
+        "state": "NY",
+        "postalCode": "11794-0001",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "210 East 86th Street",
+          "6th Floor"
+        ],
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10028-3003",
         "country": "USA"
       }
     ],

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881981033"
+        "value": "1598929135"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598929135"
+        "value": "1902043433"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902043433"
+        "value": "1881981033"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,6 +38,14 @@
       }
     ],
     "address": [
+      {
+        "line": [
+          "114 Saundersville Rd"
+        ],
+        "city": "Hendersonville",
+        "state": "TN",
+        "postalCode": "37075-2480"
+      },
       {
         "line": [
           "114 Saundersville Road"
@@ -53,14 +61,6 @@
         "city": "HENDERSONVILLE",
         "state": "TN",
         "postalCode": "37075-3058"
-      },
-      {
-        "line": [
-          "114 Saundersville Rd"
-        ],
-        "city": "Hendersonville",
-        "state": "TN",
-        "postalCode": "37075-2480"
       }
     ],
     "extension": [

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942860176"
+        "value": "1346244688"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,21 +22,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679501746"
+        "value": "1942860176"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346244688"
+        "value": "1679501746"
       }
     ],
     "address": [
       {
         "line": [
-          "24500 NORTHWEST FWY"
+          "1441 Woodstead Crt Ste 100"
         ],
-        "city": "CYPRESS",
+        "city": "The Woodlands",
         "state": "TX",
-        "postalCode": "77429-2199"
+        "postalCode": "77380-1410"
       },
       {
         "line": [
@@ -48,28 +48,11 @@
       },
       {
         "line": [
-          "20203 BRIDGELAND CREEK PKWY",
-          "STE 200"
+          "24500 NORTHWEST FWY"
         ],
         "city": "CYPRESS",
         "state": "TX",
-        "postalCode": "77433-0812"
-      },
-      {
-        "line": [
-          "601 ROCKMEAD DR STE 100"
-        ],
-        "city": "KINGWOOD",
-        "state": "TX",
-        "postalCode": "77339-2107"
-      },
-      {
-        "line": [
-          "20203 Bridgeland Creek Pkwy, Ste 200"
-        ],
-        "city": "CYPRESS",
-        "state": "TX",
-        "postalCode": "77433-0812"
+        "postalCode": "77429-2199"
       },
       {
         "line": [
@@ -81,7 +64,48 @@
       },
       {
         "line": [
-          "22999 Hwy 59 North"
+          "300 KINGWOOD MEDICAL DRIVE"
+        ],
+        "city": "KINGWOOD",
+        "state": "TX",
+        "postalCode": "77339-6400"
+      },
+      {
+        "line": [
+          "18951 MEMORIAL NORTH"
+        ],
+        "city": "HUMBLE",
+        "state": "TX",
+        "postalCode": "77338-4217"
+      },
+      {
+        "line": [
+          "3301 SPRING STUEBNER RD",
+          "STE 100"
+        ],
+        "city": "SPRING",
+        "state": "TX",
+        "postalCode": "77389-5195"
+      },
+      {
+        "line": [
+          "27800 Northwest Frwy"
+        ],
+        "city": "CYPRESS",
+        "state": "TX",
+        "postalCode": "77433-5302"
+      },
+      {
+        "line": [
+          "10425 HUFFMEISTER RD STE 320"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77065-3429"
+      },
+      {
+        "line": [
+          "601 ROCKMEAD DR STE 100"
         ],
         "city": "KINGWOOD",
         "state": "TX",
@@ -97,27 +121,11 @@
       },
       {
         "line": [
-          "300 KINGWOOD MEDICAL DRIVE"
+          "22999 Hwy 59 North"
         ],
         "city": "KINGWOOD",
         "state": "TX",
-        "postalCode": "77339-6400"
-      },
-      {
-        "line": [
-          "1441 Woodstead Crt Ste 100"
-        ],
-        "city": "The Woodlands",
-        "state": "TX",
-        "postalCode": "77380-1410"
-      },
-      {
-        "line": [
-          "27800 Northwest Frwy"
-        ],
-        "city": "CYPRESS",
-        "state": "TX",
-        "postalCode": "77433-5302"
+        "postalCode": "77339-2107"
       },
       {
         "line": [
@@ -129,20 +137,20 @@
       },
       {
         "line": [
-          "3301 SPRING STUEBNER RD",
-          "STE 100"
+          "20203 Bridgeland Creek Pkwy, Ste 200"
         ],
-        "city": "SPRING",
+        "city": "CYPRESS",
         "state": "TX",
-        "postalCode": "77389-5195"
+        "postalCode": "77433-0812"
       },
       {
         "line": [
-          "18951 MEMORIAL NORTH"
+          "20203 BRIDGELAND CREEK PKWY",
+          "STE 200"
         ],
-        "city": "HUMBLE",
+        "city": "CYPRESS",
         "state": "TX",
-        "postalCode": "77338-4217"
+        "postalCode": "77433-0812"
       },
       {
         "line": [
@@ -151,14 +159,6 @@
         "city": "HOUSTON",
         "state": "TX",
         "postalCode": "77065-3840"
-      },
-      {
-        "line": [
-          "10425 HUFFMEISTER RD STE 320"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77065-3429"
       }
     ],
     "extension": [

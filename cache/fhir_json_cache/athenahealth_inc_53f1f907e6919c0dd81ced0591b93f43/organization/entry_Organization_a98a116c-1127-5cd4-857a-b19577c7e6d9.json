@@ -14,15 +14,23 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053373951"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
+        "value": "1750302923"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1669801585"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730484031"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053373951"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124080320"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,19 +42,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750302923"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
+        "value": "1881656247"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1215999511"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -56,23 +56,7 @@
     "address": [
       {
         "line": [
-          "607 W Lassater"
-        ],
-        "city": "CENTERVILLE",
-        "state": "TX",
-        "postalCode": "75833-1959"
-      },
-      {
-        "line": [
-          "600 N. Park"
-        ],
-        "city": "BRENHAM",
-        "state": "TX",
-        "postalCode": "77833-2610"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Dr Set 270"
+          "1602 Rock Prairie Dr Ste 270"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
@@ -88,23 +72,15 @@
       },
       {
         "line": [
-          "600 N Park"
+          "500 E Washington"
         ],
-        "city": "BRENHAM",
+        "city": "NAVASOTA",
         "state": "TX",
-        "postalCode": "77833-2610"
+        "postalCode": "77868-3001"
       },
       {
         "line": [
-          "1602 Rock Prairie Ste 2660"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-5990"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Dr Ste 270"
+          "1602 Rock Prairie Dr Set 270"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
@@ -120,27 +96,11 @@
       },
       {
         "line": [
-          "500 E Washington"
+          "607 W Lassater"
         ],
-        "city": "NAVASOTA",
+        "city": "CENTERVILLE",
         "state": "TX",
-        "postalCode": "77868-3001"
-      },
-      {
-        "line": [
-          "1721 Birmingham Drive"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-4082"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Rd Ste 130B"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-8789"
+        "postalCode": "75833-1959"
       },
       {
         "line": [
@@ -149,30 +109,6 @@
         "city": "BUFFALO",
         "state": "TX",
         "postalCode": "75831-3490"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Ste 2400"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-0001"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Ste 4400"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-5986"
-      },
-      {
-        "line": [
-          "1602 E Rock Prairie Ste 460"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-8309"
       },
       {
         "line": [
@@ -192,7 +128,23 @@
       },
       {
         "line": [
-          "1602 Rock Prairie Dr Ste 460"
+          "600 N. Park"
+        ],
+        "city": "BRENHAM",
+        "state": "TX",
+        "postalCode": "77833-2610"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Rd Ste 130B"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-8789"
+      },
+      {
+        "line": [
+          "1602 E Rock Prairie Ste 460"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
@@ -200,11 +152,11 @@
       },
       {
         "line": [
-          "1602 Rock Prairie Ste 4000"
+          "1602 Rock Prairie Ste 2400"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77845-5991"
+        "postalCode": "77845-0001"
       },
       {
         "line": [
@@ -213,6 +165,54 @@
         "city": "COLLEGE STATION",
         "state": "TX",
         "postalCode": "77845-0001"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Dr Ste 460"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-8309"
+      },
+      {
+        "line": [
+          "1721 Birmingham Drive"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-4082"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Ste 4400"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-5986"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Ste 2660"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-5990"
+      },
+      {
+        "line": [
+          "600 N Park"
+        ],
+        "city": "BRENHAM",
+        "state": "TX",
+        "postalCode": "77833-2610"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Ste 4000"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-5991"
       }
     ],
     "extension": [

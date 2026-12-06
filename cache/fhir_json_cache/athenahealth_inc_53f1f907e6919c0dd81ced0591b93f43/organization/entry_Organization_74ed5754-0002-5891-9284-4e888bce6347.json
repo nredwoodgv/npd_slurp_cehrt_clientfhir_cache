@@ -18,15 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881025393"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1053346163"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750472429"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639278286"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,26 +30,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1245321819"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881025393"
+        "value": "1750472429"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1821022385"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1245321819"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1639278286"
       }
     ],
     "address": [
-      {
-        "line": [
-          "200 COMMODORE ST"
-        ],
-        "city": "PRATT",
-        "state": "KS",
-        "postalCode": "67124-2903"
-      },
       {
         "line": [
           "485 N KS Highway 2"
@@ -61,6 +53,14 @@
         "city": "ANTHONY",
         "state": "KS",
         "postalCode": "67003-2526"
+      },
+      {
+        "line": [
+          "200 COMMODORE ST"
+        ],
+        "city": "PRATT",
+        "state": "KS",
+        "postalCode": "67124-2903"
       }
     ],
     "extension": [

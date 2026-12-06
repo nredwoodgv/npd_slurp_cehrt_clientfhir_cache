@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205605342"
+        "value": "1205835485"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205835485"
+        "value": "1205605342"
       }
     ],
     "address": [
@@ -32,27 +32,27 @@
       },
       {
         "line": [
-          "8301 BARRON ST"
+          "4601 MARTIN LUTHER KING JR AVE SW"
         ],
-        "city": "TAKOMA PARK",
-        "state": "MD",
-        "postalCode": "20912-7363"
+        "city": "WASHINGTON",
+        "state": "DC",
+        "postalCode": "20032-1131"
       },
       {
         "line": [
-          "13515 GEORGIA AVE"
-        ],
-        "city": "SILVER SPRING",
-        "state": "MD",
-        "postalCode": "20906-5244"
-      },
-      {
-        "line": [
-          "5800 GENESIS LN"
+          "2100B WHITTIER DR"
         ],
         "city": "FREDERICK",
         "state": "MD",
-        "postalCode": "21703-5116"
+        "postalCode": "21702-3188"
+      },
+      {
+        "line": [
+          "45 SAINT PATRICKS DR"
+        ],
+        "city": "WALDORF",
+        "state": "MD",
+        "postalCode": "20603-4507"
       },
       {
         "line": [
@@ -72,19 +72,11 @@
       },
       {
         "line": [
-          "2100B WHITTIER DR"
+          "13515 GEORGIA AVE"
         ],
-        "city": "FREDERICK",
+        "city": "SILVER SPRING",
         "state": "MD",
-        "postalCode": "21702-3188"
-      },
-      {
-        "line": [
-          "9001 WOODYARD RD STE C"
-        ],
-        "city": "CLINTON",
-        "state": "MD",
-        "postalCode": "20735-4264"
+        "postalCode": "20906-5244"
       },
       {
         "line": [
@@ -96,14 +88,6 @@
       },
       {
         "line": [
-          "4601 MARTIN LUTHER KING JR AVE SW"
-        ],
-        "city": "WASHINGTON",
-        "state": "DC",
-        "postalCode": "20032-1131"
-      },
-      {
-        "line": [
           "2480 WATERSIDE DR"
         ],
         "city": "FREDERICK",
@@ -112,11 +96,27 @@
       },
       {
         "line": [
-          "45 SAINT PATRICKS DR"
+          "9001 WOODYARD RD STE C"
         ],
-        "city": "WALDORF",
+        "city": "CLINTON",
         "state": "MD",
-        "postalCode": "20603-4507"
+        "postalCode": "20735-4264"
+      },
+      {
+        "line": [
+          "8301 BARRON ST"
+        ],
+        "city": "TAKOMA PARK",
+        "state": "MD",
+        "postalCode": "20912-7363"
+      },
+      {
+        "line": [
+          "5800 GENESIS LN"
+        ],
+        "city": "FREDERICK",
+        "state": "MD",
+        "postalCode": "21703-5116"
       }
     ],
     "extension": [

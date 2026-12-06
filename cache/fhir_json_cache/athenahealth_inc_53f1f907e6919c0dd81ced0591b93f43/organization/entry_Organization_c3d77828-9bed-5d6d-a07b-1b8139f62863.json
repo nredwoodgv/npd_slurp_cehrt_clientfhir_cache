@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1427569524"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1316334139"
       },
       {
@@ -27,37 +31,9 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1093102816"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427569524"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2706 OGDEN ROAD"
-        ],
-        "city": "ROANOKE",
-        "state": "VA",
-        "postalCode": "24018-0600"
-      },
-      {
-        "line": [
-          "2400 LEE HIGHWAY"
-        ],
-        "city": "PULASKI",
-        "state": "VA",
-        "postalCode": "24301-2326"
-      },
-      {
-        "line": [
-          "1 ARH LANE"
-        ],
-        "city": "LOW MOOR",
-        "state": "VA",
-        "postalCode": "24457-0007"
-      },
       {
         "line": [
           "3700 SOUTH MAIN STREET"
@@ -73,6 +49,30 @@
         "city": "SALEM",
         "state": "VA",
         "postalCode": "24153-7474"
+      },
+      {
+        "line": [
+          "2706 OGDEN ROAD"
+        ],
+        "city": "ROANOKE",
+        "state": "VA",
+        "postalCode": "24018-0600"
+      },
+      {
+        "line": [
+          "1 ARH LANE"
+        ],
+        "city": "LOW MOOR",
+        "state": "VA",
+        "postalCode": "24457-0007"
+      },
+      {
+        "line": [
+          "2400 LEE HIGHWAY"
+        ],
+        "city": "PULASKI",
+        "state": "VA",
+        "postalCode": "24301-2326"
       }
     ],
     "extension": [

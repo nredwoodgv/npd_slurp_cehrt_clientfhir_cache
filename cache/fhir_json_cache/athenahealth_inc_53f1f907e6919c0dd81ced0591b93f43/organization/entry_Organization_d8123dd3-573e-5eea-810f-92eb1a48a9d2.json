@@ -18,11 +18,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1841225091"
+        "value": "1063608701"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063608701"
+        "value": "1073059523"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1740715507"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962821223"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,15 +42,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1740715507"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073059523"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962821223"
+        "value": "1841225091"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -54,31 +54,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "24440 Stone Springs Blvd"
-        ],
-        "city": "DULLES",
-        "state": "VA",
-        "postalCode": "20166-2247"
-      },
-      {
-        "line": [
-          "8700 Sudley Rd"
-        ],
-        "city": "MANASSAS",
-        "state": "VA",
-        "postalCode": "20110-4418"
-      },
-      {
-        "line": [
-          "3834 South Emerson Ave",
-          "Bldg C Suite 100"
-        ],
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "postalCode": "46203-5902"
-      },
       {
         "line": [
           "5 Garrett Ave"
@@ -97,19 +72,35 @@
       },
       {
         "line": [
+          "5825 Harrison Boulevard"
+        ],
+        "city": "OGDEN",
+        "state": "UT",
+        "postalCode": "84403-4316"
+      },
+      {
+        "line": [
+          "501 Sunset Lane"
+        ],
+        "city": "CULPEPER",
+        "state": "VA",
+        "postalCode": "22701-3917"
+      },
+      {
+        "line": [
+          "200 Memorial Avenue"
+        ],
+        "city": "WESTMINSTER",
+        "state": "MD",
+        "postalCode": "21157-5726"
+      },
+      {
+        "line": [
           "444 North Main Street"
         ],
         "city": "AKRON",
         "state": "OH",
         "postalCode": "44310-3110"
-      },
-      {
-        "line": [
-          "15225 Heathcote Blvd"
-        ],
-        "city": "HAYMARKET",
-        "state": "VA",
-        "postalCode": "20169-6264"
       },
       {
         "line": [
@@ -121,11 +112,27 @@
       },
       {
         "line": [
-          "200 Memorial Avenue"
+          "100 Hospital Rd"
         ],
-        "city": "WESTMINSTER",
+        "city": "PRINCE FREDERICK",
         "state": "MD",
-        "postalCode": "21157-5726"
+        "postalCode": "20678-4017"
+      },
+      {
+        "line": [
+          "4700 Quinn Dr"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40216-2943"
+      },
+      {
+        "line": [
+          "8700 Sudley Rd"
+        ],
+        "city": "MANASSAS",
+        "state": "VA",
+        "postalCode": "20110-4418"
       },
       {
         "line": [
@@ -141,55 +148,24 @@
         ],
         "city": "CARSON CITY",
         "state": "NV",
-        "postalCode": "89703-4624"
-      },
-      {
-        "line": [
-          "4700 Quinn Dr"
-        ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40216-2943"
-      },
-      {
-        "line": [
-          "5825 Harrison Boulevard"
-        ],
-        "city": "OGDEN",
-        "state": "UT",
-        "postalCode": "84403-4316"
-      },
-      {
-        "line": [
-          "1600 Medical Parkway"
-        ],
-        "city": "CARSON CITY",
-        "state": "NV",
         "postalCode": "89703-4625"
       },
       {
         "line": [
-          "3580 West 9000 South"
+          "15225 Heathcote Blvd"
         ],
-        "city": "WEST JORDAN",
-        "state": "UT",
-        "postalCode": "84088-8812"
+        "city": "HAYMARKET",
+        "state": "VA",
+        "postalCode": "20169-6264"
       },
       {
         "line": [
-          "8401 Market Street"
+          "3834 South Emerson Ave",
+          "Bldg C Suite 100"
         ],
-        "city": "YOUNGSTOWN",
-        "state": "OH",
-        "postalCode": "44512-6777"
-      },
-      {
-        "line": [
-          "100 Hospital Rd"
-        ],
-        "city": "PRINCE FREDERICK",
-        "state": "MD",
-        "postalCode": "20678-4017"
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "postalCode": "46203-5902"
       },
       {
         "line": [
@@ -209,11 +185,35 @@
       },
       {
         "line": [
-          "501 Sunset Lane"
+          "3580 West 9000 South"
         ],
-        "city": "CULPEPER",
+        "city": "WEST JORDAN",
+        "state": "UT",
+        "postalCode": "84088-8812"
+      },
+      {
+        "line": [
+          "1600 Medical Parkway"
+        ],
+        "city": "CARSON CITY",
+        "state": "NV",
+        "postalCode": "89703-4624"
+      },
+      {
+        "line": [
+          "8401 Market Street"
+        ],
+        "city": "YOUNGSTOWN",
+        "state": "OH",
+        "postalCode": "44512-6777"
+      },
+      {
+        "line": [
+          "24440 Stone Springs Blvd"
+        ],
+        "city": "DULLES",
         "state": "VA",
-        "postalCode": "22701-3917"
+        "postalCode": "20166-2247"
       }
     ],
     "extension": [

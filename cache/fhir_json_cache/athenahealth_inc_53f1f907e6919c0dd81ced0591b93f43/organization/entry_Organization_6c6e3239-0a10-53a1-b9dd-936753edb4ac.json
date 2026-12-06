@@ -14,11 +14,27 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902857352"
+        "value": "1619928165"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1144271586"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1952177446"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730790551"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326099763"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962453308"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +46,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962453308"
+        "value": "1043261498"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,31 +54,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043261498"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619928165"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730790551"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1144271586"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326099763"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912495375"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528336302"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -74,18 +66,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1528336302"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1982963344"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902857352"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3801 East Hwy 98"
-        ],
-        "city": "Port Saint Joe",
-        "state": "FL",
-        "postalCode": "32456-5318"
-      },
       {
         "line": [
           "3871 E Hwy 98"
@@ -106,15 +98,15 @@
         "line": [
           "3801 E Hwy 98"
         ],
-        "city": "Port St Joe",
+        "city": "PORT SAINT JOE",
         "state": "FL",
         "postalCode": "32456-5318"
       },
       {
         "line": [
-          "3871 E Hwy 98"
+          "3801 E Hwy 98"
         ],
-        "city": "Port Saint Joe",
+        "city": "Port St Joe",
         "state": "FL",
         "postalCode": "32456-5318"
       },
@@ -128,9 +120,17 @@
       },
       {
         "line": [
-          "3801 E Hwy 98"
+          "3871 E Hwy 98"
         ],
-        "city": "PORT SAINT JOE",
+        "city": "Port Saint Joe",
+        "state": "FL",
+        "postalCode": "32456-5318"
+      },
+      {
+        "line": [
+          "3801 East Hwy 98"
+        ],
+        "city": "Port Saint Joe",
         "state": "FL",
         "postalCode": "32456-5318"
       }

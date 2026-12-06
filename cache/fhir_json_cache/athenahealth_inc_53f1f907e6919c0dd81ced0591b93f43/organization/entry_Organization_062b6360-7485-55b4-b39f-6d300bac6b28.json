@@ -18,19 +18,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952340911"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1457863565"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154584373"
+        "value": "1376862151"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760599906"
+        "value": "1952340911"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902002272"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,7 +38,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902002272"
+        "value": "1154584373"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962933416"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,22 +54,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376862151"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962933416"
+        "value": "1760599906"
       }
     ],
     "address": [
-      {
-        "line": [
-          "141 Port Sheldon"
-        ],
-        "city": "GRANDVILLE",
-        "state": "MI",
-        "postalCode": "49418-2149"
-      },
       {
         "line": [
           "2708 Meyer SW"
@@ -73,14 +65,6 @@
         "city": "WYOMING",
         "state": "MI",
         "postalCode": "49519-2333"
-      },
-      {
-        "line": [
-          "2115 84th Street SW"
-        ],
-        "city": "BYRON CENTER",
-        "state": "MI",
-        "postalCode": "49315-9357"
       },
       {
         "line": [
@@ -92,11 +76,11 @@
       },
       {
         "line": [
-          "887 OakCrest Lane"
+          "141 Port Sheldon"
         ],
-        "city": "JENISON",
+        "city": "GRANDVILLE",
         "state": "MI",
-        "postalCode": "49428-8348"
+        "postalCode": "49418-2149"
       },
       {
         "line": [
@@ -113,6 +97,22 @@
         "city": "GRAND RAPIDS",
         "state": "MI",
         "postalCode": "49546-3626"
+      },
+      {
+        "line": [
+          "2115 84th Street SW"
+        ],
+        "city": "BYRON CENTER",
+        "state": "MI",
+        "postalCode": "49315-9357"
+      },
+      {
+        "line": [
+          "887 OakCrest Lane"
+        ],
+        "city": "JENISON",
+        "state": "MI",
+        "postalCode": "49428-8348"
       }
     ],
     "extension": [

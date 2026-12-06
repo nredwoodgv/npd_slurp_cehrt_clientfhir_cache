@@ -18,31 +18,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285189027"
+        "value": "1922685569"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922685569"
+        "value": "1285189027"
       }
     ],
     "address": [
       {
         "line": [
-          "99 N LA CIENEGA BLVD",
-          "STE 306"
+          "155 N SAN VICENTE BLVD FL 1"
         ],
         "city": "BEVERLY HILLS",
         "state": "CA",
-        "postalCode": "90211-2285"
-      },
-      {
-        "line": [
-          "255 Greenwich Street",
-          "5th Floor, Ste 520"
-        ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10007-2422"
+        "postalCode": "90211-2303"
       },
       {
         "line": [
@@ -54,20 +44,36 @@
       },
       {
         "line": [
-          "1000 N SEPULVEDA BLVD STE 150",
-          "Suite 150"
+          "205 E 68TH ST",
+          "Suite 1C"
         ],
-        "city": "MANHATTAN BEACH",
-        "state": "CA",
-        "postalCode": "90266-5974"
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10065-5735"
       },
       {
         "line": [
-          "760 MONTAUK HWY BLDG 2C"
+          "135 E 57TH ST FL 4"
         ],
-        "city": "WATER MILL",
+        "city": "NEW YORK",
         "state": "NY",
-        "postalCode": "11976-2600"
+        "postalCode": "10022-2050"
+      },
+      {
+        "line": [
+          "1005 VAN NESS AVE"
+        ],
+        "city": "SAN FRANCISCO",
+        "state": "CA",
+        "postalCode": "94109-6981"
+      },
+      {
+        "line": [
+          "3250 NE 1ST AVE STE 305"
+        ],
+        "city": "MIAMI",
+        "state": "FL",
+        "postalCode": "33137-4295"
       },
       {
         "line": [
@@ -87,27 +93,21 @@
       },
       {
         "line": [
-          "170 East 77TH ST"
+          "255 Greenwich Street",
+          "5th Floor, Ste 520"
         ],
         "city": "NEW YORK",
         "state": "NY",
-        "postalCode": "10075-1912"
+        "postalCode": "10007-2422"
       },
       {
         "line": [
-          "3250 NE 1ST AVE STE 305"
+          "2811 WILSHIRE BLVD",
+          "STE 850"
         ],
-        "city": "MIAMI",
-        "state": "FL",
-        "postalCode": "33137-4295"
-      },
-      {
-        "line": [
-          "155 N SAN VICENTE BLVD FL 1"
-        ],
-        "city": "BEVERLY HILLS",
+        "city": "SANTA MONICA",
         "state": "CA",
-        "postalCode": "90211-2303"
+        "postalCode": "90403-4812"
       },
       {
         "line": [
@@ -119,20 +119,20 @@
       },
       {
         "line": [
-          "11 E 22nd St., 3rd Floor"
+          "155 N SAN VICENTE BLVD"
         ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10010-5337"
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90211-2303"
       },
       {
         "line": [
-          "205 E 68TH ST",
-          "Suite 1C"
+          "350 ROYAL PALM WAY",
+          "STE 202"
         ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10065-5735"
+        "city": "PALM BEACH",
+        "state": "FL",
+        "postalCode": "33480-4327"
       },
       {
         "line": [
@@ -144,28 +144,53 @@
       },
       {
         "line": [
-          "1005 VAN NESS AVE"
+          "1000 N SEPULVEDA BLVD STE 150",
+          "Suite 150"
         ],
-        "city": "SAN FRANCISCO",
+        "city": "MANHATTAN BEACH",
         "state": "CA",
-        "postalCode": "94109-6981"
+        "postalCode": "90266-5974"
       },
       {
         "line": [
-          "135 E 57TH ST FL 4"
+          "11 E 22nd St., 3rd Floor"
         ],
         "city": "NEW YORK",
         "state": "NY",
-        "postalCode": "10022-2050"
+        "postalCode": "10010-5337"
       },
       {
         "line": [
-          "350 ROYAL PALM WAY",
-          "STE 202"
+          "760 MONTAUK HWY BLDG 2C"
         ],
-        "city": "PALM BEACH",
-        "state": "FL",
-        "postalCode": "33480-4327"
+        "city": "WATER MILL",
+        "state": "NY",
+        "postalCode": "11976-2600"
+      },
+      {
+        "line": [
+          "99 N LA CIENEGA BLVD",
+          "STE 306"
+        ],
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90211-2285"
+      },
+      {
+        "line": [
+          "170 East 77th St"
+        ],
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10075-1912"
+      },
+      {
+        "line": [
+          "170 East 77TH ST"
+        ],
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10075-1912"
       },
       {
         "line": [
@@ -184,31 +209,6 @@
         "city": "NEW YORK",
         "state": "NY",
         "postalCode": "10001-0268"
-      },
-      {
-        "line": [
-          "155 N SAN VICENTE BLVD"
-        ],
-        "city": "BEVERLY HILLS",
-        "state": "CA",
-        "postalCode": "90211-2303"
-      },
-      {
-        "line": [
-          "170 East 77th St"
-        ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10075-1912"
-      },
-      {
-        "line": [
-          "2811 WILSHIRE BLVD",
-          "STE 850"
-        ],
-        "city": "SANTA MONICA",
-        "state": "CA",
-        "postalCode": "90403-4812"
       }
     ],
     "extension": [

@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114962461"
+        "value": "1114133485"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629272968"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366515496"
+        "value": "1174537500"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +26,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942317631"
+        "value": "1114962461"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,7 +42,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174537500"
+        "value": "1942317631"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -54,10 +50,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114133485"
+        "value": "1366515496"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1629272968"
       }
     ],
     "address": [
+      {
+        "line": [
+          "42855 Garfield Ste 112"
+        ],
+        "city": "Clinton Township",
+        "state": "MI",
+        "postalCode": "48038-1100"
+      },
       {
         "line": [
           "7633 E Jefferson Ste 189"
@@ -65,6 +73,14 @@
         "city": "Detroit",
         "state": "MI",
         "postalCode": "48214-2977"
+      },
+      {
+        "line": [
+          "11900 East 12 Mile Rd Ste 208"
+        ],
+        "city": "Warren",
+        "state": "MI",
+        "postalCode": "48093-3490"
       },
       {
         "line": [
@@ -81,22 +97,6 @@
         "city": "Warren",
         "state": "MI",
         "postalCode": "48093-2350"
-      },
-      {
-        "line": [
-          "42855 Garfield Ste 112"
-        ],
-        "city": "Clinton Township",
-        "state": "MI",
-        "postalCode": "48038-1100"
-      },
-      {
-        "line": [
-          "11900 East 12 Mile Rd Ste 208"
-        ],
-        "city": "Warren",
-        "state": "MI",
-        "postalCode": "48093-3490"
       }
     ],
     "extension": [

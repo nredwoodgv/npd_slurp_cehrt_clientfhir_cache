@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750821369"
+        "value": "1326418245"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326418245"
+        "value": "1750821369"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -36,6 +36,14 @@
     "address": [
       {
         "line": [
+          "635 E Broad St"
+        ],
+        "city": "BETHLEHEM",
+        "state": "PA",
+        "postalCode": "18018-6332"
+      },
+      {
+        "line": [
           "1101 Northampton St"
         ],
         "city": "EASTON",
@@ -44,11 +52,11 @@
       },
       {
         "line": [
-          "635 E Broad St"
+          "160 Hamilton St"
         ],
-        "city": "BETHLEHEM",
+        "city": "ALLENTOWN",
         "state": "PA",
-        "postalCode": "18018-6332"
+        "postalCode": "18101-1948"
       },
       {
         "line": [
@@ -60,11 +68,39 @@
       },
       {
         "line": [
-          "160 Hamilton St"
+          "635 E Broad St",
+          "340B00131100LV"
+        ],
+        "city": "BETHLEHEM",
+        "state": "PA",
+        "postalCode": "18018-6332"
+      },
+      {
+        "line": [
+          "218 North 2nd Street",
+          "340B00131100LV"
+        ],
+        "city": "ALLENTOWN",
+        "state": "PA",
+        "postalCode": "18102-3508"
+      },
+      {
+        "line": [
+          "160 HAMILTON ST",
+          "340B00131100LV"
         ],
         "city": "ALLENTOWN",
         "state": "PA",
         "postalCode": "18101-1948"
+      },
+      {
+        "line": [
+          "1101 Northampton St",
+          "Ste 102"
+        ],
+        "city": "EASTON",
+        "state": "PA",
+        "postalCode": "18042-4152"
       },
       {
         "line": [
@@ -77,12 +113,12 @@
       },
       {
         "line": [
-          "635 E Broad St",
+          "1210 East 4th Street",
           "340B00131100LV"
         ],
         "city": "BETHLEHEM",
         "state": "PA",
-        "postalCode": "18018-6332"
+        "postalCode": "18015-2016"
       },
       {
         "line": [
@@ -100,42 +136,6 @@
         "city": "EASTON",
         "state": "PA",
         "postalCode": "18042-4152"
-      },
-      {
-        "line": [
-          "160 HAMILTON ST",
-          "340B00131100LV"
-        ],
-        "city": "ALLENTOWN",
-        "state": "PA",
-        "postalCode": "18101-1948"
-      },
-      {
-        "line": [
-          "218 North 2nd Street",
-          "340B00131100LV"
-        ],
-        "city": "ALLENTOWN",
-        "state": "PA",
-        "postalCode": "18102-3508"
-      },
-      {
-        "line": [
-          "1101 Northampton St",
-          "Ste 102"
-        ],
-        "city": "EASTON",
-        "state": "PA",
-        "postalCode": "18042-4152"
-      },
-      {
-        "line": [
-          "1210 East 4th Street",
-          "340B00131100LV"
-        ],
-        "city": "BETHLEHEM",
-        "state": "PA",
-        "postalCode": "18015-2016"
       }
     ],
     "extension": [

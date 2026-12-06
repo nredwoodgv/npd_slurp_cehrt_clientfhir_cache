@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063229458"
+        "value": "1699143800"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699143800"
+        "value": "1063229458"
       }
     ],
     "address": [
@@ -29,22 +29,6 @@
         "city": "BENNINGTON",
         "state": "VT",
         "postalCode": "05201-9041"
-      },
-      {
-        "line": [
-          "2 Blackberry Lane"
-        ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-2300"
-      },
-      {
-        "line": [
-          "16 Danforth Street"
-        ],
-        "city": "HOOSICK FALLS",
-        "state": "NY",
-        "postalCode": "12090-1226"
       },
       {
         "line": [
@@ -72,14 +56,6 @@
       },
       {
         "line": [
-          "21 Danforth Street"
-        ],
-        "city": "HOOSICK FALLS",
-        "state": "NY",
-        "postalCode": "12090-1226"
-      },
-      {
-        "line": [
           "100 Hospital Drive"
         ],
         "city": "BENNINGTON",
@@ -88,11 +64,35 @@
       },
       {
         "line": [
-          "160 Hospital Dr"
+          "16 Danforth Street"
+        ],
+        "city": "HOOSICK FALLS",
+        "state": "NY",
+        "postalCode": "12090-1226"
+      },
+      {
+        "line": [
+          "2 Blackberry Lane"
         ],
         "city": "BENNINGTON",
         "state": "VT",
-        "postalCode": "05201-2279"
+        "postalCode": "05201-2300"
+      },
+      {
+        "line": [
+          "19 Danforth Street"
+        ],
+        "city": "HOOSICK FALLS",
+        "state": "NY",
+        "postalCode": "12090-1223"
+      },
+      {
+        "line": [
+          "21 Danforth Street"
+        ],
+        "city": "HOOSICK FALLS",
+        "state": "NY",
+        "postalCode": "12090-1226"
       },
       {
         "line": [
@@ -104,11 +104,11 @@
       },
       {
         "line": [
-          "19 Danforth Street"
+          "160 Hospital Dr"
         ],
-        "city": "HOOSICK FALLS",
-        "state": "NY",
-        "postalCode": "12090-1223"
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2279"
       }
     ],
     "extension": [

@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538155817"
+        "value": "1235453408"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235453408"
+        "value": "1538155817"
       }
     ],
     "address": [
@@ -32,20 +32,20 @@
       },
       {
         "line": [
+          "103 S 18TH ST"
+        ],
+        "city": "UNIONVILLE",
+        "state": "MO",
+        "postalCode": "63565-1642"
+      },
+      {
+        "line": [
           "#1 Crown Drive",
           "Suite 201"
         ],
         "city": "KIRKSVILLE",
         "state": "MO",
         "postalCode": "63501-2510"
-      },
-      {
-        "line": [
-          "103 S 18TH ST"
-        ],
-        "city": "UNIONVILLE",
-        "state": "MO",
-        "postalCode": "63565-1642"
       },
       {
         "line": [
@@ -57,19 +57,19 @@
       },
       {
         "line": [
-          "315 S OSTEOPATHY ST"
-        ],
-        "city": "KIRKSVILLE",
-        "state": "MO",
-        "postalCode": "63501-6401"
-      },
-      {
-        "line": [
           "800 W JEFFERSON"
         ],
         "city": "KIRKSVILLE",
         "state": "MO",
         "postalCode": "63501-1443"
+      },
+      {
+        "line": [
+          "315 S OSTEOPATHY ST"
+        ],
+        "city": "KIRKSVILLE",
+        "state": "MO",
+        "postalCode": "63501-6401"
       }
     ],
     "extension": [

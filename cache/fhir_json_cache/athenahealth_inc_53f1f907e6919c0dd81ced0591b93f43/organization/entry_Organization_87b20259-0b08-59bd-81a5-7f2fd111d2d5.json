@@ -14,21 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285079764"
+        "value": "1346652575"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346652575"
+        "value": "1285079764"
       }
     ],
     "address": [
       {
         "line": [
-          "315 N. San Saba Suite 960"
+          "11503 NW MILITARY HWY",
+          "SUITE 113"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78207-3100"
+        "postalCode": "78231-1884"
       },
       {
         "line": [
@@ -40,11 +41,19 @@
       },
       {
         "line": [
-          "1434 E Sonterra Blvd, Ste 109"
+          "2414 Commercial Ave"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78258-7362"
+        "postalCode": "78221-1703"
+      },
+      {
+        "line": [
+          "315 N. San Saba Suite 960"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78207-3100"
       },
       {
         "line": [
@@ -57,20 +66,11 @@
       },
       {
         "line": [
-          "8366 N LOOP 1604 W STE 105"
+          "1434 E Sonterra Blvd, Ste 109"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78249-3533"
-      },
-      {
-        "line": [
-          "11503 NW MILITARY HWY",
-          "SUITE 113"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78231-1884"
+        "postalCode": "78258-7362"
       },
       {
         "line": [
@@ -82,11 +82,11 @@
       },
       {
         "line": [
-          "2414 Commercial Ave"
+          "8366 N LOOP 1604 W STE 105"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78221-1703"
+        "postalCode": "78249-3533"
       }
     ],
     "extension": [

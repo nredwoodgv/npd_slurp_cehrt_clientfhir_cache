@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871553073"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1194768721"
       },
       {
@@ -22,14 +26,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871553073"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1023204062"
       }
     ],
     "address": [
+      {
+        "line": [
+          "3399 BLACK FOREST DR # 2"
+        ],
+        "city": "FAYETTEVILLE",
+        "state": "AR",
+        "postalCode": "72704-6541"
+      },
       {
         "line": [
           "601  SW Regional Airport  Blvd."
@@ -45,14 +53,6 @@
         "city": "SPRINGDALE",
         "state": "AR",
         "postalCode": "72764-5376"
-      },
-      {
-        "line": [
-          "3399 BLACK FOREST DR # 2"
-        ],
-        "city": "FAYETTEVILLE",
-        "state": "AR",
-        "postalCode": "72704-6541"
       },
       {
         "line": [

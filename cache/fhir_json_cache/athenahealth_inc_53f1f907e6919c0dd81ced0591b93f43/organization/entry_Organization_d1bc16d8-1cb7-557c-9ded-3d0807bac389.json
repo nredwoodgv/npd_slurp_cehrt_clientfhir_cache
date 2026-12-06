@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356571566"
+        "value": "1407557408"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407557408"
+        "value": "1356571566"
       }
     ],
     "address": [
@@ -32,19 +32,12 @@
       },
       {
         "line": [
-          "1509 E WILSON TERRACE"
-        ],
-        "city": "GLENDALEG",
-        "state": "CA",
-        "postalCode": "91206-4007"
-      },
-      {
-        "line": [
-          "1812 VERDUGO BLVD"
+          "1818 Verdugo Blvd",
+          "Ste 107"
         ],
         "city": "GLENDALE",
         "state": "CA",
-        "postalCode": "91208-1407"
+        "postalCode": "91208-1400"
       },
       {
         "line": [
@@ -64,20 +57,11 @@
       },
       {
         "line": [
-          "5700 SAN FERNANDO RD"
+          "1509 E WILSON TERRACE"
         ],
-        "city": "GLENDALE",
+        "city": "GLENDALEG",
         "state": "CA",
-        "postalCode": "91202-4007"
-      },
-      {
-        "line": [
-          "1818 Verdugo Blvd",
-          "Ste 107"
-        ],
-        "city": "GLENDALE",
-        "state": "CA",
-        "postalCode": "91208-1400"
+        "postalCode": "91206-4007"
       },
       {
         "line": [
@@ -86,6 +70,22 @@
         "city": "BURBANK",
         "state": "CA",
         "postalCode": "91505-4809"
+      },
+      {
+        "line": [
+          "1812 VERDUGO BLVD"
+        ],
+        "city": "GLENDALE",
+        "state": "CA",
+        "postalCode": "91208-1407"
+      },
+      {
+        "line": [
+          "5700 SAN FERNANDO RD"
+        ],
+        "city": "GLENDALE",
+        "state": "CA",
+        "postalCode": "91202-4007"
       }
     ],
     "extension": [

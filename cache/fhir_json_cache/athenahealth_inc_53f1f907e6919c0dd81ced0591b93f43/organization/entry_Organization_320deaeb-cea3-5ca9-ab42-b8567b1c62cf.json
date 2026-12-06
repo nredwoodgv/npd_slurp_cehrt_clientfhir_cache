@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861418220"
+        "value": "1154792232"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,26 +22,52 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114344280"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154792232"
+        "value": "1861418220"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912607300"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1114344280"
       }
     ],
     "address": [
       {
         "line": [
-          "7671 Quarterfield Rd.",
+          "120 Sallitt Drive",
+          "Suite D"
+        ],
+        "city": "STEVENSVILLE",
+        "state": "MD",
+        "postalCode": "21666-2154"
+      },
+      {
+        "line": [
+          "2960 Technology Place",
+          "Suite 103"
+        ],
+        "city": "WALDORF",
+        "state": "MD",
+        "postalCode": "20601-4968"
+      },
+      {
+        "line": [
+          "7671 Quarterfield Rd",
           "Suite 301"
         ],
         "city": "GLEN BURNIE",
         "state": "MD",
         "postalCode": "21061-4525"
+      },
+      {
+        "line": [
+          "8367 Cherry Lane"
+        ],
+        "city": "LAUREL",
+        "state": "MD",
+        "postalCode": "20707-4831"
       },
       {
         "line": [
@@ -54,47 +80,12 @@
       },
       {
         "line": [
-          "120 Sallitt Drive",
-          "Suite D"
-        ],
-        "city": "STEVENSVILLE",
-        "state": "MD",
-        "postalCode": "21666-2154"
-      },
-      {
-        "line": [
           "10905 Fort Washington Rd",
           "Suite 405"
         ],
         "city": "FORT WASHINGTON",
         "state": "MD",
         "postalCode": "20744-5807"
-      },
-      {
-        "line": [
-          "1576 Merritt Blvd",
-          "Suite 18"
-        ],
-        "city": "DUNDALK",
-        "state": "MD",
-        "postalCode": "21222-2132"
-      },
-      {
-        "line": [
-          "8100 Sandpiper Circle",
-          "Suite 214"
-        ],
-        "city": "NOTTINGHAM",
-        "state": "MD",
-        "postalCode": "21236-4999"
-      },
-      {
-        "line": [
-          "6569 N Charles Street"
-        ],
-        "city": "TOWSON",
-        "state": "MD",
-        "postalCode": "21204-5806"
       },
       {
         "line": [
@@ -107,12 +98,64 @@
       },
       {
         "line": [
+          "19851 Observation Dr",
+          "Suite 360"
+        ],
+        "city": "GERMANTOWN",
+        "state": "MD",
+        "postalCode": "20876-4070"
+      },
+      {
+        "line": [
+          "598 Cynwood Dr #105"
+        ],
+        "city": "EASTON",
+        "state": "MD",
+        "postalCode": "21601-4302"
+      },
+      {
+        "line": [
+          "23000 Moakley Street",
+          "Suite 206"
+        ],
+        "city": "LEONARDTOWN",
+        "state": "MD",
+        "postalCode": "20650-2917"
+      },
+      {
+        "line": [
           "4660 Wilkens Ave",
           "Suite 302"
         ],
         "city": "BALTIMORE",
         "state": "MD",
         "postalCode": "21229-4848"
+      },
+      {
+        "line": [
+          "6602 Church Hill Rd",
+          "Suite 550"
+        ],
+        "city": "CHESTERTOWN",
+        "state": "MD",
+        "postalCode": "21620-2323"
+      },
+      {
+        "line": [
+          "6569 N Charles Street"
+        ],
+        "city": "TOWSON",
+        "state": "MD",
+        "postalCode": "21204-5806"
+      },
+      {
+        "line": [
+          "7671 Quarterfield Rd.",
+          "Suite 301"
+        ],
+        "city": "GLEN BURNIE",
+        "state": "MD",
+        "postalCode": "21061-4525"
       },
       {
         "line": [
@@ -124,12 +167,21 @@
       },
       {
         "line": [
-          "2960 Technology Place",
-          "Suite 103"
+          "4175 N Hanson Ct",
+          "Suite 202"
         ],
-        "city": "WALDORF",
+        "city": "BOWIE",
         "state": "MD",
-        "postalCode": "20601-4968"
+        "postalCode": "20716-3182"
+      },
+      {
+        "line": [
+          "1576 Merritt Blvd",
+          "Suite 18"
+        ],
+        "city": "DUNDALK",
+        "state": "MD",
+        "postalCode": "21222-2132"
       },
       {
         "line": [
@@ -151,15 +203,6 @@
       },
       {
         "line": [
-          "7671 Quarterfield Rd",
-          "Suite 301"
-        ],
-        "city": "GLEN BURNIE",
-        "state": "MD",
-        "postalCode": "21061-4525"
-      },
-      {
-        "line": [
           "160 Sallitt Drive",
           "Suite 100"
         ],
@@ -169,55 +212,12 @@
       },
       {
         "line": [
-          "19851 Observation Dr",
-          "Suite 360"
+          "8100 Sandpiper Circle",
+          "Suite 214"
         ],
-        "city": "GERMANTOWN",
+        "city": "NOTTINGHAM",
         "state": "MD",
-        "postalCode": "20876-4070"
-      },
-      {
-        "line": [
-          "4175 N Hanson Ct",
-          "Suite 202"
-        ],
-        "city": "BOWIE",
-        "state": "MD",
-        "postalCode": "20716-3182"
-      },
-      {
-        "line": [
-          "23000 Moakley Street",
-          "Suite 206"
-        ],
-        "city": "LEONARDTOWN",
-        "state": "MD",
-        "postalCode": "20650-2917"
-      },
-      {
-        "line": [
-          "6602 Church Hill Rd",
-          "Suite 550"
-        ],
-        "city": "CHESTERTOWN",
-        "state": "MD",
-        "postalCode": "21620-2323"
-      },
-      {
-        "line": [
-          "8367 Cherry Lane"
-        ],
-        "city": "LAUREL",
-        "state": "MD",
-        "postalCode": "20707-4831"
-      },
-      {
-        "line": [
-          "598 Cynwood Dr #105"
-        ],
-        "city": "EASTON",
-        "state": "MD",
-        "postalCode": "21601-4302"
+        "postalCode": "21236-4999"
       }
     ],
     "extension": [

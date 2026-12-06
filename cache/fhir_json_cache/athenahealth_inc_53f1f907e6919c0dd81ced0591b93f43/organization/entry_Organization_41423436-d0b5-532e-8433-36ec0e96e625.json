@@ -14,31 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548567498"
+        "value": "1386911006"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386911006"
+        "value": "1548567498"
       }
     ],
     "address": [
       {
         "line": [
-          "15251 National Ave",
-          "suite 203"
+          "7320 Woodlake Ave",
+          "Suite 310"
         ],
-        "city": "LOS GATOS",
+        "city": "WEST HILLS",
         "state": "CA",
-        "postalCode": "95032-2637"
+        "postalCode": "91307-1471"
       },
       {
         "line": [
-          "4005 Mission Oak Blvd.",
-          "Unit A"
+          "2241 Wankel Way Ste A"
         ],
-        "city": "CAMARILLO",
+        "city": "OXNARD",
         "state": "CA",
-        "postalCode": "93012-5156"
+        "postalCode": "93030-0190"
       },
       {
         "line": [
@@ -51,12 +50,12 @@
       },
       {
         "line": [
-          "50 Alessandro Place",
-          "Suite 410"
+          "1860 El Camino Real",
+          "SUITE 101"
         ],
-        "city": "PASADENA",
+        "city": "BURLINGAME",
         "state": "CA",
-        "postalCode": "91105-3175"
+        "postalCode": "94010-3106"
       },
       {
         "line": [
@@ -69,20 +68,28 @@
       },
       {
         "line": [
-          "2241 Wankel Way Ste A"
+          "50 Alessandro Place",
+          "Suite 410"
         ],
-        "city": "OXNARD",
+        "city": "PASADENA",
         "state": "CA",
-        "postalCode": "93030-0190"
+        "postalCode": "91105-3175"
       },
       {
         "line": [
-          "1860 El Camino Real",
-          "SUITE 101"
+          "201 South Buena Vista Street Suite 420"
         ],
-        "city": "BURLINGAME",
+        "city": "BURBANK",
         "state": "CA",
-        "postalCode": "94010-3106"
+        "postalCode": "91505-4571"
+      },
+      {
+        "line": [
+          "1809 Verdugo Blvd., Suite 205"
+        ],
+        "city": "GLENDALE",
+        "state": "CA",
+        "postalCode": "91208-1402"
       },
       {
         "line": [
@@ -95,11 +102,29 @@
       },
       {
         "line": [
-          "26357 McBean Pkwy, Suite 200"
+          "488 E. Santa Clara Street",
+          "Suite 103"
         ],
-        "city": "VALENCIA",
+        "city": "ARCADIA",
         "state": "CA",
-        "postalCode": "91355-4488"
+        "postalCode": "91006-7231"
+      },
+      {
+        "line": [
+          "4005 Mission Oak Blvd.",
+          "Unit A"
+        ],
+        "city": "CAMARILLO",
+        "state": "CA",
+        "postalCode": "93012-5156"
+      },
+      {
+        "line": [
+          "6271 ROSEMEAD BLVD"
+        ],
+        "city": "TEMPLE CITY",
+        "state": "CA",
+        "postalCode": "91780-1562"
       },
       {
         "line": [
@@ -112,45 +137,20 @@
       },
       {
         "line": [
-          "6271 ROSEMEAD BLVD"
+          "15251 National Ave",
+          "suite 203"
         ],
-        "city": "TEMPLE CITY",
+        "city": "LOS GATOS",
         "state": "CA",
-        "postalCode": "91780-1562"
+        "postalCode": "95032-2637"
       },
       {
         "line": [
-          "7320 Woodlake Ave",
-          "Suite 310"
+          "26357 McBean Pkwy, Suite 200"
         ],
-        "city": "WEST HILLS",
+        "city": "VALENCIA",
         "state": "CA",
-        "postalCode": "91307-1471"
-      },
-      {
-        "line": [
-          "488 E. Santa Clara Street",
-          "Suite 103"
-        ],
-        "city": "ARCADIA",
-        "state": "CA",
-        "postalCode": "91006-7231"
-      },
-      {
-        "line": [
-          "1809 Verdugo Blvd., Suite 205"
-        ],
-        "city": "GLENDALE",
-        "state": "CA",
-        "postalCode": "91208-1402"
-      },
-      {
-        "line": [
-          "201 South Buena Vista Street Suite 420"
-        ],
-        "city": "BURBANK",
-        "state": "CA",
-        "postalCode": "91505-4571"
+        "postalCode": "91355-4488"
       }
     ],
     "extension": [

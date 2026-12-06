@@ -14,22 +14,29 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972216836"
+        "value": "1053777839"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053777839"
+        "value": "1972216836"
       }
     ],
     "address": [
       {
         "line": [
-          "360 MERRIMACK ST",
-          "BLDG 9"
+          "2000 EMERALD CT"
+        ],
+        "city": "TEWKSBURY",
+        "state": "MA",
+        "postalCode": "01876-5220"
+      },
+      {
+        "line": [
+          "360 MERRIMACK ST STE 100"
         ],
         "city": "LAWRENCE",
         "state": "MA",
-        "postalCode": "01843-1764"
+        "postalCode": "01843-1740"
       },
       {
         "line": [
@@ -41,7 +48,16 @@
       },
       {
         "line": [
-          "50 Woodmont Ave"
+          "360 MERRIMACK ST",
+          "BLDG 9"
+        ],
+        "city": "LAWRENCE",
+        "state": "MA",
+        "postalCode": "01843-1764"
+      },
+      {
+        "line": [
+          "50 WOODMONT AVE"
         ],
         "city": "LONDONDERRY",
         "state": "NH",
@@ -49,59 +65,11 @@
       },
       {
         "line": [
-          "254 LOWELL ST"
+          "480 JACKSON ST"
         ],
-        "city": "ANDOVER",
+        "city": "METHUEN",
         "state": "MA",
-        "postalCode": "01810-4600"
-      },
-      {
-        "line": [
-          "575 OSGOOD ST"
-        ],
-        "city": "NORTH ANDOVER",
-        "state": "MA",
-        "postalCode": "01845-1975"
-      },
-      {
-        "line": [
-          "15 STEVENS ST"
-        ],
-        "city": "ANDOVER",
-        "state": "MA",
-        "postalCode": "01810-3599"
-      },
-      {
-        "line": [
-          "777 WINCHESTER ST"
-        ],
-        "city": "NEWTON CENTER",
-        "state": "MA",
-        "postalCode": "02459-3264"
-      },
-      {
-        "line": [
-          "140 PRESCOTT ST"
-        ],
-        "city": "NORTH ANDOVER",
-        "state": "MA",
-        "postalCode": "01845-1826"
-      },
-      {
-        "line": [
-          "89 MORTON ST"
-        ],
-        "city": "ANDOVER",
-        "state": "MA",
-        "postalCode": "01810-2036"
-      },
-      {
-        "line": [
-          "1275 TURNPIKE ST"
-        ],
-        "city": "NORTH ANDOVER",
-        "state": "MA",
-        "postalCode": "01845-6141"
+        "postalCode": "01844-4020"
       },
       {
         "line": [
@@ -113,11 +81,51 @@
       },
       {
         "line": [
-          "141 ELM ST"
+          "575 OSGOOD ST"
+        ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "01845-1975"
+      },
+      {
+        "line": [
+          "89 MORTON ST"
         ],
         "city": "ANDOVER",
         "state": "MA",
-        "postalCode": "01810-1600"
+        "postalCode": "01810-2036"
+      },
+      {
+        "line": [
+          "254 LOWELL ST"
+        ],
+        "city": "ANDOVER",
+        "state": "MA",
+        "postalCode": "01810-4600"
+      },
+      {
+        "line": [
+          "140 PRESCOTT ST"
+        ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "01845-1826"
+      },
+      {
+        "line": [
+          "50 Woodmont Ave"
+        ],
+        "city": "LONDONDERRY",
+        "state": "NH",
+        "postalCode": "03053-3404"
+      },
+      {
+        "line": [
+          "1801 TURNPIKE ST"
+        ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "01845-6322"
       },
       {
         "line": [
@@ -130,11 +138,27 @@
       },
       {
         "line": [
-          "480 JACKSON ST"
+          "175 BERKELEY ST"
         ],
         "city": "METHUEN",
         "state": "MA",
-        "postalCode": "01844-4020"
+        "postalCode": "01844-4998"
+      },
+      {
+        "line": [
+          "141 ELM ST"
+        ],
+        "city": "ANDOVER",
+        "state": "MA",
+        "postalCode": "01810-1600"
+      },
+      {
+        "line": [
+          "1275 TURNPIKE ST"
+        ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "01845-6141"
       },
       {
         "line": [
@@ -147,43 +171,11 @@
       },
       {
         "line": [
-          "360 MERRIMACK ST STE 100"
+          "15 STEVENS ST"
         ],
-        "city": "LAWRENCE",
+        "city": "ANDOVER",
         "state": "MA",
-        "postalCode": "01843-1740"
-      },
-      {
-        "line": [
-          "50 WOODMONT AVE"
-        ],
-        "city": "LONDONDERRY",
-        "state": "NH",
-        "postalCode": "03053-3404"
-      },
-      {
-        "line": [
-          "175 BERKELEY ST"
-        ],
-        "city": "METHUEN",
-        "state": "MA",
-        "postalCode": "01844-4998"
-      },
-      {
-        "line": [
-          "1801 TURNPIKE ST"
-        ],
-        "city": "NORTH ANDOVER",
-        "state": "MA",
-        "postalCode": "01845-6322"
-      },
-      {
-        "line": [
-          "2000 EMERALD CT"
-        ],
-        "city": "TEWKSBURY",
-        "state": "MA",
-        "postalCode": "01876-5220"
+        "postalCode": "01810-3599"
       },
       {
         "line": [
@@ -193,6 +185,14 @@
         "city": "LAWRENCE",
         "state": "MA",
         "postalCode": "01843-1764"
+      },
+      {
+        "line": [
+          "777 WINCHESTER ST"
+        ],
+        "city": "NEWTON CENTER",
+        "state": "MA",
+        "postalCode": "02459-3264"
       }
     ],
     "extension": [

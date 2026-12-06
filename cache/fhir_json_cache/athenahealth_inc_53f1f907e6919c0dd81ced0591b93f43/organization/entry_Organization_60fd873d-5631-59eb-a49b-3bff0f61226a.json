@@ -14,21 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801274196"
+        "value": "1336527621"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336527621"
+        "value": "1801274196"
       }
     ],
     "address": [
       {
         "line": [
-          "105 E OAK ST"
+          "3901 MEDICAL PARKWAY",
+          "STE 301"
         ],
-        "city": "MARFA",
+        "city": "AUSTIN",
         "state": "TX",
-        "postalCode": "79843-6600"
+        "postalCode": "78756-4022"
       },
       {
         "line": [
@@ -49,15 +50,6 @@
       },
       {
         "line": [
-          "3901 MEDICAL PARKWAY",
-          "STE 301"
-        ],
-        "city": "AUSTIN",
-        "state": "TX",
-        "postalCode": "78756-4022"
-      },
-      {
-        "line": [
           "1201 W. 38th St"
         ],
         "city": "AUSTIN",
@@ -71,6 +63,14 @@
         "city": "AUSTIN",
         "state": "TX",
         "postalCode": "78705-1107"
+      },
+      {
+        "line": [
+          "105 E OAK ST"
+        ],
+        "city": "MARFA",
+        "state": "TX",
+        "postalCode": "79843-6600"
       }
     ],
     "extension": [

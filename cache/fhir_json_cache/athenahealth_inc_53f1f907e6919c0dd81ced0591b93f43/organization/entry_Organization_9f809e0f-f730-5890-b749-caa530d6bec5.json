@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972605285"
+        "value": "1487131025"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,34 +22,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659931525"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1255984456"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487131025"
+        "value": "1972605285"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1659931525"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1701 East 23rd Ave"
-        ],
-        "city": "HUTCHINSON",
-        "state": "KS",
-        "postalCode": "67502-1105"
-      },
-      {
-        "line": [
-          "1701 E 23RD AVE"
-        ],
-        "city": "HUTCHINSON",
-        "state": "KS",
-        "postalCode": "67502-1105"
-      },
       {
         "line": [
           "1701 E 23rd"
@@ -60,11 +44,27 @@
       },
       {
         "line": [
+          "1701 East 23rd Ave"
+        ],
+        "city": "HUTCHINSON",
+        "state": "KS",
+        "postalCode": "67502-1105"
+      },
+      {
+        "line": [
           "1701 E 23RD"
         ],
         "city": "HUTCHINSON",
         "state": "KS",
         "postalCode": "67502-1191"
+      },
+      {
+        "line": [
+          "1701 E 23RD AVE"
+        ],
+        "city": "HUTCHINSON",
+        "state": "KS",
+        "postalCode": "67502-1105"
       }
     ],
     "extension": [

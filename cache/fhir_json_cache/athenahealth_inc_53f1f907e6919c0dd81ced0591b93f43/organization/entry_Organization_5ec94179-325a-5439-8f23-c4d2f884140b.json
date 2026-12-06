@@ -14,31 +14,19 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811778988"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659152726"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649051715"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235811787"
+        "value": "1164203238"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023801230"
+        "value": "1003688037"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013700228"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558133587"
+        "value": "1922870955"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,11 +34,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679366843"
+        "value": "1659152726"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922870955"
+        "value": "1235811787"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013700228"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710768882"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -62,7 +58,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003688037"
+        "value": "1811778988"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1023801230"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1558133587"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,11 +74,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710768882"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164203238"
+        "value": "1679366843"
       }
     ],
     "address": [
@@ -96,6 +96,23 @@
       },
       {
         "line": [
+          "169 Main St",
+          "FL 3"
+        ],
+        "city": "Middletown",
+        "state": "CT",
+        "postalCode": "06457-3423"
+      },
+      {
+        "line": [
+          "80 GUEST ST"
+        ],
+        "city": "BRIGHTON",
+        "state": "MA",
+        "postalCode": "02135-2071"
+      },
+      {
+        "line": [
           "230 Frost Road"
         ],
         "city": "Waterbury",
@@ -104,11 +121,12 @@
       },
       {
         "line": [
-          "990 Migeon Avenue"
+          "1389 W Main St",
+          "Ste 309"
         ],
-        "city": "Torrington",
+        "city": "WATERBURY",
         "state": "CT",
-        "postalCode": "06790-4555"
+        "postalCode": "06708-3104"
       },
       {
         "line": [
@@ -121,20 +139,11 @@
       },
       {
         "line": [
-          "80 GUEST ST"
+          "990 Migeon Avenue"
         ],
-        "city": "BRIGHTON",
-        "state": "MA",
-        "postalCode": "02135-2071"
-      },
-      {
-        "line": [
-          "169 Main St",
-          "FL 3"
-        ],
-        "city": "Middletown",
+        "city": "Torrington",
         "state": "CT",
-        "postalCode": "06457-3423"
+        "postalCode": "06790-4555"
       },
       {
         "line": [
@@ -152,15 +161,6 @@
         "city": "Milford",
         "state": "CT",
         "postalCode": "06460-2578"
-      },
-      {
-        "line": [
-          "1389 W Main St",
-          "Ste 309"
-        ],
-        "city": "WATERBURY",
-        "state": "CT",
-        "postalCode": "06708-3104"
       },
       {
         "line": [

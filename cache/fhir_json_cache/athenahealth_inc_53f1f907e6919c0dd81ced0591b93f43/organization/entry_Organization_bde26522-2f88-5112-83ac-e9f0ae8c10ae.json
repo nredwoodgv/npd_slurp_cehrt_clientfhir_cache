@@ -14,23 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063712701"
+        "value": "1841234671"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1841234671"
+        "value": "1063712701"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1550 KY Hwy. 15 S.",
-          "Suite 27"
-        ],
-        "city": "JACKSON",
-        "state": "KY",
-        "postalCode": "41339-8604"
-      },
       {
         "line": [
           "1151 EAST MAIN STREET"
@@ -38,6 +29,14 @@
         "city": "JACKSON",
         "state": "KY",
         "postalCode": "41339-1141"
+      },
+      {
+        "line": [
+          "24 JETTS DR"
+        ],
+        "city": "JACKSON",
+        "state": "KY",
+        "postalCode": "41339-9621"
       },
       {
         "line": [
@@ -49,11 +48,12 @@
       },
       {
         "line": [
-          "24 JETTS DR"
+          "1550 KY Hwy. 15 S.",
+          "Suite 27"
         ],
         "city": "JACKSON",
         "state": "KY",
-        "postalCode": "41339-9621"
+        "postalCode": "41339-8604"
       }
     ],
     "extension": [

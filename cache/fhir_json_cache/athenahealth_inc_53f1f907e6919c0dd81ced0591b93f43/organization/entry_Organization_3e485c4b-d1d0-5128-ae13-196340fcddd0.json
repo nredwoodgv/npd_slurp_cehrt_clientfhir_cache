@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093459844"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1083967178"
+        "value": "1174586283"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174586283"
+        "value": "1851317911"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1083967178"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,17 +38,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851317911"
+        "value": "1093459844"
       }
     ],
     "address": [
       {
         "line": [
-          "522 Main Street"
+          "P O BOX 803",
+          "307 Foster Street"
         ],
-        "city": "DELHI",
+        "city": "RAYVILLE",
         "state": "LA",
-        "postalCode": "71233-2538"
+        "postalCode": "71269-0874"
       },
       {
         "line": [
@@ -57,14 +58,6 @@
         "city": "DELHI",
         "state": "LA",
         "postalCode": "71232-3001"
-      },
-      {
-        "line": [
-          "119 Broadway Street"
-        ],
-        "city": "DELHI",
-        "state": "LA",
-        "postalCode": "71233-2903"
       },
       {
         "line": [
@@ -84,14 +77,6 @@
       },
       {
         "line": [
-          "109 Elm Street"
-        ],
-        "city": "DELHI",
-        "state": "LA",
-        "postalCode": "71232-2844"
-      },
-      {
-        "line": [
           "407 Cincinnati Street"
         ],
         "city": "DELHI",
@@ -108,12 +93,27 @@
       },
       {
         "line": [
-          "P O BOX 803",
-          "307 Foster Street"
+          "119 Broadway Street"
         ],
-        "city": "RAYVILLE",
+        "city": "DELHI",
         "state": "LA",
-        "postalCode": "71269-0874"
+        "postalCode": "71233-2903"
+      },
+      {
+        "line": [
+          "522 Main Street"
+        ],
+        "city": "DELHI",
+        "state": "LA",
+        "postalCode": "71233-2538"
+      },
+      {
+        "line": [
+          "109 Elm Street"
+        ],
+        "city": "DELHI",
+        "state": "LA",
+        "postalCode": "71232-2844"
       }
     ],
     "extension": [

@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861082117"
+        "value": "1487126124"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487126124"
+        "value": "1861082117"
       }
     ],
     "address": [
-      {
-        "line": [
-          "8901 W 74TH ST STE 328"
-        ],
-        "city": "OVERLAND PARK",
-        "state": "KS",
-        "postalCode": "66204-2203"
-      },
       {
         "line": [
           "2790 CLAY EDWARDS DR STE 410"
@@ -45,6 +37,14 @@
         "city": "OLATHE",
         "state": "KS",
         "postalCode": "66062-3429"
+      },
+      {
+        "line": [
+          "8901 W 74TH ST STE 328"
+        ],
+        "city": "OVERLAND PARK",
+        "state": "KS",
+        "postalCode": "66204-2203"
       }
     ],
     "extension": [

@@ -18,29 +18,30 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093993396"
+        "value": "1316154958"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316154958"
+        "value": "1093993396"
       }
     ],
     "address": [
       {
         "line": [
-          "6640 78TH AVE N STE A"
+          "5540 E GRANT ST",
+          "STE B"
         ],
-        "city": "PINELLAS PARK",
+        "city": "ORLANDO",
         "state": "FL",
-        "postalCode": "33781-2064"
+        "postalCode": "32822-1668"
       },
       {
         "line": [
-          "1700 S 23RD ST"
+          "200 3RD"
         ],
-        "city": "FORT PIERCE",
+        "city": "BRADENTON",
         "state": "FL",
-        "postalCode": "34950-4803"
+        "postalCode": "34205-8632"
       },
       {
         "line": [
@@ -52,6 +53,14 @@
       },
       {
         "line": [
+          "2300 SE VETERANS MEMORIAL PKWY"
+        ],
+        "city": "PORT SAINT LUCIE",
+        "state": "FL",
+        "postalCode": "34952-4861"
+      },
+      {
+        "line": [
           "10275 HAGEN RANCH RD STE 100"
         ],
         "city": "BOYNTON BEACH",
@@ -60,19 +69,27 @@
       },
       {
         "line": [
-          "16855 NE 2ND AVE UNIT N302"
+          "111 SE OSCEOLA ST STE 201"
         ],
-        "city": "MIAMI",
+        "city": "STUART",
         "state": "FL",
-        "postalCode": "33162-1744"
+        "postalCode": "34994-2114"
       },
       {
         "line": [
-          "10275 HAGEN RANCH RD"
+          "6640 78TH AVE N STE A"
         ],
-        "city": "BOYNTON BEACH",
+        "city": "PINELLAS PARK",
         "state": "FL",
-        "postalCode": "33437-3783"
+        "postalCode": "33781-2064"
+      },
+      {
+        "line": [
+          "640 TYRONE BLVD N"
+        ],
+        "city": "SAINT PETERSBURG",
+        "state": "FL",
+        "postalCode": "33710-7126"
       },
       {
         "line": [
@@ -85,6 +102,14 @@
       },
       {
         "line": [
+          "16855 NE 2ND AVE UNIT N302"
+        ],
+        "city": "MIAMI",
+        "state": "FL",
+        "postalCode": "33162-1744"
+      },
+      {
+        "line": [
           "4211 W BOY SCOUT BLVD",
           "STE 400"
         ],
@@ -94,44 +119,19 @@
       },
       {
         "line": [
-          "2300 SE VETERANS MEMORIAL PKWY"
+          "1700 S 23RD ST"
         ],
-        "city": "PORT SAINT LUCIE",
+        "city": "FORT PIERCE",
         "state": "FL",
-        "postalCode": "34952-4861"
+        "postalCode": "34950-4803"
       },
       {
         "line": [
-          "200 3RD"
+          "10275 HAGEN RANCH RD"
         ],
-        "city": "BRADENTON",
+        "city": "BOYNTON BEACH",
         "state": "FL",
-        "postalCode": "34205-8632"
-      },
-      {
-        "line": [
-          "640 TYRONE BLVD N"
-        ],
-        "city": "SAINT PETERSBURG",
-        "state": "FL",
-        "postalCode": "33710-7126"
-      },
-      {
-        "line": [
-          "111 SE OSCEOLA ST STE 201"
-        ],
-        "city": "STUART",
-        "state": "FL",
-        "postalCode": "34994-2114"
-      },
-      {
-        "line": [
-          "5540 E GRANT ST",
-          "STE B"
-        ],
-        "city": "ORLANDO",
-        "state": "FL",
-        "postalCode": "32822-1668"
+        "postalCode": "33437-3783"
       }
     ],
     "extension": [

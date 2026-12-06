@@ -14,39 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215999511"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649232984"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962602300"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750302923"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1730484031"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053373951"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -54,29 +22,53 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124080320"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053373951"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750302923"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215999511"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649232984"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1114235918"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962602300"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669801585"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215348487"
       }
     ],
     "address": [
       {
         "line": [
-          "101 Miller"
+          "200 CR 616"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
-        "postalCode": "76801-5949"
+        "postalCode": "76802-3294"
       },
       {
         "line": [
-          "1514 Indian Creek Rd"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76801-6536"
-      },
-      {
-        "line": [
-          "109 S PARK DR"
+          "109 Southpark Dr"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
@@ -92,39 +84,7 @@
       },
       {
         "line": [
-          "1105 FITZGERALD ST"
-        ],
-        "city": "BANGS",
-        "state": "TX",
-        "postalCode": "76823-3232"
-      },
-      {
-        "line": [
-          "1405 W STOREY ST"
-        ],
-        "city": "SAN SABA",
-        "state": "TX",
-        "postalCode": "76877-6422"
-      },
-      {
-        "line": [
-          "1514 INDIAN CREEK DR"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76801-6536"
-      },
-      {
-        "line": [
-          "2500 Songbird Circle"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76801-6488"
-      },
-      {
-        "line": [
-          "109 Southpark Dr"
+          "109 S PARK DR"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
@@ -132,19 +92,11 @@
       },
       {
         "line": [
-          "2501 Morris Sheppard Dr"
+          "1514 Indian Creek Rd"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
-        "postalCode": "76801-5919"
-      },
-      {
-        "line": [
-          "200 COUNTY ROAD 616"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76802-3294"
+        "postalCode": "76801-6536"
       },
       {
         "line": [
@@ -156,6 +108,46 @@
       },
       {
         "line": [
+          "1514 INDIAN CREEK DR"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76801-6536"
+      },
+      {
+        "line": [
+          "2501 Morris Sheppard Dr"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76801-5919"
+      },
+      {
+        "line": [
+          "1105 FITZGERALD ST"
+        ],
+        "city": "BANGS",
+        "state": "TX",
+        "postalCode": "76823-3232"
+      },
+      {
+        "line": [
+          "101 Miller"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76801-5949"
+      },
+      {
+        "line": [
+          "200 COUNTY ROAD 616"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76802-3294"
+      },
+      {
+        "line": [
           "2500 SONG BIRD CIR"
         ],
         "city": "BROWNWOOD",
@@ -164,11 +156,19 @@
       },
       {
         "line": [
-          "200 CR 616"
+          "1405 W STOREY ST"
+        ],
+        "city": "SAN SABA",
+        "state": "TX",
+        "postalCode": "76877-6422"
+      },
+      {
+        "line": [
+          "2500 Songbird Circle"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
-        "postalCode": "76802-3294"
+        "postalCode": "76801-6488"
       }
     ],
     "extension": [

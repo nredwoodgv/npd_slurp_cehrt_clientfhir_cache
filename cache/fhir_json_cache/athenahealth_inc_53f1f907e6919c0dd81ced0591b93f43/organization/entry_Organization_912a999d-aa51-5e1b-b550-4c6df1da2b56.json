@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1811516925"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1346588852"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1174522007"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811516925"
       }
     ],
     "address": [
@@ -45,19 +45,19 @@
       },
       {
         "line": [
-          "1300 S MONTGOMERY AVE"
-        ],
-        "city": "SHEFFIELD",
-        "state": "AL",
-        "postalCode": "35660-6334"
-      },
-      {
-        "line": [
           "201 AVALON AVENUE"
         ],
         "city": "MUSCLE SHOALS",
         "state": "AL",
         "postalCode": "35661-2805"
+      },
+      {
+        "line": [
+          "1300 S MONTGOMERY AVE"
+        ],
+        "city": "SHEFFIELD",
+        "state": "AL",
+        "postalCode": "35660-6334"
       }
     ],
     "extension": [

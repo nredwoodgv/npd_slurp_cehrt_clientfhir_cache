@@ -14,31 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497678437"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1952298812"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457201956"
+        "value": "1497678437"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1467347278"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1457201956"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3540 Maitland Dr",
-          "Suite 102"
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27610-1230"
-      },
       {
         "line": [
           "2000 CHURCH ST"
@@ -54,6 +45,56 @@
         "city": "MCMINNVILLE",
         "state": "TN",
         "postalCode": "37110-1316"
+      },
+      {
+        "line": [
+          "1493 NEW WALKERTOWN RD"
+        ],
+        "city": "WINSTON SALEM",
+        "state": "NC",
+        "postalCode": "27101-3319"
+      },
+      {
+        "line": [
+          "2300 PATTERSON ST"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37203-1538"
+      },
+      {
+        "line": [
+          "2813 WHIPPLE AVE NW",
+          "STE C"
+        ],
+        "city": "CANTON",
+        "state": "OH",
+        "postalCode": "44708-1531"
+      },
+      {
+        "line": [
+          "520 W Main St"
+        ],
+        "city": "SMITHVILLE",
+        "state": "TN",
+        "postalCode": "37166-1138"
+      },
+      {
+        "line": [
+          "1900 PATTERSON ST",
+          "STE 105"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37203-2165"
+      },
+      {
+        "line": [
+          "6700 PEARL RD"
+        ],
+        "city": "CLEVELAND",
+        "state": "OH",
+        "postalCode": "44130-3828"
       },
       {
         "line": [
@@ -74,20 +115,11 @@
       },
       {
         "line": [
-          "1900 PATTERSON ST",
-          "STE 105"
+          "11201 Shaker Blvd"
         ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37203-2165"
-      },
-      {
-        "line": [
-          "1493 NEW WALKERTOWN RD"
-        ],
-        "city": "WINSTON SALEM",
-        "state": "NC",
-        "postalCode": "27101-3319"
+        "city": "CLEVELAND",
+        "state": "OH",
+        "postalCode": "44104-3869"
       },
       {
         "line": [
@@ -100,44 +132,12 @@
       },
       {
         "line": [
-          "2300 PATTERSON ST"
+          "3540 Maitland Dr",
+          "Suite 102"
         ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37203-1538"
-      },
-      {
-        "line": [
-          "520 W Main St"
-        ],
-        "city": "SMITHVILLE",
-        "state": "TN",
-        "postalCode": "37166-1138"
-      },
-      {
-        "line": [
-          "11201 Shaker Blvd"
-        ],
-        "city": "CLEVELAND",
-        "state": "OH",
-        "postalCode": "44104-3869"
-      },
-      {
-        "line": [
-          "6700 PEARL RD"
-        ],
-        "city": "CLEVELAND",
-        "state": "OH",
-        "postalCode": "44130-3828"
-      },
-      {
-        "line": [
-          "2813 WHIPPLE AVE NW",
-          "STE C"
-        ],
-        "city": "CANTON",
-        "state": "OH",
-        "postalCode": "44708-1531"
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27610-1230"
       }
     ],
     "extension": [

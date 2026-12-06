@@ -22,6 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982141537"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497701106"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578664470"
       },
       {
@@ -35,40 +43,24 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1801837539"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497701106"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982141537"
       }
     ],
     "address": [
       {
         "line": [
-          "425 New Scotland Ave"
+          "315 South Manning Blvd"
         ],
         "city": "ALBANY",
         "state": "NY",
-        "postalCode": "12208-2726"
+        "postalCode": "12208-1707"
       },
       {
         "line": [
-          "1375 Washington Ave"
+          "600 Northern Blvd"
         ],
         "city": "ALBANY",
         "state": "NY",
-        "postalCode": "12208-1744"
-      },
-      {
-        "line": [
-          "2215 Burdett Avenue Suite 200"
-        ],
-        "city": "TROY",
-        "state": "NY",
-        "postalCode": "12180-2466"
+        "postalCode": "12204-1004"
       },
       {
         "line": [
@@ -80,11 +72,11 @@
       },
       {
         "line": [
-          "315 South Manning Blvd"
+          "855 Rt 146"
         ],
-        "city": "ALBANY",
+        "city": "CLIFTON PARK",
         "state": "NY",
-        "postalCode": "12208-1707"
+        "postalCode": "12065-2807"
       },
       {
         "line": [
@@ -96,11 +88,19 @@
       },
       {
         "line": [
-          "600 Northern Blvd"
+          "425 New Scotland Ave"
         ],
         "city": "ALBANY",
         "state": "NY",
-        "postalCode": "12204-1004"
+        "postalCode": "12208-2726"
+      },
+      {
+        "line": [
+          "2215 Burdett Avenue Suite 200"
+        ],
+        "city": "TROY",
+        "state": "NY",
+        "postalCode": "12180-2466"
       },
       {
         "line": [
@@ -120,11 +120,11 @@
       },
       {
         "line": [
-          "855 Rt 146"
+          "1375 Washington Ave"
         ],
-        "city": "CLIFTON PARK",
+        "city": "ALBANY",
         "state": "NY",
-        "postalCode": "12065-2807"
+        "postalCode": "12208-1744"
       }
     ],
     "extension": [

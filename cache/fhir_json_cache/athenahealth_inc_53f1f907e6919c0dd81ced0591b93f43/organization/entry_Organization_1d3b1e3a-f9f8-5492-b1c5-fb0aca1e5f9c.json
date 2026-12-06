@@ -14,18 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457131294"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225723125"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588043707"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1033767785"
       },
       {
@@ -35,6 +23,18 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1093401135"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588043707"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1225723125"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1457131294"
       }
     ],
     "address": [
@@ -44,15 +44,7 @@
         ],
         "city": "ODESSA",
         "state": "TX",
-        "postalCode": "79762-0123"
-      },
-      {
-        "line": [
-          "6301 ANDREWS HIGHWAY"
-        ],
-        "city": "MIDLAND",
-        "state": "TX",
-        "postalCode": "79706-3147"
+        "postalCode": "79762-2010"
       },
       {
         "line": [
@@ -72,14 +64,6 @@
       },
       {
         "line": [
-          "6950 EASTRIDGE RD"
-        ],
-        "city": "ODESSA",
-        "state": "TX",
-        "postalCode": "79765-6209"
-      },
-      {
-        "line": [
           "616 N MAIN STREET"
         ],
         "city": "ANDREWS",
@@ -88,11 +72,27 @@
       },
       {
         "line": [
+          "6301 ANDREWS HIGHWAY"
+        ],
+        "city": "MIDLAND",
+        "state": "TX",
+        "postalCode": "79706-3147"
+      },
+      {
+        "line": [
+          "6950 EASTRIDGE RD"
+        ],
+        "city": "ODESSA",
+        "state": "TX",
+        "postalCode": "79765-6209"
+      },
+      {
+        "line": [
           "3490 E YUKON RD"
         ],
         "city": "ODESSA",
         "state": "TX",
-        "postalCode": "79762-2010"
+        "postalCode": "79762-0123"
       }
     ],
     "extension": [

@@ -14,15 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225071491"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215945456"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710928221"
+        "value": "1023064482"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,18 +22,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023064482"
+        "value": "1710928221"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215945456"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1225071491"
       }
     ],
     "address": [
-      {
-        "line": [
-          "4545 N 92ND ST"
-        ],
-        "city": "WAUWATOSA",
-        "state": "WI",
-        "postalCode": "53225-4807"
-      },
       {
         "line": [
           "2311 N PROSPECT AVE"
@@ -49,6 +41,14 @@
         "city": "MILWAUKEE",
         "state": "WI",
         "postalCode": "53211-4445"
+      },
+      {
+        "line": [
+          "4545 N 92ND ST"
+        ],
+        "city": "WAUWATOSA",
+        "state": "WI",
+        "postalCode": "53225-4807"
       }
     ],
     "extension": [

@@ -14,21 +14,45 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942400692"
+        "value": "1124406632"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124406632"
+        "value": "1942400692"
       }
     ],
     "address": [
       {
         "line": [
-          "9888 GENESEE AVE"
+          "16466 Bernardo Center Drive, Suite 177"
+        ],
+        "city": "SAN DIEGO",
+        "state": "CA",
+        "postalCode": "92128-2522"
+      },
+      {
+        "line": [
+          "16466 BERNARDO CENTER DR #150"
+        ],
+        "city": "SAN DIEGO",
+        "state": "CA",
+        "postalCode": "92128-2522"
+      },
+      {
+        "line": [
+          "10666 N TORREY PINES RD,"
         ],
         "city": "LA JOLLA",
         "state": "CA",
-        "postalCode": "92037-1205"
+        "postalCode": "92037-1027"
+      },
+      {
+        "line": [
+          "16466 BERNARDO CENTER DRIVE, SUITE 150"
+        ],
+        "city": "SAN DIEGO",
+        "state": "CA",
+        "postalCode": "92128-2522"
       },
       {
         "line": [
@@ -48,28 +72,19 @@
       },
       {
         "line": [
-          "16466 BERNARDO CENTER DRIVE, SUITE 150"
-        ],
-        "city": "SAN DIEGO",
-        "state": "CA",
-        "postalCode": "92128-2522"
-      },
-      {
-        "line": [
-          "16466 Bernardo Center Drive",
-          "Suite 177"
-        ],
-        "city": "SAN DIEGO",
-        "state": "CA",
-        "postalCode": "92128-2522"
-      },
-      {
-        "line": [
-          "10666 N TORREY PINES RD,"
+          "9888 GENESEE AVE"
         ],
         "city": "LA JOLLA",
         "state": "CA",
-        "postalCode": "92037-1027"
+        "postalCode": "92037-1205"
+      },
+      {
+        "line": [
+          "16466 BERNARDO CENTER DR. STE. 177"
+        ],
+        "city": "SAN DIEGO",
+        "state": "CA",
+        "postalCode": "92128-2522"
       },
       {
         "line": [
@@ -82,23 +97,8 @@
       },
       {
         "line": [
-          "16466 BERNARDO CENTER DR. STE. 177"
-        ],
-        "city": "SAN DIEGO",
-        "state": "CA",
-        "postalCode": "92128-2522"
-      },
-      {
-        "line": [
-          "16466 Bernardo Center Drive, Suite 177"
-        ],
-        "city": "SAN DIEGO",
-        "state": "CA",
-        "postalCode": "92128-2522"
-      },
-      {
-        "line": [
-          "16466 BERNARDO CENTER DR #150"
+          "16466 Bernardo Center Drive",
+          "Suite 177"
         ],
         "city": "SAN DIEGO",
         "state": "CA",

@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760108047"
+        "value": "1699774646"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699774646"
+        "value": "1760108047"
       }
     ],
     "address": [
+      {
+        "line": [
+          "147 Pelham St"
+        ],
+        "city": "METHUEN",
+        "state": "MA",
+        "postalCode": "01844-4600"
+      },
       {
         "line": [
           "147 Pelham St"
@@ -44,7 +52,7 @@
         ],
         "city": "METHUEN",
         "state": "MA",
-        "postalCode": "01844-4599"
+        "postalCode": "01844-4602"
       },
       {
         "line": [
@@ -52,7 +60,7 @@
         ],
         "city": "METHUEN",
         "state": "MA",
-        "postalCode": "01844-4601"
+        "postalCode": "01844-4599"
       },
       {
         "line": [
@@ -68,15 +76,7 @@
         ],
         "city": "METHUEN",
         "state": "MA",
-        "postalCode": "01844-4602"
-      },
-      {
-        "line": [
-          "147 Pelham St"
-        ],
-        "city": "METHUEN",
-        "state": "MA",
-        "postalCode": "01844-4600"
+        "postalCode": "01844-4601"
       }
     ],
     "extension": [

@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972569820"
+        "value": "1699918672"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699918672"
+        "value": "1972569820"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -28,7 +28,7 @@
     "address": [
       {
         "line": [
-          "2430 W. PIERCE ST"
+          "2430 W PIERCE ST"
         ],
         "city": "CARLSBAD",
         "state": "NM",
@@ -36,19 +36,11 @@
       },
       {
         "line": [
-          "2402 W PIERCE ST STE 6C"
+          "2430 W. PIERCE ST"
         ],
         "city": "CARLSBAD",
         "state": "NM",
-        "postalCode": "88220-3566"
-      },
-      {
-        "line": [
-          "2430 W. Pierce St. Ste. 101"
-        ],
-        "city": "CARLSBAD",
-        "state": "NM",
-        "postalCode": "88220-3517"
+        "postalCode": "88220-3553"
       },
       {
         "line": [
@@ -60,11 +52,11 @@
       },
       {
         "line": [
-          "2430 W PIERCE ST"
+          "2402 W PIERCE STE 5C"
         ],
         "city": "CARLSBAD",
         "state": "NM",
-        "postalCode": "88220-3553"
+        "postalCode": "88220-3567"
       },
       {
         "line": [
@@ -84,7 +76,15 @@
       },
       {
         "line": [
-          "2402 W PIERCE ST STE 6F"
+          "2430 W. Pierce St."
+        ],
+        "city": "CARLSBAD",
+        "state": "NM",
+        "postalCode": "88220-3553"
+      },
+      {
+        "line": [
+          "2402 W PIERCE ST STE 6E"
         ],
         "city": "CARLSBAD",
         "state": "NM",
@@ -99,46 +99,16 @@
         "postalCode": "88220-3566"
       },
       {
-        "line": [],
+        "line": [
+          "2402 W PIERCE ST STE 6C"
+        ],
         "city": "CARLSBAD",
         "state": "NM",
-        "postalCode": "88220-3512"
+        "postalCode": "88220-3566"
       },
       {
         "line": [
           "2430 W Pierce St"
-        ],
-        "city": "CARLSBAD",
-        "state": "NM",
-        "postalCode": "88220-3553"
-      },
-      {
-        "line": [
-          "2430 W. Pierce St"
-        ],
-        "city": "CARLSBAD",
-        "state": "NM",
-        "postalCode": "88220-3553"
-      },
-      {
-        "line": [
-          "2410 W. Pierce St"
-        ],
-        "city": "CARLSBAD",
-        "state": "NM",
-        "postalCode": "88220-3512"
-      },
-      {
-        "line": [
-          "2410 W Pierce St"
-        ],
-        "city": "CARLSBAD",
-        "state": "NM",
-        "postalCode": "88220-3512"
-      },
-      {
-        "line": [
-          "2430 W. Pierce St."
         ],
         "city": "CARLSBAD",
         "state": "NM",
@@ -154,19 +124,49 @@
       },
       {
         "line": [
-          "2402 W PIERCE STE 5C"
+          "2410 W. Pierce St"
         ],
         "city": "CARLSBAD",
         "state": "NM",
-        "postalCode": "88220-3567"
+        "postalCode": "88220-3512"
       },
       {
         "line": [
-          "2402 W PIERCE ST STE 6E"
+          "2430 W. Pierce St. Ste. 101"
+        ],
+        "city": "CARLSBAD",
+        "state": "NM",
+        "postalCode": "88220-3517"
+      },
+      {
+        "line": [
+          "2402 W PIERCE ST STE 6F"
         ],
         "city": "CARLSBAD",
         "state": "NM",
         "postalCode": "88220-3566"
+      },
+      {
+        "line": [
+          "2430 W. Pierce St"
+        ],
+        "city": "CARLSBAD",
+        "state": "NM",
+        "postalCode": "88220-3553"
+      },
+      {
+        "line": [
+          "2410 W Pierce St"
+        ],
+        "city": "CARLSBAD",
+        "state": "NM",
+        "postalCode": "88220-3512"
+      },
+      {
+        "line": [],
+        "city": "CARLSBAD",
+        "state": "NM",
+        "postalCode": "88220-3512"
       }
     ],
     "extension": [

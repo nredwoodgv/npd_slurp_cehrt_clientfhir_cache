@@ -18,27 +18,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104367630"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073054458"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902347438"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104367630"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3001 NW 49TH AVE",
-          "STE 104"
-        ],
-        "city": "FORT LAUDERDALE",
-        "state": "FL",
-        "postalCode": "33313-7257"
-      },
       {
         "line": [
           "3540 N Pine Island Rd"
@@ -54,6 +45,15 @@
         "city": "FORT LAUDERDALE",
         "state": "FL",
         "postalCode": "33312-1420"
+      },
+      {
+        "line": [
+          "3001 NW 49TH AVE",
+          "STE 104"
+        ],
+        "city": "FORT LAUDERDALE",
+        "state": "FL",
+        "postalCode": "33313-7257"
       }
     ],
     "extension": [

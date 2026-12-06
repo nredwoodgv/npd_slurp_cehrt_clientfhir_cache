@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1083045090"
+        "value": "1225222953"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225222953"
+        "value": "1083045090"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1981 Marcus Avenue"
-        ],
-        "city": "New Hyde Park",
-        "state": "NY",
-        "postalCode": "11042-2060"
-      },
       {
         "line": [
           "2649 Strang Boulevard",
@@ -38,6 +30,14 @@
         "city": "Yorktown Heights",
         "state": "NY",
         "postalCode": "10598-2938"
+      },
+      {
+        "line": [
+          "1981 Marcus Avenue"
+        ],
+        "city": "New Hyde Park",
+        "state": "NY",
+        "postalCode": "11042-2060"
       }
     ],
     "extension": [

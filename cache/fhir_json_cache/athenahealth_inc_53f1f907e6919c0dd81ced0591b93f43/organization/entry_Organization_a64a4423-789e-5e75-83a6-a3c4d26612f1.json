@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649232984"
+        "value": "1124080320"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1114235918"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,15 +26,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215999511"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
+        "value": "1881656247"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,11 +34,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
+        "value": "1649232984"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,11 +42,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
+        "value": "1730484031"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114235918"
+        "value": "1215999511"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215348487"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669801585"
       }
     ],
     "address": [
@@ -68,19 +68,11 @@
       },
       {
         "line": [
-          "1400 MEDICAL CENTER DR"
+          "3205 W. HWY 22"
         ],
-        "city": "ENNIS",
+        "city": "CORSICANA",
         "state": "TX",
-        "postalCode": "75119-1587"
-      },
-      {
-        "line": [
-          "1400 Medical Center Drive"
-        ],
-        "city": "ENNIS",
-        "state": "TX",
-        "postalCode": "75119-1587"
+        "postalCode": "75110-2450"
       },
       {
         "line": [
@@ -92,6 +84,14 @@
       },
       {
         "line": [
+          "3205 W STATE HIGHWAY 22"
+        ],
+        "city": "CORSICANA",
+        "state": "TX",
+        "postalCode": "75110-2450"
+      },
+      {
+        "line": [
           "101 Cricle Dr"
         ],
         "city": "HILLSBORO",
@@ -100,11 +100,11 @@
       },
       {
         "line": [
-          "3205 W STATE HIGHWAY 22"
+          "1400 MEDICAL CENTER DR"
         ],
-        "city": "CORSICANA",
+        "city": "ENNIS",
         "state": "TX",
-        "postalCode": "75110-2450"
+        "postalCode": "75119-1587"
       },
       {
         "line": [
@@ -116,11 +116,11 @@
       },
       {
         "line": [
-          "3205 W. HWY 22"
+          "1400 Medical Center Drive"
         ],
-        "city": "CORSICANA",
+        "city": "ENNIS",
         "state": "TX",
-        "postalCode": "75110-2450"
+        "postalCode": "75119-1587"
       }
     ],
     "extension": [

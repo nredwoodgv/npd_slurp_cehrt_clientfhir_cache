@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164867883"
+        "value": "1679902340"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1316239841"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +30,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679902340"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316239841"
+        "value": "1164867883"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,14 +38,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "105 PRATHER PATH STE 2-400"
-        ],
-        "city": "GEORGETOWN",
-        "state": "KY",
-        "postalCode": "40324-9206"
-      },
       {
         "line": [
           "370 Amsden Ave",
@@ -63,6 +55,14 @@
         "city": "GEORGETOWN",
         "state": "KY",
         "postalCode": "40324-8844"
+      },
+      {
+        "line": [
+          "105 PRATHER PATH STE 2-400"
+        ],
+        "city": "GEORGETOWN",
+        "state": "KY",
+        "postalCode": "40324-9206"
       }
     ],
     "extension": [

@@ -14,43 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679366843"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659152726"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235811787"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1922870955"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831970904"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649051715"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811778988"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558133587"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013700228"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710753066"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,15 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164203238"
+        "value": "1831970904"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023801230"
+        "value": "1710753066"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003688037"
+        "value": "1811778988"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -74,27 +38,53 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013700228"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164203238"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1558133587"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1003688037"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1023801230"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1710768882"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235811787"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1679366843"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649051715"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1659152726"
       }
     ],
     "address": [
       {
         "line": [
-          "875 Massachusetts Ave",
-          "Unit 84"
+          "11000 OPTUM CIR EDEN PRAIRIE"
         ],
-        "city": "CAMBRIDGE",
-        "state": "MA",
-        "postalCode": "02139-3067"
-      },
-      {
-        "line": [
-          "1330 Beacon St",
-          "Ste 202"
-        ],
-        "city": "BROOKLINE",
-        "state": "MA",
-        "postalCode": "02446-3202"
+        "city": "EDEN PRAIRIE",
+        "state": "MN",
+        "postalCode": "55344-2503"
       },
       {
         "line": [
@@ -107,20 +97,12 @@
       },
       {
         "line": [
-          "259 Elm St",
-          "Ste 201"
+          "1330 Beacon St",
+          "Ste 202"
         ],
-        "city": "SOMERVILLE",
+        "city": "BROOKLINE",
         "state": "MA",
-        "postalCode": "02144-2950"
-      },
-      {
-        "line": [
-          "11000 OPTUM CIR EDEN PRAIRIE"
-        ],
-        "city": "EDEN PRAIRIE",
-        "state": "MN",
-        "postalCode": "55344-2503"
+        "postalCode": "02446-3202"
       },
       {
         "line": [
@@ -130,6 +112,24 @@
         "city": "NEWTON CENTER",
         "state": "MA",
         "postalCode": "02459-2453"
+      },
+      {
+        "line": [
+          "875 Massachusetts Ave",
+          "Unit 84"
+        ],
+        "city": "CAMBRIDGE",
+        "state": "MA",
+        "postalCode": "02139-3067"
+      },
+      {
+        "line": [
+          "259 Elm St",
+          "Ste 201"
+        ],
+        "city": "SOMERVILLE",
+        "state": "MA",
+        "postalCode": "02144-2950"
       }
     ],
     "extension": [

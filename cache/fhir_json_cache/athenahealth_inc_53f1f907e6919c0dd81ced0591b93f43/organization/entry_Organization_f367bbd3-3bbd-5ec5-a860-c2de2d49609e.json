@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1447488358"
+        "value": "1013953009"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649408899"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,15 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1447488358"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1689945784"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013953009"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649408899"
       }
     ],
     "address": [
@@ -44,11 +44,11 @@
       },
       {
         "line": [
-          "725 North Street"
+          "19 DEPOT ST"
         ],
-        "city": "PITTSFIELD",
+        "city": "ADAMS",
         "state": "MA",
-        "postalCode": "01201-4109"
+        "postalCode": "01220-1856"
       },
       {
         "line": [
@@ -60,11 +60,11 @@
       },
       {
         "line": [
-          "19 DEPOT ST"
+          "725 North Street"
         ],
-        "city": "ADAMS",
+        "city": "PITTSFIELD",
         "state": "MA",
-        "postalCode": "01220-1856"
+        "postalCode": "01201-4109"
       }
     ],
     "extension": [

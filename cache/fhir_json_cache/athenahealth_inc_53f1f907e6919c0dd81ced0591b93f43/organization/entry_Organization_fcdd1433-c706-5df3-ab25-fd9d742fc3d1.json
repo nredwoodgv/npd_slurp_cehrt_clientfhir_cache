@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1194320267"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1144797614"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1750849428"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194320267"
       }
     ],
     "address": [
@@ -44,11 +44,11 @@
       },
       {
         "line": [
-          "7456 S STATE RD STE 205"
+          "2593 Development Dr, Ste 270"
         ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60638-6625"
+        "city": "GREEN BAY",
+        "state": "WI",
+        "postalCode": "54311-4296"
       },
       {
         "line": [
@@ -60,11 +60,11 @@
       },
       {
         "line": [
-          "2593 Development Dr, Ste 270"
+          "7456 S STATE RD STE 205"
         ],
-        "city": "GREEN BAY",
-        "state": "WI",
-        "postalCode": "54311-4296"
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60638-6625"
       }
     ],
     "extension": [

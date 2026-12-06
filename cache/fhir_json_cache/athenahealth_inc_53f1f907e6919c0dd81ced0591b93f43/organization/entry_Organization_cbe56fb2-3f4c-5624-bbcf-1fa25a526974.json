@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891755351"
+        "value": "1043501448"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043501448"
+        "value": "1891755351"
       }
     ],
     "address": [
+      {
+        "line": [
+          "2233 W DIVISION ST"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60622-8151"
+      },
       {
         "line": [
           "3249 S OAK PARK AVE"
@@ -36,7 +44,7 @@
         ],
         "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60622-2743"
+        "postalCode": "60622-8151"
       },
       {
         "line": [
@@ -44,15 +52,7 @@
         ],
         "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60622-8151"
-      },
-      {
-        "line": [
-          "2233 W DIVISION ST"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60622-8151"
+        "postalCode": "60622-2743"
       },
       {
         "line": [

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760803233"
+        "value": "1750129672"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,15 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750129672"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811386147"
+        "value": "1760803233"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1942659917"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1811386147"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,20 +40,28 @@
     "address": [
       {
         "line": [
-          "1041 E. Yorba Linda Blvd",
-          "Suite 200A"
+          "35800 Bob Hope Dr.",
+          "#225"
         ],
-        "city": "PLACENTIA",
+        "city": "RANCHO MIRAGE",
         "state": "CA",
-        "postalCode": "92870-3728"
+        "postalCode": "92270-1740"
       },
       {
         "line": [
-          "6245 N 24TH PKWY STE 112"
+          "13026 W RANCHO SANTA FE BLVD STE C100"
         ],
-        "city": "PHOENIX",
+        "city": "AVONDALE",
         "state": "AZ",
-        "postalCode": "85016-2029"
+        "postalCode": "85392-1710"
+      },
+      {
+        "line": [
+          "2626 E UNIVERSITY DR STE 104"
+        ],
+        "city": "MESA",
+        "state": "AZ",
+        "postalCode": "85213-8479"
       },
       {
         "line": [
@@ -66,127 +74,20 @@
       },
       {
         "line": [
-          "13026 W RANCHO SANTA FE BLVD STE C100"
-        ],
-        "city": "AVONDALE",
-        "state": "AZ",
-        "postalCode": "85392-1710"
-      },
-      {
-        "line": [
-          "14502 W MEEKER BLVD"
-        ],
-        "city": "SUN CITY WEST",
-        "state": "AZ",
-        "postalCode": "85375-5282"
-      },
-      {
-        "line": [
-          "2000 W BETHANY HOME RD",
-          "STE 200"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85015-2443"
-      },
-      {
-        "line": [
-          "2353 E BASELINE RD"
-        ],
-        "city": "GILBERT",
-        "state": "AZ",
-        "postalCode": "85234-2342"
-      },
-      {
-        "line": [
-          "2626 E UNIVERSITY DR STE 104"
-        ],
-        "city": "MESA",
-        "state": "AZ",
-        "postalCode": "85213-8479"
-      },
-      {
-        "line": [
-          "9139 W THUNDERBIRD RD",
-          "STE 265"
-        ],
-        "city": "PEORIA",
-        "state": "AZ",
-        "postalCode": "85381-4922"
-      },
-      {
-        "line": [
-          "9201 W THOMAS RD"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85037-3332"
-      },
-      {
-        "line": [
-          "71780 San Jacinto Drive",
-          "Bldg D"
-        ],
-        "city": "RANCHO MIRAGE",
-        "state": "CA",
-        "postalCode": "92270-5517"
-      },
-      {
-        "line": [
-          "840 E MCKELLIPS RD BLDG 2"
-        ],
-        "city": "MESA",
-        "state": "AZ",
-        "postalCode": "85203-9645"
-      },
-      {
-        "line": [
-          "1041 E YORBA LINDA BLVD",
-          "STE 210"
+          "1041 E. Yorba Linda Blvd",
+          "Suite 200A"
         ],
         "city": "PLACENTIA",
         "state": "CA",
-        "postalCode": "92870-3763"
+        "postalCode": "92870-3728"
       },
       {
         "line": [
-          "1835 W MISSOURI AVE"
+          "13677 W MCDOWELL RD"
         ],
-        "city": "PHOENIX",
+        "city": "GOODYEAR",
         "state": "AZ",
-        "postalCode": "85015-3046"
-      },
-      {
-        "line": [
-          "20045 N 19TH AVE BLDG 12"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85027-4270"
-      },
-      {
-        "line": [
-          "1955 W FRYE RD"
-        ],
-        "city": "CHANDLER",
-        "state": "AZ",
-        "postalCode": "85224-6282"
-      },
-      {
-        "line": [
-          "1262 E NORTH ST"
-        ],
-        "city": "MANTECA",
-        "state": "CA",
-        "postalCode": "95336-4962"
-      },
-      {
-        "line": [
-          "15255 N 40TH ST STE 105"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85032-4636"
+        "postalCode": "85395-2635"
       },
       {
         "line": [
@@ -199,14 +100,6 @@
       },
       {
         "line": [
-          "18701 N 67TH AVE"
-        ],
-        "city": "GLENDALE",
-        "state": "AZ",
-        "postalCode": "85308-7100"
-      },
-      {
-        "line": [
           "12100 N DYSART RD"
         ],
         "city": "SURPRISE",
@@ -215,11 +108,127 @@
       },
       {
         "line": [
-          "3555 S VAL VISTA DR"
+          "1262 E NORTH ST"
         ],
-        "city": "GILBERT",
+        "city": "MANTECA",
+        "state": "CA",
+        "postalCode": "95336-4962"
+      },
+      {
+        "line": [
+          "71780 San Jacinto Drive",
+          "Bldg D"
+        ],
+        "city": "RANCHO MIRAGE",
+        "state": "CA",
+        "postalCode": "92270-5517"
+      },
+      {
+        "line": [
+          "9301 W THOMAS RD"
+        ],
+        "city": "PHOENIX",
         "state": "AZ",
-        "postalCode": "85297-7323"
+        "postalCode": "85037-3327"
+      },
+      {
+        "line": [
+          "18701 N 67TH AVE"
+        ],
+        "city": "GLENDALE",
+        "state": "AZ",
+        "postalCode": "85308-7100"
+      },
+      {
+        "line": [
+          "9201 W THOMAS RD"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85037-3332"
+      },
+      {
+        "line": [
+          "2000 W BETHANY HOME RD",
+          "STE 200"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85015-2443"
+      },
+      {
+        "line": [
+          "500 S ANAHEIM HILLS RD",
+          "STE 246"
+        ],
+        "city": "ANAHEIM",
+        "state": "CA",
+        "postalCode": "92807-4760"
+      },
+      {
+        "line": [
+          "17061 N AVENUE OF THE ARTS",
+          "STE 100"
+        ],
+        "city": "SURPRISE",
+        "state": "AZ",
+        "postalCode": "85378-6996"
+      },
+      {
+        "line": [
+          "3200 N DOBSON RD STE B-1"
+        ],
+        "city": "CHANDLER",
+        "state": "AZ",
+        "postalCode": "85224-9608"
+      },
+      {
+        "line": [
+          "7910 W THOMAS RD SUITE 112"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85033-4830"
+      },
+      {
+        "line": [
+          "14502 W MEEKER BLVD"
+        ],
+        "city": "SUN CITY WEST",
+        "state": "AZ",
+        "postalCode": "85375-5282"
+      },
+      {
+        "line": [
+          "6245 N 24TH PKWY STE 112"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85016-2029"
+      },
+      {
+        "line": [
+          "3929 E BELL RD"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85032-2112"
+      },
+      {
+        "line": [
+          "16390 N 59TH AVE"
+        ],
+        "city": "GLENDALE",
+        "state": "AZ",
+        "postalCode": "85306-1711"
+      },
+      {
+        "line": [
+          "16841 N 31ST AVE STE 130"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85053-3051"
       },
       {
         "line": [
@@ -231,20 +240,20 @@
       },
       {
         "line": [
-          "35800 Bob Hope Dr.",
-          "#225"
+          "9139 W THUNDERBIRD RD",
+          "STE 265"
         ],
-        "city": "RANCHO MIRAGE",
-        "state": "CA",
-        "postalCode": "92270-1740"
+        "city": "PEORIA",
+        "state": "AZ",
+        "postalCode": "85381-4922"
       },
       {
         "line": [
-          "5112 W OLIVE AVE"
+          "1835 W MISSOURI AVE"
         ],
-        "city": "GLENDALE",
+        "city": "PHOENIX",
         "state": "AZ",
-        "postalCode": "85302-4209"
+        "postalCode": "85015-3046"
       },
       {
         "line": [
@@ -253,6 +262,31 @@
         "city": "GILBERT",
         "state": "AZ",
         "postalCode": "85297-7318"
+      },
+      {
+        "line": [
+          "20045 N 19TH AVE BLDG 12"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85027-4270"
+      },
+      {
+        "line": [
+          "7231 E PRINCESS BLVD STE 100"
+        ],
+        "city": "SCOTTSDALE",
+        "state": "AZ",
+        "postalCode": "85255-9673"
+      },
+      {
+        "line": [
+          "1041 E YORBA LINDA BLVD",
+          "STE 210"
+        ],
+        "city": "PLACENTIA",
+        "state": "CA",
+        "postalCode": "92870-3763"
       },
       {
         "line": [
@@ -272,27 +306,43 @@
       },
       {
         "line": [
-          "7910 W THOMAS RD SUITE 112"
+          "15255 N 40TH ST STE 105"
         ],
         "city": "PHOENIX",
         "state": "AZ",
-        "postalCode": "85033-4830"
+        "postalCode": "85032-4636"
       },
       {
         "line": [
-          "7300 N 99TH AVE"
+          "2353 E BASELINE RD"
+        ],
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85234-2342"
+      },
+      {
+        "line": [
+          "1955 W FRYE RD"
+        ],
+        "city": "CHANDLER",
+        "state": "AZ",
+        "postalCode": "85224-6282"
+      },
+      {
+        "line": [
+          "840 E MCKELLIPS RD BLDG 2"
+        ],
+        "city": "MESA",
+        "state": "AZ",
+        "postalCode": "85203-9645"
+      },
+      {
+        "line": [
+          "5112 W OLIVE AVE"
         ],
         "city": "GLENDALE",
         "state": "AZ",
-        "postalCode": "85307-3003"
-      },
-      {
-        "line": [
-          "6245 N 24TH ST"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85016-2034"
+        "postalCode": "85302-4209"
       },
       {
         "line": [
@@ -304,36 +354,12 @@
       },
       {
         "line": [
-          "3200 N DOBSON RD STE B-1"
+          "17061 N AVENUE OF THE ARTS",
+          "STE 100"
         ],
-        "city": "CHANDLER",
+        "city": "SURPRISE",
         "state": "AZ",
-        "postalCode": "85224-9608"
-      },
-      {
-        "line": [
-          "7231 E PRINCESS BLVD STE 100"
-        ],
-        "city": "SCOTTSDALE",
-        "state": "AZ",
-        "postalCode": "85255-9673"
-      },
-      {
-        "line": [
-          "500 S ANAHEIM HILLS RD",
-          "STE 246"
-        ],
-        "city": "ANAHEIM",
-        "state": "CA",
-        "postalCode": "92807-4760"
-      },
-      {
-        "line": [
-          "9301 W THOMAS RD"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85037-3327"
+        "postalCode": "85378-6995"
       },
       {
         "line": [
@@ -346,27 +372,27 @@
       },
       {
         "line": [
-          "3929 E BELL RD"
+          "7300 N 99TH AVE"
         ],
-        "city": "PHOENIX",
+        "city": "GLENDALE",
         "state": "AZ",
-        "postalCode": "85032-2112"
+        "postalCode": "85307-3003"
       },
       {
         "line": [
-          "16841 N 31ST AVE STE 130"
+          "3555 S VAL VISTA DR"
         ],
-        "city": "PHOENIX",
+        "city": "GILBERT",
         "state": "AZ",
-        "postalCode": "85053-3051"
+        "postalCode": "85297-7323"
       },
       {
         "line": [
-          "13677 W MCDOWELL RD"
+          "6245 N 24TH ST"
         ],
-        "city": "GOODYEAR",
+        "city": "PHOENIX",
         "state": "AZ",
-        "postalCode": "85395-2635"
+        "postalCode": "85016-2034"
       }
     ],
     "extension": [

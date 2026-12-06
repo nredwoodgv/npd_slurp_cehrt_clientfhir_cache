@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1447524392"
+        "value": "1598958431"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598958431"
+        "value": "1447524392"
       }
     ],
     "address": [
@@ -30,6 +30,22 @@
         "city": "SAN ANTONIO",
         "state": "TX",
         "postalCode": "78229-3539"
+      },
+      {
+        "line": [
+          "1933 NE Loop 410"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78217-5320"
+      },
+      {
+        "line": [
+          "3103 Megan Street"
+        ],
+        "city": "EAGLE PASS",
+        "state": "TX",
+        "postalCode": "78852-5891"
       },
       {
         "line": [
@@ -49,11 +65,11 @@
       },
       {
         "line": [
-          "3103 Megan Street"
+          "602 31st Street"
         ],
-        "city": "EAGLE PASS",
+        "city": "HONDO",
         "state": "TX",
-        "postalCode": "78852-5891"
+        "postalCode": "78861-3512"
       },
       {
         "line": [
@@ -62,22 +78,6 @@
         "city": "SAN ANTONIO",
         "state": "TX",
         "postalCode": "78258-3992"
-      },
-      {
-        "line": [
-          "1933 NE Loop 410"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78217-5320"
-      },
-      {
-        "line": [
-          "602 31st Street"
-        ],
-        "city": "HONDO",
-        "state": "TX",
-        "postalCode": "78861-3512"
       }
     ],
     "extension": [

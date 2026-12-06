@@ -18,15 +18,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891162962"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1609201060"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164439279"
+        "value": "1013334002"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +26,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013334002"
+        "value": "1891162962"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164439279"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1609201060"
       }
     ],
     "address": [
@@ -48,14 +48,6 @@
       },
       {
         "line": [
-          "8321 W Golf Road"
-        ],
-        "city": "NILES",
-        "state": "IL",
-        "postalCode": "60714-1113"
-      },
-      {
-        "line": [
           "8321 West Golf Road"
         ],
         "city": "NILES",
@@ -64,11 +56,11 @@
       },
       {
         "line": [
-          "2424 w peterson ave"
+          "8321 W Golf Road"
         ],
-        "city": "CHICAGO",
+        "city": "NILES",
         "state": "IL",
-        "postalCode": "60659-4100"
+        "postalCode": "60714-1113"
       },
       {
         "line": [
@@ -104,6 +96,14 @@
       },
       {
         "line": [
+          "2501 West Peterson Avenue"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60659-4128"
+      },
+      {
+        "line": [
           "2501 w Peterson Avenue"
         ],
         "city": "CHICAGO",
@@ -112,11 +112,11 @@
       },
       {
         "line": [
-          "2501 West Peterson Avenue"
+          "2424 w peterson ave"
         ],
         "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60659-4128"
+        "postalCode": "60659-4100"
       }
     ],
     "extension": [

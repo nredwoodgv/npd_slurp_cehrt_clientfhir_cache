@@ -14,22 +14,29 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396073029"
+        "value": "1215206776"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215206776"
+        "value": "1396073029"
       }
     ],
     "address": [
       {
         "line": [
-          "3303 Rogers Rd",
-          "Suite 120"
+          "8700 Post Oak Ln"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78251-3688"
+        "postalCode": "78217-5134"
+      },
+      {
+        "line": [
+          "9738 Westover Hills Blvd"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78251-4583"
       },
       {
         "line": [
@@ -41,51 +48,28 @@
       },
       {
         "line": [
-          "4315 Rogers Rd"
+          "6538 Echert Rd"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78251-3692"
+        "postalCode": "78240-2634"
       },
       {
         "line": [
-          "19638 Stone Oak"
+          "3303 Rogers Rd",
+          "Suite 120"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78258-3279"
+        "postalCode": "78251-3688"
       },
       {
         "line": [
-          "11212 State Hwy 151"
+          "96 Windmill Rd"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78251-4219"
-      },
-      {
-        "line": [
-          "10410 PARRIGIN RD"
-        ],
-        "city": "HELOTES",
-        "state": "TX",
-        "postalCode": "78023-4283"
-      },
-      {
-        "line": [
-          "15430 Huebner Road"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78248-0989"
-      },
-      {
-        "line": [
-          "11349 Alamo Ranch Pkwy"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78253-6485"
+        "postalCode": "78231-1545"
       },
       {
         "line": [
@@ -97,59 +81,19 @@
       },
       {
         "line": [
-          "6538 Echert Rd"
+          "11349 Alamo Ranch Pkwy"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78240-2634"
+        "postalCode": "78253-6485"
       },
       {
         "line": [
-          "11212 STATE HWY 151"
+          "11212 State Hwy 151"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
         "postalCode": "78251-4219"
-      },
-      {
-        "line": [
-          "5962 Danny Kaye Dr."
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78240-5221"
-      },
-      {
-        "line": [
-          "10323 State Hwy 151"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78251-4219"
-      },
-      {
-        "line": [
-          "10910 Town Center Dr."
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78251-3245"
-      },
-      {
-        "line": [
-          "5034 Newforest St"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78229-5459"
-      },
-      {
-        "line": [
-          "2739 Cembalo Blvd"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78230-3011"
       },
       {
         "line": [
@@ -177,6 +121,22 @@
       },
       {
         "line": [
+          "5962 Danny Kaye Dr."
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78240-5221"
+      },
+      {
+        "line": [
+          "2739 Cembalo Blvd"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78230-3011"
+      },
+      {
+        "line": [
           "3220 N Loop 1604 W"
         ],
         "city": "SAN ANTONIO",
@@ -185,27 +145,67 @@
       },
       {
         "line": [
-          "9738 Westover Hills Blvd"
+          "10410 PARRIGIN RD"
         ],
-        "city": "SAN ANTONIO",
+        "city": "HELOTES",
         "state": "TX",
-        "postalCode": "78251-4583"
+        "postalCode": "78023-4283"
       },
       {
         "line": [
-          "96 Windmill Rd"
+          "11212 STATE HWY 151"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78231-1545"
+        "postalCode": "78251-4219"
       },
       {
         "line": [
-          "8700 Post Oak Ln"
+          "10323 State Hwy 151"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78217-5134"
+        "postalCode": "78251-4219"
+      },
+      {
+        "line": [
+          "4315 Rogers Rd"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78251-3692"
+      },
+      {
+        "line": [
+          "19638 Stone Oak"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78258-3279"
+      },
+      {
+        "line": [
+          "5034 Newforest St"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78229-5459"
+      },
+      {
+        "line": [
+          "10910 Town Center Dr."
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78251-3245"
+      },
+      {
+        "line": [
+          "15430 Huebner Road"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78248-0989"
       }
     ],
     "extension": [

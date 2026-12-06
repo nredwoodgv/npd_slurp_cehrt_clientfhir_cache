@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
+        "value": "1669801585"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,7 +26,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649232984"
+        "value": "1124080320"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,15 +38,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881656247"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649232984"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1730484031"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -56,19 +56,11 @@
     "address": [
       {
         "line": [
-          "1115 Anderson"
+          "2001 E 29th St"
         ],
-        "city": "COLLEGE STATION",
+        "city": "BRYAN",
         "state": "TX",
-        "postalCode": "77840-4465"
-      },
-      {
-        "line": [
-          "1604 Rock Prairie Rd"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-8345"
+        "postalCode": "77802-1954"
       },
       {
         "line": [
@@ -80,11 +72,19 @@
       },
       {
         "line": [
-          "1103 Rock Prairie Rd"
+          "1604 Rock Prairie Rd"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77845-8344"
+        "postalCode": "77845-8345"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Ste 2400"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-0001"
       },
       {
         "line": [
@@ -96,11 +96,11 @@
       },
       {
         "line": [
-          "2001 E 29th St"
+          "1115 Anderson"
         ],
-        "city": "BRYAN",
+        "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77802-1954"
+        "postalCode": "77840-4465"
       },
       {
         "line": [
@@ -112,11 +112,11 @@
       },
       {
         "line": [
-          "1602 Rock Prairie Ste 2400"
+          "1103 Rock Prairie Rd"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77845-0001"
+        "postalCode": "77845-8344"
       }
     ],
     "extension": [

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093224123"
+        "value": "1578123428"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578123428"
+        "value": "1093224123"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,27 +32,11 @@
     "address": [
       {
         "line": [
-          "1546 CALLIS RD"
+          "1187 South Lapeer Rd"
         ],
         "city": "LAPEER",
         "state": "MI",
-        "postalCode": "48446-7505"
-      },
-      {
-        "line": [
-          "150 MILLWOOD STREET"
-        ],
-        "city": "CARO",
-        "state": "MI",
-        "postalCode": "48723-1656"
-      },
-      {
-        "line": [
-          "401 N HOOPER ST"
-        ],
-        "city": "CARO",
-        "state": "MI",
-        "postalCode": "48723-1476"
+        "postalCode": "48446-3081"
       },
       {
         "line": [
@@ -64,19 +48,11 @@
       },
       {
         "line": [
-          "25330 W 6 MILE RD"
+          "1546 CALLIS RD"
         ],
-        "city": "REDFORD",
+        "city": "LAPEER",
         "state": "MI",
-        "postalCode": "48240-2105"
-      },
-      {
-        "line": [
-          "4427 VENOY RD"
-        ],
-        "city": "WAYNE",
-        "state": "MI",
-        "postalCode": "48184-1871"
+        "postalCode": "48446-7505"
       },
       {
         "line": [
@@ -88,11 +64,27 @@
       },
       {
         "line": [
-          "3601 WILDER RD"
+          "401 N HOOPER ST"
+        ],
+        "city": "CARO",
+        "state": "MI",
+        "postalCode": "48723-1476"
+      },
+      {
+        "line": [
+          "150 MILLWOOD STREET"
+        ],
+        "city": "CARO",
+        "state": "MI",
+        "postalCode": "48723-1656"
+      },
+      {
+        "line": [
+          "4130 Shrestha Dr"
         ],
         "city": "BAY CITY",
         "state": "MI",
-        "postalCode": "48706-2113"
+        "postalCode": "48706-2184"
       },
       {
         "line": [
@@ -112,19 +104,35 @@
       },
       {
         "line": [
-          "4130 Shrestha Dr"
+          "4599 TOWNE CENTRE RD"
         ],
-        "city": "BAY CITY",
+        "city": "SAGINAW",
         "state": "MI",
-        "postalCode": "48706-2184"
+        "postalCode": "48604-2804"
       },
       {
         "line": [
-          "1187 South Lapeer Rd"
+          "4427 VENOY RD"
         ],
-        "city": "LAPEER",
+        "city": "WAYNE",
         "state": "MI",
-        "postalCode": "48446-3081"
+        "postalCode": "48184-1871"
+      },
+      {
+        "line": [
+          "25330 W 6 MILE RD"
+        ],
+        "city": "REDFORD",
+        "state": "MI",
+        "postalCode": "48240-2105"
+      },
+      {
+        "line": [
+          "3601 WILDER RD"
+        ],
+        "city": "BAY CITY",
+        "state": "MI",
+        "postalCode": "48706-2113"
       },
       {
         "line": [
@@ -133,14 +141,6 @@
         "city": "SOUTHGATE",
         "state": "MI",
         "postalCode": "48195-2075"
-      },
-      {
-        "line": [
-          "4599 TOWNE CENTRE RD"
-        ],
-        "city": "SAGINAW",
-        "state": "MI",
-        "postalCode": "48604-2804"
       }
     ],
     "extension": [

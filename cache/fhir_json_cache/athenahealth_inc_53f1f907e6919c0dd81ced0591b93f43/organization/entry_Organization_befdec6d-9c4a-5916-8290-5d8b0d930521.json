@@ -14,14 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598710147"
+        "value": "1922868462"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922868462"
+        "value": "1598710147"
       }
     ],
     "address": [
+      {
+        "line": [
+          "315 S OSTEOPATHY AVE"
+        ],
+        "city": "KIRKSVILLE",
+        "state": "MO",
+        "postalCode": "63501-6401"
+      },
+      {
+        "line": [
+          "217 PHYSICIANS PARK"
+        ],
+        "city": "POPLAR BLUFF",
+        "state": "MO",
+        "postalCode": "63901-3956"
+      },
       {
         "line": [
           "2620 N WESTWOOD BLVD"
@@ -29,22 +45,6 @@
         "city": "POPLAR BLUFF",
         "state": "MO",
         "postalCode": "63901-3396"
-      },
-      {
-        "line": [
-          "3100 OAK GROVE RD"
-        ],
-        "city": "POPLAR BLUFF",
-        "state": "MO",
-        "postalCode": "63901-1573"
-      },
-      {
-        "line": [
-          "4000 MERIDIAN BLVD"
-        ],
-        "city": "FRANKLIN",
-        "state": "TN",
-        "postalCode": "37067-6325"
       },
       {
         "line": [
@@ -64,6 +64,14 @@
       },
       {
         "line": [
+          "3100 OAK GROVE RD"
+        ],
+        "city": "POPLAR BLUFF",
+        "state": "MO",
+        "postalCode": "63901-1573"
+      },
+      {
+        "line": [
           "3098 OAK GROVE RD"
         ],
         "city": "POPLAR BLUFF",
@@ -80,19 +88,11 @@
       },
       {
         "line": [
-          "217 PHYSICIANS PARK"
+          "4000 MERIDIAN BLVD"
         ],
-        "city": "POPLAR BLUFF",
-        "state": "MO",
-        "postalCode": "63901-3956"
-      },
-      {
-        "line": [
-          "315 S OSTEOPATHY AVE"
-        ],
-        "city": "KIRKSVILLE",
-        "state": "MO",
-        "postalCode": "63501-6401"
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postalCode": "37067-6325"
       },
       {
         "line": [

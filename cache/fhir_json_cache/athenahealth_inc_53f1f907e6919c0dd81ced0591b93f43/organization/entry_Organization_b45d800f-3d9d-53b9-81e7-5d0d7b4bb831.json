@@ -14,22 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1083072342"
+        "value": "1437516887"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437516887"
+        "value": "1083072342"
       }
     ],
     "address": [
       {
         "line": [
-          "1225 Whitehorse-Mercerville Rd",
-          "Suite 203"
+          "One Capital Way"
         ],
-        "city": "TRENTON",
+        "city": "PENNINGTON",
         "state": "NJ",
-        "postalCode": "08619-3834"
+        "postalCode": "08534-2521"
       },
       {
         "line": [
@@ -41,11 +40,12 @@
       },
       {
         "line": [
-          "One Capital Way"
+          "1225 Whitehorse-Mercerville Rd",
+          "Suite 203"
         ],
-        "city": "PENNINGTON",
+        "city": "TRENTON",
         "state": "NJ",
-        "postalCode": "08534-2521"
+        "postalCode": "08619-3834"
       }
     ],
     "extension": [

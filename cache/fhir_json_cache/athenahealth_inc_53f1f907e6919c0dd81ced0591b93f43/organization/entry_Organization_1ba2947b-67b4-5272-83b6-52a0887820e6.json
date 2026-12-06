@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285931089"
+        "value": "1649228966"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649228966"
+        "value": "1285931089"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,7 +32,15 @@
     "address": [
       {
         "line": [
-          "1901 TATE SPRINGS ROAD"
+          "2138 LANGHORNE ROAD"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24501-1400"
+      },
+      {
+        "line": [
+          "1901 TATE SPRINGS RD"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
@@ -40,15 +48,15 @@
       },
       {
         "line": [
-          "3300 RIVERMONT AVENUE"
+          "800 OAK STREET"
         ],
-        "city": "LYNCHBURG",
+        "city": "FARMVILLE",
         "state": "VA",
-        "postalCode": "24503-2030"
+        "postalCode": "23901-1199"
       },
       {
         "line": [
-          "3300 RIVERMONT AVE"
+          "3300 RIVERMONT AVENUE"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
@@ -64,35 +72,11 @@
       },
       {
         "line": [
-          "800 OAK STREET"
-        ],
-        "city": "FARMVILLE",
-        "state": "VA",
-        "postalCode": "23901-1199"
-      },
-      {
-        "line": [
-          "414 Park Ave."
-        ],
-        "city": "DANVILLE",
-        "state": "VA",
-        "postalCode": "24541-9998"
-      },
-      {
-        "line": [
-          "2025 Tate Springs Rd"
+          "3300 RIVERMONT AVE"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-1116"
-      },
-      {
-        "line": [
-          "1901 TATE SPRINGS RD"
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24501-1109"
+        "postalCode": "24503-2030"
       },
       {
         "line": [
@@ -104,11 +88,27 @@
       },
       {
         "line": [
-          "2138 LANGHORNE ROAD"
+          "2025 Tate Springs Rd"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-1400"
+        "postalCode": "24501-1116"
+      },
+      {
+        "line": [
+          "1901 TATE SPRINGS ROAD"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24501-1109"
+      },
+      {
+        "line": [
+          "414 Park Ave."
+        ],
+        "city": "DANVILLE",
+        "state": "VA",
+        "postalCode": "24541-9998"
       }
     ],
     "extension": [

@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235811787"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649051715"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164203238"
+        "value": "1922870955"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,19 +26,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023801230"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730972944"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710753066"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013700228"
+        "value": "1235811787"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,19 +34,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679366843"
+        "value": "1710753066"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205617370"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811778988"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831970904"
+        "value": "1730972944"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,14 +46,46 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710768882"
+        "value": "1023801230"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922870955"
+        "value": "1205617370"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013700228"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831970904"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1679366843"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164203238"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1811778988"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710768882"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1130 Ten Rod Rd"
+        ],
+        "city": "North Kingstown",
+        "state": "RI",
+        "postalCode": "02852-4161"
+      },
       {
         "line": [
           "60 Bay Spring Ave"
@@ -85,22 +93,6 @@
         "city": "Barrington",
         "state": "RI",
         "postalCode": "02806-1384"
-      },
-      {
-        "line": [
-          "300 Centerville Rd"
-        ],
-        "city": "Warwick",
-        "state": "RI",
-        "postalCode": "02886-0200"
-      },
-      {
-        "line": [
-          "400 Massasoit Ave"
-        ],
-        "city": "East Providence",
-        "state": "RI",
-        "postalCode": "02914-2012"
       },
       {
         "line": [
@@ -113,11 +105,19 @@
       },
       {
         "line": [
-          "1130 Ten Rod Rd"
+          "400 Massasoit Ave"
         ],
-        "city": "North Kingstown",
+        "city": "East Providence",
         "state": "RI",
-        "postalCode": "02852-4161"
+        "postalCode": "02914-2012"
+      },
+      {
+        "line": [
+          "300 Centerville Rd"
+        ],
+        "city": "Warwick",
+        "state": "RI",
+        "postalCode": "02886-0200"
       }
     ],
     "extension": [

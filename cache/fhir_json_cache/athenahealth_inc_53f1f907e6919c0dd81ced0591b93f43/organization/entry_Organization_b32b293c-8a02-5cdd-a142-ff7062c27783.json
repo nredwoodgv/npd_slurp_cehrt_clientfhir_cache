@@ -14,26 +14,18 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942762315"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1437522067"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578126306"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1942762315"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3790 FERNANDINA RD STE 100"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29210-3864"
-      },
       {
         "line": [
           "8850 Stanford Blvd",
@@ -45,6 +37,15 @@
       },
       {
         "line": [
+          "8850 Stanford Blvd",
+          "Suite 3300"
+        ],
+        "city": "COLUMBIA",
+        "state": "MD",
+        "postalCode": "21045-9999"
+      },
+      {
+        "line": [
           "911 Gadsden Street"
         ],
         "city": "COLUMBIA",
@@ -53,12 +54,11 @@
       },
       {
         "line": [
-          "8850 Stanford Blvd",
-          "Suite 3300"
+          "3790 FERNANDINA RD STE 100"
         ],
         "city": "COLUMBIA",
-        "state": "MD",
-        "postalCode": "21045-9999"
+        "state": "SC",
+        "postalCode": "29210-3864"
       }
     ],
     "extension": [

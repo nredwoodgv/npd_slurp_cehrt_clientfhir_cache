@@ -38,10 +38,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1111111118"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1111111117"
       },
       {
@@ -55,6 +51,10 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000000000"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1111111118"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -326,10 +326,6 @@
       },
       {
         "system": "phone",
-        "value": "(423)698-1844"
-      },
-      {
-        "system": "phone",
         "value": "(615)385-3751"
       },
       {
@@ -343,6 +339,10 @@
       {
         "system": "phone",
         "value": "(777)867-5309"
+      },
+      {
+        "system": "phone",
+        "value": "(423)698-1844"
       },
       {
         "system": "phone",
@@ -656,18 +656,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "605 Glenwood Drive",
-          "Suite 405"
-        ],
-        "city": "Chattanooga",
-        "state": "TN",
-        "postalCode": "37404",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "4220 Harding Road",
           "Suite 200"
         ],
@@ -708,6 +696,18 @@
         "city": "Mockingbird Heights",
         "state": "CA",
         "postalCode": "90210",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "605 Glenwood Drive",
+          "Suite 405"
+        ],
+        "city": "Chattanooga",
+        "state": "TN",
+        "postalCode": "37404",
         "country": "USA"
       },
       {

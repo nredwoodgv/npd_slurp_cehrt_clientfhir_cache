@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1467902668"
+        "value": "1528608437"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376761288"
+        "value": "1467902668"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,11 +30,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528608437"
+        "value": "1174741094"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174741094"
+        "value": "1376761288"
       }
     ],
     "address": [
@@ -48,19 +48,11 @@
       },
       {
         "line": [
-          "12 BOLDUC AVE"
+          "194 East Main Street"
         ],
         "city": "FORT KENT",
         "state": "ME",
-        "postalCode": "04743-1602"
-      },
-      {
-        "line": [
-          "381 MAIN ST"
-        ],
-        "city": "MADAWASKA",
-        "state": "ME",
-        "postalCode": "04756-1165"
+        "postalCode": "04743-1428"
       },
       {
         "line": [
@@ -80,19 +72,27 @@
       },
       {
         "line": [
-          "194 East Main Street"
+          "12 BOLDUC AVE"
         ],
         "city": "FORT KENT",
         "state": "ME",
-        "postalCode": "04743-1428"
+        "postalCode": "04743-1602"
       },
       {
         "line": [
-          "443 US Route 1"
+          "381 MAIN ST"
         ],
-        "city": "FRENCHVILLE",
+        "city": "MADAWASKA",
         "state": "ME",
-        "postalCode": "04745-6115"
+        "postalCode": "04756-1165"
+      },
+      {
+        "line": [
+          "353 11th Avenue"
+        ],
+        "city": "MADAWASKA",
+        "state": "ME",
+        "postalCode": "04756-3004"
       },
       {
         "line": [
@@ -112,19 +112,11 @@
       },
       {
         "line": [
-          "25 Bolduc Ave"
+          "10 Carter Street"
         ],
-        "city": "FORT KENT",
+        "city": "EAGLE LAKE",
         "state": "ME",
-        "postalCode": "04743-1601"
-      },
-      {
-        "line": [
-          "431 US Route 1"
-        ],
-        "city": "FRENCHVILLE",
-        "state": "ME",
-        "postalCode": "04745-6115"
+        "postalCode": "04739-0309"
       },
       {
         "line": [
@@ -133,14 +125,6 @@
         "city": "FORT KENT",
         "state": "ME",
         "postalCode": "04743-1031"
-      },
-      {
-        "line": [
-          "10 Carter Street"
-        ],
-        "city": "EAGLE LAKE",
-        "state": "ME",
-        "postalCode": "04739-0309"
       },
       {
         "line": [
@@ -160,11 +144,19 @@
       },
       {
         "line": [
-          "353 11th Avenue"
+          "431 US Route 1"
         ],
-        "city": "MADAWASKA",
+        "city": "FRENCHVILLE",
         "state": "ME",
-        "postalCode": "04756-3004"
+        "postalCode": "04745-6115"
+      },
+      {
+        "line": [
+          "443 US Route 1"
+        ],
+        "city": "FRENCHVILLE",
+        "state": "ME",
+        "postalCode": "04745-6115"
       },
       {
         "line": [
@@ -173,6 +165,14 @@
         "city": "VAN BUREN",
         "state": "ME",
         "postalCode": "04785-1248"
+      },
+      {
+        "line": [
+          "25 Bolduc Ave"
+        ],
+        "city": "FORT KENT",
+        "state": "ME",
+        "postalCode": "04743-1601"
       }
     ],
     "extension": [

@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528782042"
+        "value": "1780638478"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1780638478"
+        "value": "1396782363"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,19 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396782363"
+        "value": "1528782042"
       }
     ],
     "address": [
-      {
-        "line": [
-          "800 N 1ST ST",
-          "4th Floor"
-        ],
-        "city": "SPRINGFIELD",
-        "state": "IL",
-        "postalCode": "62702-3719"
-      },
       {
         "line": [
           "800 North 1st Street",
@@ -47,6 +38,15 @@
         "city": "Springfield",
         "state": "IL",
         "postalCode": "62703-2403"
+      },
+      {
+        "line": [
+          "800 N 1ST ST",
+          "4th Floor"
+        ],
+        "city": "SPRINGFIELD",
+        "state": "IL",
+        "postalCode": "62702-3719"
       }
     ],
     "extension": [
