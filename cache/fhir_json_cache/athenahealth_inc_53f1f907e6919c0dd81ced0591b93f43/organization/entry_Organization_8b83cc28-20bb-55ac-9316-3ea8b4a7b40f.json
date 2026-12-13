@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568850600"
+        "value": "1265507537"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,23 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1265507537"
+        "value": "1568850600"
       }
     ],
     "address": [
       {
         "line": [
-          "3301 Cranberry Blvd"
-        ],
-        "city": "Schofield",
-        "state": "WI",
-        "postalCode": "54476-5216"
-      },
-      {
-        "line": [
           "3400 MINISTRY PARKWAY"
         ],
-        "city": "WESTON",
+        "city": "SCHOFIELD",
         "state": "WI",
         "postalCode": "54476-5220"
       },
@@ -52,19 +44,27 @@
       },
       {
         "line": [
-          "3301 CRANBERRY BLVD"
+          "3400 MINISTRY PARKWAY"
         ],
         "city": "WESTON",
+        "state": "WI",
+        "postalCode": "54476-5220"
+      },
+      {
+        "line": [
+          "3301 Cranberry Blvd"
+        ],
+        "city": "Schofield",
         "state": "WI",
         "postalCode": "54476-5216"
       },
       {
         "line": [
-          "3400 MINISTRY PARKWAY"
+          "3301 CRANBERRY BLVD"
         ],
-        "city": "SCHOFIELD",
+        "city": "WESTON",
         "state": "WI",
-        "postalCode": "54476-5220"
+        "postalCode": "54476-5216"
       }
     ],
     "extension": [

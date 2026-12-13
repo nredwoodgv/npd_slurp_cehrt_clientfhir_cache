@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881109007"
+        "value": "1487869467"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952816225"
+        "value": "1881109007"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487869467"
+        "value": "1952816225"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,30 +34,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "3013 Jim Lee Road"
-        ],
-        "city": "TALLAHASSEE",
-        "state": "FL",
-        "postalCode": "32301-7057"
-      },
-      {
-        "line": [
-          "872 West Orange Avenue"
-        ],
-        "city": "TALLAHASSEE",
-        "state": "FL",
-        "postalCode": "32310-6123"
-      },
-      {
-        "line": [
-          "2613 S MONROE ST"
-        ],
-        "city": "TALLAHASSEE",
-        "state": "FL",
-        "postalCode": "32301-6308"
-      },
       {
         "line": [
           "872 W Orange Ave"
@@ -76,19 +52,11 @@
       },
       {
         "line": [
-          "2295 Pasco Street"
+          "3013 Jim Lee Road"
         ],
         "city": "TALLAHASSEE",
         "state": "FL",
-        "postalCode": "32310-0908"
-      },
-      {
-        "line": [
-          "438 W Brevard St"
-        ],
-        "city": "TALLAHASSEE",
-        "state": "FL",
-        "postalCode": "32301-1069"
+        "postalCode": "32301-7057"
       },
       {
         "line": [
@@ -97,6 +65,38 @@
         "city": "HAVANA",
         "state": "FL",
         "postalCode": "32333-1442"
+      },
+      {
+        "line": [
+          "2295 Pasco Street"
+        ],
+        "city": "TALLAHASSEE",
+        "state": "FL",
+        "postalCode": "32310-0908"
+      },
+      {
+        "line": [
+          "2613 S MONROE ST"
+        ],
+        "city": "TALLAHASSEE",
+        "state": "FL",
+        "postalCode": "32301-6308"
+      },
+      {
+        "line": [
+          "872 West Orange Avenue"
+        ],
+        "city": "TALLAHASSEE",
+        "state": "FL",
+        "postalCode": "32310-6123"
+      },
+      {
+        "line": [
+          "438 W Brevard St"
+        ],
+        "city": "TALLAHASSEE",
+        "state": "FL",
+        "postalCode": "32301-1069"
       }
     ],
     "extension": [

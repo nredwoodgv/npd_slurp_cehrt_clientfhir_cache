@@ -14,49 +14,41 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548211311"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1457617235"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073615456"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1548211311"
       }
     ],
     "address": [
       {
         "line": [
-          "7100 Graphics Way"
+          "7911 Diley Road"
         ],
-        "city": "LEWIS CENTER",
+        "city": "CANAL WINCHESTER",
         "state": "OH",
-        "postalCode": "43035-1122"
+        "postalCode": "43110-9653"
       },
       {
         "line": [
-          "6024 Hoover Road Suite A"
+          "1029 South Broad Street"
         ],
-        "city": "GROVE CITY",
+        "city": "LANCASTER",
         "state": "OH",
-        "postalCode": "43123-8131"
+        "postalCode": "43130-4628"
       },
       {
         "line": [
-          "409 Industry Drive"
+          "7333 Smiths Mill Road"
         ],
-        "city": "COLUMBUS",
+        "city": "NEW ALBANY",
         "state": "OH",
-        "postalCode": "43204-6234"
-      },
-      {
-        "line": [
-          "25428 State Route 104"
-        ],
-        "city": "CIRCLEVILLE",
-        "state": "OH",
-        "postalCode": "43113-9667"
+        "postalCode": "43054-9291"
       },
       {
         "line": [
@@ -68,6 +60,22 @@
       },
       {
         "line": [
+          "409 Industry Drive"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43204-6234"
+      },
+      {
+        "line": [
+          "6024 Hoover Road Suite A"
+        ],
+        "city": "GROVE CITY",
+        "state": "OH",
+        "postalCode": "43123-8131"
+      },
+      {
+        "line": [
           "120 North Pickaway Street"
         ],
         "city": "CIRCLEVILLE",
@@ -76,11 +84,27 @@
       },
       {
         "line": [
-          "1029 South Broad Street"
+          "7100 Graphics Way"
         ],
-        "city": "LANCASTER",
+        "city": "LEWIS CENTER",
         "state": "OH",
-        "postalCode": "43130-4628"
+        "postalCode": "43035-1122"
+      },
+      {
+        "line": [
+          "777 W. State Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43222-1508"
+      },
+      {
+        "line": [
+          "4445 E. Broad Street"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43213-1327"
       },
       {
         "line": [
@@ -100,35 +124,11 @@
       },
       {
         "line": [
-          "7333 Smiths Mill Road"
+          "25428 State Route 104"
         ],
-        "city": "NEW ALBANY",
+        "city": "CIRCLEVILLE",
         "state": "OH",
-        "postalCode": "43054-9291"
-      },
-      {
-        "line": [
-          "4445 E. Broad Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43213-1327"
-      },
-      {
-        "line": [
-          "7911 Diley Road"
-        ],
-        "city": "CANAL WINCHESTER",
-        "state": "OH",
-        "postalCode": "43110-9653"
-      },
-      {
-        "line": [
-          "777 W. State Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43222-1508"
+        "postalCode": "43113-9667"
       }
     ],
     "extension": [

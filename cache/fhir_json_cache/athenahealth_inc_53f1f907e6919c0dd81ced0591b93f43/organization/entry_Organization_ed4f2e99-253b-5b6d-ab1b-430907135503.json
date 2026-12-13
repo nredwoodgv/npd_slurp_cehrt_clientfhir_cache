@@ -14,30 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       }
     ],
     "address": [
-      {
-        "line": [
-          "8200 WALNUT HILL LN"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75231-4402"
-      },
-      {
-        "line": [
-          "1011 N GALLOWAY AVE"
-        ],
-        "city": "MESQUITE",
-        "state": "TX",
-        "postalCode": "75149-2433"
-      },
       {
         "line": [
           "2231 US Highway 80 E"
@@ -48,12 +32,11 @@
       },
       {
         "line": [
-          "8198 WALNUT HILL LN",
-          "Jackson Bldg 1st Floor Clinic A"
+          "8200 Walnut hill ln"
         ],
         "city": "DALLAS",
         "state": "TX",
-        "postalCode": "75231-4316"
+        "postalCode": "75231-4402"
       },
       {
         "line": [
@@ -65,27 +48,35 @@
       },
       {
         "line": [
-          "9009 White Rock Trl"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75238-3347"
-      },
-      {
-        "line": [
-          "12221 MERIT DR STE 620"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75251-3222"
-      },
-      {
-        "line": [
           "8050 MEADOW RD"
         ],
         "city": "DALLAS",
         "state": "TX",
         "postalCode": "75231-3406"
+      },
+      {
+        "line": [
+          "8130 Meadow Rd"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75231-3462"
+      },
+      {
+        "line": [
+          "7930 NORTHAVEN RD"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75230-3331"
+      },
+      {
+        "line": [
+          "1011 N GALLOWAY AVE"
+        ],
+        "city": "MESQUITE",
+        "state": "TX",
+        "postalCode": "75149-2433"
       },
       {
         "line": [
@@ -97,11 +88,11 @@
       },
       {
         "line": [
-          "8200 Walnut hill ln"
+          "12221 MERIT DR STE 620"
         ],
         "city": "DALLAS",
         "state": "TX",
-        "postalCode": "75231-4402"
+        "postalCode": "75251-3222"
       },
       {
         "line": [
@@ -121,19 +112,28 @@
       },
       {
         "line": [
-          "8130 Meadow Rd"
+          "9009 White Rock Trl"
         ],
         "city": "DALLAS",
         "state": "TX",
-        "postalCode": "75231-3462"
+        "postalCode": "75238-3347"
       },
       {
         "line": [
-          "7930 NORTHAVEN RD"
+          "8198 WALNUT HILL LN",
+          "Jackson Bldg 1st Floor Clinic A"
         ],
         "city": "DALLAS",
         "state": "TX",
-        "postalCode": "75230-3331"
+        "postalCode": "75231-4316"
+      },
+      {
+        "line": [
+          "8200 WALNUT HILL LN"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75231-4402"
       }
     ],
     "extension": [

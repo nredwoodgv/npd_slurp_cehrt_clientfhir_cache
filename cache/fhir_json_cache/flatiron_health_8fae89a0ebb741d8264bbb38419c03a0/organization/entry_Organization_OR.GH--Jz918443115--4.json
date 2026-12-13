@@ -254,6 +254,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053647024"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164563722"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1134166002"
       },
       {
@@ -263,14 +271,6 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1659388213"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053647024"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164563722"
       }
     ],
     "active": true,
@@ -594,6 +594,18 @@
       },
       {
         "system": "phone",
+        "value": "(207)396-7683"
+      },
+      {
+        "system": "phone",
+        "value": "(207)553-6868"
+      },
+      {
+        "system": "phone",
+        "value": "(617)522-8110"
+      },
+      {
+        "system": "phone",
         "value": "(207)553-6105"
       },
       {
@@ -607,18 +619,6 @@
       {
         "system": "phone",
         "value": "(207)303-3230"
-      },
-      {
-        "system": "phone",
-        "value": "(207)396-7683"
-      },
-      {
-        "system": "phone",
-        "value": "(207)553-6868"
-      },
-      {
-        "system": "phone",
-        "value": "(617)522-8110"
       }
     ],
     "address": [
@@ -1750,6 +1750,51 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "100 Campus Dr",
+          "Ste 107"
+        ],
+        "city": "Scarborough",
+        "state": "Me",
+        "postalCode": "04074",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "195 Fore River Parkway, Suite 360"
+        ],
+        "city": "Portland",
+        "state": "ME",
+        "postalCode": "04102",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "170 Morton Street"
+        ],
+        "city": "Jamaica Plain",
+        "state": "MA",
+        "postalCode": "02130",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1 Medical Center Drive"
+        ],
+        "city": "Biddeford",
+        "state": "ME",
+        "postalCode": "04005-9422",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "333 Borthwick Ave"
         ],
         "city": "Portsmouth",
@@ -1810,51 +1855,6 @@
         "city": "Scarborough",
         "state": "ME",
         "postalCode": "04074",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "100 Campus Dr",
-          "Ste 107"
-        ],
-        "city": "Scarborough",
-        "state": "Me",
-        "postalCode": "04074",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "195 Fore River Parkway, Suite 360"
-        ],
-        "city": "Portland",
-        "state": "ME",
-        "postalCode": "04102",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "170 Morton Street"
-        ],
-        "city": "Jamaica Plain",
-        "state": "MA",
-        "postalCode": "02130",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "1 Medical Center Drive"
-        ],
-        "city": "Biddeford",
-        "state": "ME",
-        "postalCode": "04005-9422",
         "country": "USA"
       }
     ],

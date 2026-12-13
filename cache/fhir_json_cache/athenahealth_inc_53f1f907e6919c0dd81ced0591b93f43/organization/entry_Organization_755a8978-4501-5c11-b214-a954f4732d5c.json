@@ -14,27 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336573393"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861810186"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326463357"
+        "value": "1598213241"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1861818379"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831132133"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730571100"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,13 +30,29 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598213241"
+        "value": "1730571100"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861810186"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831132133"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326463357"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1336573393"
       }
     ],
     "address": [
       {
         "line": [
-          "601 West Savidge St."
+          "601 West Savidge St"
         ],
         "city": "SPRING LAKE",
         "state": "MI",
@@ -60,11 +60,11 @@
       },
       {
         "line": [
-          "2006 Holton Rd."
+          "601 West Savidge St."
         ],
-        "city": "MUSKEGON",
+        "city": "SPRING LAKE",
         "state": "MI",
-        "postalCode": "49445-1505"
+        "postalCode": "49456-1620"
       },
       {
         "line": [
@@ -76,11 +76,11 @@
       },
       {
         "line": [
-          "601 West Savidge St"
+          "2006 Holton Rd."
         ],
-        "city": "SPRING LAKE",
+        "city": "MUSKEGON",
         "state": "MI",
-        "postalCode": "49456-1620"
+        "postalCode": "49445-1505"
       }
     ],
     "extension": [

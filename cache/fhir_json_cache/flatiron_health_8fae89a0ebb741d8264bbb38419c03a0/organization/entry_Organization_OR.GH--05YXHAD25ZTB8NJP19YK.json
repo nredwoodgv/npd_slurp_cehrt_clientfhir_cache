@@ -14,11 +14,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1111111111"
+        "value": "1437272010"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437272010"
+        "value": "1111111111"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,6 +34,10 @@
     "telecom": [
       {
         "system": "phone",
+        "value": "(619)745-1031"
+      },
+      {
+        "system": "phone",
         "value": "(619)691-7000"
       },
       {
@@ -42,14 +46,21 @@
       },
       {
         "system": "phone",
-        "value": "(619)745-1031"
-      },
-      {
-        "system": "phone",
         "value": "(555)867-5309"
       }
     ],
     "address": [
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "855 Third Ave, Suite 3330"
+        ],
+        "city": "Chula Vista",
+        "state": "CA",
+        "postalCode": "91911",
+        "country": "USA"
+      },
       {
         "use": "work",
         "type": "postal",
@@ -66,17 +77,6 @@
         "type": "postal",
         "line": [
           "751 Medical Center Ct"
-        ],
-        "city": "Chula Vista",
-        "state": "CA",
-        "postalCode": "91911",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "855 Third Ave, Suite 3330"
         ],
         "city": "Chula Vista",
         "state": "CA",

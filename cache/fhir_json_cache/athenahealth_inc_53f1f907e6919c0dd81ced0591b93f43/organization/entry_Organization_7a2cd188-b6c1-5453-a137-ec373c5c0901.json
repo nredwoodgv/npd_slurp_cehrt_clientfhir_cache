@@ -14,14 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427035039"
+        "value": "1568536480"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568536480"
+        "value": "1427035039"
       }
     ],
     "address": [
+      {
+        "line": [
+          "850 South 5th Street"
+        ],
+        "city": "ALLENTOWN",
+        "state": "PA",
+        "postalCode": "18103-3308"
+      },
+      {
+        "line": [
+          "634 East Broad Street"
+        ],
+        "city": "Bethlehem",
+        "state": "PA",
+        "postalCode": "18018-6362"
+      },
       {
         "line": [
           "5 South Broadway"
@@ -29,6 +45,22 @@
         "city": "WIND GAP",
         "state": "PA",
         "postalCode": "18091-1423"
+      },
+      {
+        "line": [
+          "175 East Brown Street"
+        ],
+        "city": "EAST STROUDSBURG",
+        "state": "PA",
+        "postalCode": "18301-3098"
+      },
+      {
+        "line": [
+          "700 Lawn Ave"
+        ],
+        "city": "SELLERSVILLE",
+        "state": "PA",
+        "postalCode": "18960-1587"
       },
       {
         "line": [
@@ -48,43 +80,11 @@
       },
       {
         "line": [
-          "175 East Brown Street"
-        ],
-        "city": "EAST STROUDSBURG",
-        "state": "PA",
-        "postalCode": "18301-3098"
-      },
-      {
-        "line": [
-          "850 South 5th Street"
-        ],
-        "city": "ALLENTOWN",
-        "state": "PA",
-        "postalCode": "18103-3308"
-      },
-      {
-        "line": [
-          "634 East Broad Street"
-        ],
-        "city": "Bethlehem",
-        "state": "PA",
-        "postalCode": "18018-6362"
-      },
-      {
-        "line": [
           "1872 St. Luke's Blvd."
         ],
         "city": "EASTON",
         "state": "PA",
         "postalCode": "18045-5669"
-      },
-      {
-        "line": [
-          "700 Lawn Ave"
-        ],
-        "city": "SELLERSVILLE",
-        "state": "PA",
-        "postalCode": "18960-1587"
       }
     ],
     "extension": [

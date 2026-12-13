@@ -14,45 +14,29 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104367630"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104496819"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073054458"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902347438"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104367630"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104496819"
       }
     ],
     "address": [
       {
         "line": [
-          "1350 E MARKET ST"
+          "2580 ELM RD BLDG A"
         ],
-        "city": "WARREN",
+        "city": "CORTLAND",
         "state": "OH",
-        "postalCode": "44483-6608"
-      },
-      {
-        "line": [
-          "500 GYPSY LANE"
-        ],
-        "city": "YOUNGSTOWN",
-        "state": "OH",
-        "postalCode": "44504-1315"
-      },
-      {
-        "line": [
-          "20 OHLTOWN RD"
-        ],
-        "city": "YOUNGSTOWN",
-        "state": "OH",
-        "postalCode": "44515-2331"
+        "postalCode": "44410-9353"
       },
       {
         "line": [
@@ -64,6 +48,22 @@
       },
       {
         "line": [
+          "500 GYPSY LANE"
+        ],
+        "city": "YOUNGSTOWN",
+        "state": "OH",
+        "postalCode": "44504-1315"
+      },
+      {
+        "line": [
+          "1350 E MARKET ST"
+        ],
+        "city": "WARREN",
+        "state": "OH",
+        "postalCode": "44483-6608"
+      },
+      {
+        "line": [
           "1350 MARKET ST"
         ],
         "city": "WARREN",
@@ -72,11 +72,11 @@
       },
       {
         "line": [
-          "2580 ELM RD BLDG A"
+          "20 OHLTOWN RD"
         ],
-        "city": "CORTLAND",
+        "city": "YOUNGSTOWN",
         "state": "OH",
-        "postalCode": "44410-9353"
+        "postalCode": "44515-2331"
       }
     ],
     "extension": [

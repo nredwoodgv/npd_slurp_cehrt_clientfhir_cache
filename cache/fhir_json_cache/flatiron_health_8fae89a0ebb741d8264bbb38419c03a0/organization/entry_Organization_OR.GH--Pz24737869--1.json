@@ -1198,10 +1198,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568885044"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "0000000000000000000"
       },
       {
@@ -2782,10 +2778,6 @@
       },
       {
         "system": "phone",
-        "value": "(713)413-5000"
-      },
-      {
-        "system": "phone",
         "value": "(816)601-3990"
       },
       {
@@ -2986,15 +2978,15 @@
       },
       {
         "system": "phone",
+        "value": "(713)413-5000"
+      },
+      {
+        "system": "phone",
         "value": "(281)666-7009"
       },
       {
         "system": "phone",
         "value": "(501)507-6035"
-      },
-      {
-        "system": "phone",
-        "value": "(574)725-7026"
       },
       {
         "system": "phone",
@@ -3010,11 +3002,11 @@
       },
       {
         "system": "phone",
-        "value": "(574)725-7025"
+        "value": "(913)804-4031"
       },
       {
         "system": "phone",
-        "value": "(913)804-4031"
+        "value": "(574)725-7025"
       }
     ],
     "address": [
@@ -9146,17 +9138,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "16100 South Fwy"
-        ],
-        "city": "Pearland",
-        "state": "TX",
-        "postalCode": "77584",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "607 Hollywood Lane"
         ],
         "city": "Fox Lake",
@@ -10458,18 +10439,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "2855 Miller Drive",
-          "Suite 119"
-        ],
-        "city": "Plymouth",
-        "state": "IN",
-        "postalCode": "46563",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "17 Laa St",
           "Suite B"
         ],
@@ -10598,6 +10567,18 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "8919 Parallel Pkwy",
+          "Suite 326W"
+        ],
+        "city": "Kansas City",
+        "state": "KS",
+        "postalCode": "66112",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "5340 Holy Cross Pkwy"
         ],
         "city": "Mishawaka",
@@ -10609,12 +10590,45 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "8919 Parallel Pkwy",
-          "Suite 326W"
+          "5340 Holy Cross Pkwy"
         ],
-        "city": "Kansas City",
-        "state": "KS",
-        "postalCode": "66112",
+        "city": "Mishawaka",
+        "state": "IN",
+        "postalCode": "46545",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2855 Miller Drive",
+          "Suite 119"
+        ],
+        "city": "Plymouth",
+        "state": "IN",
+        "postalCode": "46563",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "5340 Holy Cross Pkwy"
+        ],
+        "city": "Mishawaka",
+        "state": "IN",
+        "postalCode": "46545",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "5340 holy Cross Pkwy"
+        ],
+        "city": "Mishawaka",
+        "state": "IN",
+        "postalCode": "46545",
         "country": "USA"
       }
     ],

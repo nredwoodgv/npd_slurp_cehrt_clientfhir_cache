@@ -9,15 +9,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1487711412"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1356459564"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1245344407"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487711412"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -43,6 +43,10 @@
     "address": [
       {
         "state": "CO",
+        "country": "USA"
+      },
+      {
+        "state": "NV",
         "country": "USA"
       }
     ],

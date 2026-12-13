@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770062242"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013969351"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205886934"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235759879"
+        "value": "1942861000"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,19 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407148497"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942861000"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1700326246"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356995534"
+        "value": "1013969351"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,7 +34,27 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1407148497"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1356995534"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235759879"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1780320465"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1770062242"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1700326246"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,21 +66,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982654182"
+        "value": "1205886934"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1528517216"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982654182"
       }
     ],
     "address": [
       {
         "line": [
-          "616 6th Street"
+          "832 6TH ST",
+          "RM Std By Me"
         ],
         "city": "BREMERTON",
         "state": "WA",
-        "postalCode": "98337-1420"
+        "postalCode": "98337-1441"
       },
       {
         "line": [
@@ -93,6 +94,14 @@
         "city": "Bainbridge Island",
         "state": "WA",
         "postalCode": "98337-0212"
+      },
+      {
+        "line": [
+          "616 6th Street"
+        ],
+        "city": "BREMERTON",
+        "state": "WA",
+        "postalCode": "98337-1420"
       },
       {
         "line": [
@@ -105,7 +114,63 @@
       },
       {
         "line": [
+          "1400 NE McWilliams Rd"
+        ],
+        "city": "BREMERTON",
+        "state": "WA",
+        "postalCode": "98311-3928"
+      },
+      {
+        "line": [
+          "7607 NW Newberry hill Rd"
+        ],
+        "city": "SILVERDALE",
+        "state": "WA",
+        "postalCode": "98383-7313"
+      },
+      {
+        "line": [
+          "810 6th St"
+        ],
+        "city": "BREMERTON",
+        "state": "WA",
+        "postalCode": "98337-0212"
+      },
+      {
+        "line": [
+          "2720 CLARE AVE"
+        ],
+        "city": "BREMERTON",
+        "state": "WA",
+        "postalCode": "98310-3374"
+      },
+      {
+        "line": [
+          "PO BOX 960"
+        ],
+        "city": "BREMERTON",
+        "state": "WA",
+        "postalCode": "98337-0212"
+      },
+      {
+        "line": [
           "19586 10th Ave NE"
+        ],
+        "city": "POULSBO",
+        "state": "WA",
+        "postalCode": "98370-7332"
+      },
+      {
+        "line": [
+          "7607 NW Newberry Hill Rd"
+        ],
+        "city": "SILVERDALE",
+        "state": "WA",
+        "postalCode": "98383-7313"
+      },
+      {
+        "line": [
+          "19586 10TH AVE NE"
         ],
         "city": "POULSBO",
         "state": "WA",
@@ -121,76 +186,11 @@
       },
       {
         "line": [
-          "7607 NW Newberry hill Rd"
-        ],
-        "city": "SILVERDALE",
-        "state": "WA",
-        "postalCode": "98383-7313"
-      },
-      {
-        "line": [
-          "832 6TH ST",
-          "RM Std By Me"
-        ],
-        "city": "BREMERTON",
-        "state": "WA",
-        "postalCode": "98337-1441"
-      },
-      {
-        "line": [
-          "1400 NE McWilliams Rd"
-        ],
-        "city": "BREMERTON",
-        "state": "WA",
-        "postalCode": "98311-3928"
-      },
-      {
-        "line": [
-          "810 6th St"
-        ],
-        "city": "BREMERTON",
-        "state": "WA",
-        "postalCode": "98337-0212"
-      },
-      {
-        "line": [
-          "PO BOX 960"
-        ],
-        "city": "BREMERTON",
-        "state": "WA",
-        "postalCode": "98337-0212"
-      },
-      {
-        "line": [
           "1400 NE Mcwilliams Rd."
         ],
         "city": "BREMERTON",
         "state": "WA",
         "postalCode": "98311-3928"
-      },
-      {
-        "line": [
-          "19586 10TH AVE NE"
-        ],
-        "city": "POULSBO",
-        "state": "WA",
-        "postalCode": "98370-7332"
-      },
-      {
-        "line": [
-          "2720 CLARE AVE"
-        ],
-        "city": "BREMERTON",
-        "state": "WA",
-        "postalCode": "98310-3374"
-      },
-      {
-        "line": [
-          "7607 NW Newberry Hill Rd"
-        ],
-        "city": "SILVERDALE",
-        "state": "WA",
-        "postalCode": "98383-7313"
       }
     ],
     "extension": [

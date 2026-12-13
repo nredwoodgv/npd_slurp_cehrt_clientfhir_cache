@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730412388"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588997233"
+        "value": "1629538491"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588997233"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1962025148"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629538491"
+        "value": "1730412388"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,11 +40,12 @@
     "address": [
       {
         "line": [
-          "1004 W 32nd St  Ste 110"
+          "1101 Wolf Lake Dr",
+          "STE 100"
         ],
-        "city": "AUSTIN",
+        "city": "GEORGETOWN",
         "state": "TX",
-        "postalCode": "78705-1915"
+        "postalCode": "78628-3778"
       },
       {
         "line": [
@@ -57,23 +58,6 @@
       },
       {
         "line": [
-          "1101 Wolf Lake Dr",
-          "STE 225"
-        ],
-        "city": "GEORGETOWN",
-        "state": "TX",
-        "postalCode": "78628-3778"
-      },
-      {
-        "line": [
-          "5103 Kyle Center Drive Suite 108"
-        ],
-        "city": "KYLE",
-        "state": "TX",
-        "postalCode": "78640-6164"
-      },
-      {
-        "line": [
           "5103 Kyle Center Dr",
           "STE 108"
         ],
@@ -83,12 +67,29 @@
       },
       {
         "line": [
+          "1101 Wolf Lake Dr",
+          "STE 225"
+        ],
+        "city": "GEORGETOWN",
+        "state": "TX",
+        "postalCode": "78628-3778"
+      },
+      {
+        "line": [
           "11111 Research Blvd",
           "Suite 210"
         ],
         "city": "AUSTIN",
         "state": "TX",
         "postalCode": "78759-5791"
+      },
+      {
+        "line": [
+          "5103 Kyle Center Drive Suite 108"
+        ],
+        "city": "KYLE",
+        "state": "TX",
+        "postalCode": "78640-6164"
       },
       {
         "line": [
@@ -108,12 +109,20 @@
       },
       {
         "line": [
-          "1101 Wolf Lake Dr",
+          "1004 W 32nd St",
           "STE 100"
         ],
-        "city": "GEORGETOWN",
+        "city": "AUSTIN",
         "state": "TX",
-        "postalCode": "78628-3778"
+        "postalCode": "78705-1915"
+      },
+      {
+        "line": [
+          "1004 W 32nd St  Ste 110"
+        ],
+        "city": "AUSTIN",
+        "state": "TX",
+        "postalCode": "78705-1915"
       },
       {
         "line": [
@@ -123,15 +132,6 @@
         "city": "HARKER HEIGHTS",
         "state": "TX",
         "postalCode": "76548-1995"
-      },
-      {
-        "line": [
-          "1004 W 32nd St",
-          "STE 100"
-        ],
-        "city": "AUSTIN",
-        "state": "TX",
-        "postalCode": "78705-1915"
       }
     ],
     "extension": [

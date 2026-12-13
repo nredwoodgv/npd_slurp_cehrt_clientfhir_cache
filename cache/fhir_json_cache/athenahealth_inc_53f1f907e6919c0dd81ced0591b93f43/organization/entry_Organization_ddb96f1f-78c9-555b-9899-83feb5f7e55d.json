@@ -14,37 +14,45 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1932402484"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649228966"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1013031368"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1285931089"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1932402484"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649228966"
       }
     ],
     "address": [
       {
         "line": [
-          "1330 OAK LANE, SUITE 203"
+          "414 park avenue"
         ],
-        "city": "LYNCHBURG",
+        "city": "DANVILLE",
         "state": "VA",
-        "postalCode": "24503-2513"
+        "postalCode": "24541-9998"
       },
       {
         "line": [
-          "2542 LANGHORNE ROAD"
+          "2542 langhorne road"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
         "postalCode": "24501-1602"
+      },
+      {
+        "line": [
+          "1039 MAYBERRY CROSSING DRIVE"
+        ],
+        "city": "MONETA",
+        "state": "VA",
+        "postalCode": "24121-6413"
       },
       {
         "line": [
@@ -64,27 +72,19 @@
       },
       {
         "line": [
-          "414 park avenue"
-        ],
-        "city": "DANVILLE",
-        "state": "VA",
-        "postalCode": "24541-9998"
-      },
-      {
-        "line": [
-          "1039 MAYBERRY CROSSING DRIVE"
-        ],
-        "city": "MONETA",
-        "state": "VA",
-        "postalCode": "24121-6413"
-      },
-      {
-        "line": [
-          "2542 langhorne road"
+          "2542 LANGHORNE ROAD"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
         "postalCode": "24501-1602"
+      },
+      {
+        "line": [
+          "1330 OAK LANE, SUITE 203"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24503-2513"
       }
     ],
     "extension": [

@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023250412"
+        "value": "1649820986"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972530277"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,14 +26,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649820986"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972530277"
+        "value": "1023250412"
       }
     ],
     "address": [
+      {
+        "line": [
+          "18101 Oakwood Blvd"
+        ],
+        "city": "DEARBORN",
+        "state": "MI",
+        "postalCode": "48124-4089"
+      },
       {
         "line": [
           "4700 SCHAEFER RD"
@@ -37,15 +45,6 @@
         "city": "DEARBORN",
         "state": "MI",
         "postalCode": "48126-3655"
-      },
-      {
-        "line": [
-          "2700 Hamlin Blvd",
-          "2700 Hamlin Blvd"
-        ],
-        "city": "INKSTER",
-        "state": "MI",
-        "postalCode": "48141-2206"
       },
       {
         "line": [
@@ -57,11 +56,12 @@
       },
       {
         "line": [
-          "18101 Oakwood Blvd"
+          "2700 Hamlin Blvd",
+          "2700 Hamlin Blvd"
         ],
-        "city": "DEARBORN",
+        "city": "INKSTER",
         "state": "MI",
-        "postalCode": "48124-4089"
+        "postalCode": "48141-2206"
       }
     ],
     "extension": [

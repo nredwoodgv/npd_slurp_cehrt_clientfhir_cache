@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629398219"
+        "value": "1821349317"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821349317"
+        "value": "1629398219"
       }
     ],
     "address": [
@@ -26,37 +26,13 @@
         "line": [
           "2100 DORCHESTER AVE"
         ],
-        "city": "DORCHESTER CENTER",
+        "city": "BOSTON",
         "state": "MA",
         "postalCode": "02124-5615"
       },
       {
         "line": [
           "2100 DORCHESTER AVE"
-        ],
-        "city": "BOSTON",
-        "state": "MA",
-        "postalCode": "02124-5615"
-      },
-      {
-        "line": [
-          "2100 DORCHESTER center"
-        ],
-        "city": "DORCHESTER",
-        "state": "MA",
-        "postalCode": "02124-5615"
-      },
-      {
-        "line": [
-          "2100 DORCESTER AVE"
-        ],
-        "city": "BOSTON",
-        "state": "MA",
-        "postalCode": "02124-5615"
-      },
-      {
-        "line": [
-          "2100 DORCHESTER AVE, SUITE 209"
         ],
         "city": "DORCHESTER CENTER",
         "state": "MA",
@@ -72,8 +48,23 @@
       },
       {
         "line": [
-          "2100 DORCHESTER AVE",
-          "CARNEY ACC"
+          "2100 DORCHESTER center"
+        ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "02124-5615"
+      },
+      {
+        "line": [
+          "2100 DORCHESTER AVE, SUITE 209"
+        ],
+        "city": "DORCHESTER CENTER",
+        "state": "MA",
+        "postalCode": "02124-5615"
+      },
+      {
+        "line": [
+          "2100 DORCESTER AVE"
         ],
         "city": "BOSTON",
         "state": "MA",
@@ -94,6 +85,15 @@
         "city": "DORCHESTER CENTER",
         "state": "MA",
         "postalCode": "02124-5616"
+      },
+      {
+        "line": [
+          "2100 DORCHESTER AVE",
+          "CARNEY ACC"
+        ],
+        "city": "BOSTON",
+        "state": "MA",
+        "postalCode": "02124-5615"
       }
     ],
     "extension": [

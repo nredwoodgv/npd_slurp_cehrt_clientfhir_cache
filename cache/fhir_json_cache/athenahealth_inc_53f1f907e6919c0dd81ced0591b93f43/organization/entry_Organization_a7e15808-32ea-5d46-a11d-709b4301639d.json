@@ -14,29 +14,29 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184375156"
+        "value": "1346535283"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346535283"
+        "value": "1184375156"
       }
     ],
     "address": [
       {
         "line": [
-          "4420 LAKE BOONE TRL"
+          "2828 MAPLEWOOD AVE STE B"
         ],
-        "city": "RALEIGH",
+        "city": "WINSTON SALEM",
         "state": "NC",
-        "postalCode": "27607-7505"
+        "postalCode": "27103-4138"
       },
       {
         "line": [
-          "3000 NEW BERN AVE"
+          "8305 FALLS OF NEUSE RD STE 204"
         ],
-        "city": "RALEIGH",
+        "city": "Raleigh",
         "state": "NC",
-        "postalCode": "27610-1231"
+        "postalCode": "27615-3547"
       },
       {
         "line": [
@@ -49,19 +49,19 @@
       },
       {
         "line": [
-          "1121 North Church St Entrance A"
-        ],
-        "city": "GREENSBORO",
-        "state": "NC",
-        "postalCode": "27401-1007"
-      },
-      {
-        "line": [
           "3731 NW CARY PKWY STE 101"
         ],
         "city": "CARY",
         "state": "NC",
         "postalCode": "27513-8436"
+      },
+      {
+        "line": [
+          "3000 NEW BERN AVE"
+        ],
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27610-1231"
       },
       {
         "line": [
@@ -73,27 +73,11 @@
       },
       {
         "line": [
-          "1505 SW CARY PKWY STE 100"
+          "4420 LAKE BOONE TRL"
         ],
-        "city": "CARY",
+        "city": "RALEIGH",
         "state": "NC",
-        "postalCode": "27511-6219"
-      },
-      {
-        "line": [
-          "705 GREEN VALLEY RD"
-        ],
-        "city": "GREENSBORO",
-        "state": "NC",
-        "postalCode": "27408-7019"
-      },
-      {
-        "line": [
-          "8305 FALLS OF NEUSE RD STE 204"
-        ],
-        "city": "Raleigh",
-        "state": "NC",
-        "postalCode": "27615-3547"
+        "postalCode": "27607-7505"
       },
       {
         "line": [
@@ -113,11 +97,27 @@
       },
       {
         "line": [
-          "2828 MAPLEWOOD AVE STE B"
+          "1505 SW CARY PKWY STE 100"
         ],
-        "city": "WINSTON SALEM",
+        "city": "CARY",
         "state": "NC",
-        "postalCode": "27103-4138"
+        "postalCode": "27511-6219"
+      },
+      {
+        "line": [
+          "705 GREEN VALLEY RD"
+        ],
+        "city": "GREENSBORO",
+        "state": "NC",
+        "postalCode": "27408-7019"
+      },
+      {
+        "line": [
+          "1121 North Church St Entrance A"
+        ],
+        "city": "GREENSBORO",
+        "state": "NC",
+        "postalCode": "27401-1007"
       }
     ],
     "extension": [

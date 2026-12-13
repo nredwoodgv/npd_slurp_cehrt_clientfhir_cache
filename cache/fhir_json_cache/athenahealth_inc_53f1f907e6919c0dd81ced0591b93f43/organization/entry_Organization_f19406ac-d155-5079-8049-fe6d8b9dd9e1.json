@@ -14,43 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811778988"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205617370"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730972944"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649051715"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235811787"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659152726"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1003688037"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164203238"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710768882"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023801230"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -62,11 +26,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922870955"
+        "value": "1710768882"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710753066"
+        "value": "1730972944"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1558133587"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1811778988"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -74,10 +46,47 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558133587"
+        "value": "1205617370"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1659152726"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710753066"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649051715"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1922870955"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235811787"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1023801230"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164203238"
       }
     ],
     "address": [
+      {
+        "line": [
+          "969 GREENTREE RD",
+          "STE 320"
+        ],
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "postalCode": "15220-3328"
+      },
       {
         "line": [
           "1100 ASHWOOD DR",
@@ -86,15 +95,6 @@
         "city": "CANONSBURG",
         "state": "PA",
         "postalCode": "15317-4981"
-      },
-      {
-        "line": [
-          "5840 Ellsworth Ave",
-          "STE 104"
-        ],
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "postalCode": "15232-1727"
       },
       {
         "line": [
@@ -115,12 +115,12 @@
       },
       {
         "line": [
-          "969 GREENTREE RD",
-          "STE 320"
+          "5840 Ellsworth Ave",
+          "STE 104"
         ],
         "city": "PITTSBURGH",
         "state": "PA",
-        "postalCode": "15220-3328"
+        "postalCode": "15232-1727"
       }
     ],
     "extension": [

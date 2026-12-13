@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1700240884"
+        "value": "1962429878"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962429878"
+        "value": "1700240884"
       }
     ],
     "address": [
@@ -40,8 +40,22 @@
       },
       {
         "line": [
+          "1225 HANCOCK RD STE 100F"
+        ],
+        "city": "BULLHEAD CITY",
+        "state": "AZ",
+        "postalCode": "86442-5948"
+      },
+      {
+        "line": [
           "2500 CANYON RD BLDG B"
         ],
+        "city": "BULLHEAD CITY",
+        "state": "AZ",
+        "postalCode": "86442-8624"
+      },
+      {
+        "line": [],
         "city": "BULLHEAD CITY",
         "state": "AZ",
         "postalCode": "86442-8624"
@@ -61,20 +75,6 @@
         "city": "BULLHEAD CITY",
         "state": "AZ",
         "postalCode": "86442-7924"
-      },
-      {
-        "line": [
-          "1225 HANCOCK RD STE 100F"
-        ],
-        "city": "BULLHEAD CITY",
-        "state": "AZ",
-        "postalCode": "86442-5948"
-      },
-      {
-        "line": [],
-        "city": "BULLHEAD CITY",
-        "state": "AZ",
-        "postalCode": "86442-8624"
       }
     ],
     "extension": [

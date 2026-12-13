@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598929135"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437194669"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033294673"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902043433"
+        "value": "1881981033"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,10 +22,30 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881981033"
+        "value": "1598929135"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902043433"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1033294673"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437194669"
       }
     ],
     "address": [
+      {
+        "line": [
+          "518 WEST MAIN ST"
+        ],
+        "city": "SMITHVILLE",
+        "state": "TN",
+        "postalCode": "37166-1100"
+      },
       {
         "line": [
           "300 20TH AVE NORTH STE 604"
@@ -48,15 +56,15 @@
       },
       {
         "line": [
-          "417 Sewell Dr"
+          "2001 Woodmont Blvd"
         ],
-        "city": "SPARTA",
+        "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "38583-1223"
+        "postalCode": "37215-1588"
       },
       {
         "line": [
-          "120 Walnut Commons Ln Suite B"
+          "120 WALNUT COMMONS LN, STE C"
         ],
         "city": "COOKEVILLE",
         "state": "TN",
@@ -64,19 +72,19 @@
       },
       {
         "line": [
-          "131 French Landing Dr"
+          "200 Stone Crest Blvd"
         ],
-        "city": "NASHVILLE",
+        "city": "Smyrna",
         "state": "TN",
-        "postalCode": "37228-1511"
+        "postalCode": "37167-6810"
       },
       {
         "line": [
-          "4323 Carothers Pkwy Ste 303"
+          "435 SEWELL ROAD"
         ],
-        "city": "FRANKLIN",
+        "city": "COOKEVILLE",
         "state": "TN",
-        "postalCode": "37067-5918"
+        "postalCode": "38501-1710"
       },
       {
         "line": [
@@ -89,19 +97,19 @@
       },
       {
         "line": [
+          "120 Walnut Commons Ln Suite B"
+        ],
+        "city": "COOKEVILLE",
+        "state": "TN",
+        "postalCode": "38501-6037"
+      },
+      {
+        "line": [
           "225 N Willow Ave"
         ],
         "city": "Cookeville",
         "state": "TN",
         "postalCode": "38501-2335"
-      },
-      {
-        "line": [
-          "2001 Woodmont Blvd"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37215-1588"
       },
       {
         "line": [
@@ -114,35 +122,35 @@
       },
       {
         "line": [
-          "1909 Mallory Ln"
+          "4323 Carothers Pkwy Ste 303"
         ],
-        "city": "Franklin",
+        "city": "FRANKLIN",
         "state": "TN",
-        "postalCode": "37067-2830"
+        "postalCode": "37067-5918"
       },
       {
         "line": [
-          "300 20th Avenue N, Suite 403"
+          "131 French Landing Dr"
         ],
         "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37203-2131"
+        "postalCode": "37228-1511"
       },
       {
         "line": [
-          "1645 SOUTH MAIN STREET"
+          "2011 Murphy Ave Ste 301"
         ],
-        "city": "CROSSVILLE",
+        "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "38555-2908"
+        "postalCode": "37203-2023"
       },
       {
         "line": [
-          "518 WEST MAIN ST"
+          "6130 Nolensville Pike"
         ],
-        "city": "SMITHVILLE",
+        "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37166-1100"
+        "postalCode": "37211-6183"
       },
       {
         "line": [
@@ -155,35 +163,11 @@
       },
       {
         "line": [
-          "435 SEWELL ROAD"
+          "1645 SOUTH MAIN STREET"
         ],
-        "city": "COOKEVILLE",
+        "city": "CROSSVILLE",
         "state": "TN",
-        "postalCode": "38501-1710"
-      },
-      {
-        "line": [
-          "6130 Nolensville Pike"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37211-6183"
-      },
-      {
-        "line": [
-          "200 Stone Crest Blvd"
-        ],
-        "city": "Smyrna",
-        "state": "TN",
-        "postalCode": "37167-6810"
-      },
-      {
-        "line": [
-          "120 WALNUT COMMONS LN, STE C"
-        ],
-        "city": "COOKEVILLE",
-        "state": "TN",
-        "postalCode": "38501-6037"
+        "postalCode": "38555-2908"
       },
       {
         "line": [
@@ -196,11 +180,27 @@
       },
       {
         "line": [
-          "2011 Murphy Ave Ste 301"
+          "417 Sewell Dr"
+        ],
+        "city": "SPARTA",
+        "state": "TN",
+        "postalCode": "38583-1223"
+      },
+      {
+        "line": [
+          "300 20th Avenue N, Suite 403"
         ],
         "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37203-2023"
+        "postalCode": "37203-2131"
+      },
+      {
+        "line": [
+          "1909 Mallory Ln"
+        ],
+        "city": "Franklin",
+        "state": "TN",
+        "postalCode": "37067-2830"
       },
       {
         "line": [

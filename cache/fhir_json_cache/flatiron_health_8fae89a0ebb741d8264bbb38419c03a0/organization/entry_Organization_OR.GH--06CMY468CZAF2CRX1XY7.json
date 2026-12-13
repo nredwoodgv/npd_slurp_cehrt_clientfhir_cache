@@ -10,27 +10,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588668271"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1081772603"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972489771"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760510937"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1881760452"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306319595"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,11 +18,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750385183"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1760510937"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972489771"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1811662380"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1111111111"
+        "value": "1081772603"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -54,7 +46,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750385183"
+        "value": "1588668271"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1306319595"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1111111111"
       }
     ],
     "active": true,
@@ -62,27 +62,7 @@
     "telecom": [
       {
         "system": "phone",
-        "value": "(805)349-9393"
-      },
-      {
-        "system": "phone",
-        "value": "(000)000-0000"
-      },
-      {
-        "system": "phone",
-        "value": "(805)474-5310"
-      },
-      {
-        "system": "phone",
-        "value": "(805)739-3000"
-      },
-      {
-        "system": "phone",
         "value": "(805)543-6363"
-      },
-      {
-        "system": "phone",
-        "value": "(805)786-6140"
       },
       {
         "system": "phone",
@@ -90,7 +70,23 @@
       },
       {
         "system": "phone",
+        "value": "(805)543-5577"
+      },
+      {
+        "system": "phone",
+        "value": "(805)786-6140"
+      },
+      {
+        "system": "phone",
+        "value": "(000)000-0000"
+      },
+      {
+        "system": "phone",
         "value": "(555)867-5309"
+      },
+      {
+        "system": "phone",
+        "value": "(805)739-3000"
       },
       {
         "system": "phone",
@@ -98,7 +94,11 @@
       },
       {
         "system": "phone",
-        "value": "(805)543-5577"
+        "value": "(805)474-5310"
+      },
+      {
+        "system": "phone",
+        "value": "(805)349-9393"
       }
     ],
     "address": [
@@ -106,87 +106,7 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "1325 E. Church Street",
-          "Suite 301"
-        ],
-        "city": "Santa Maria",
-        "state": "CA",
-        "postalCode": "93454",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "2601 East Main Street, Suite 100A"
-        ],
-        "city": "Ventura",
-        "state": "CA",
-        "postalCode": "93003",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "850 Fair Oaks",
-          "Suite 310"
-        ],
-        "city": "Arroyo Grande",
-        "state": "CA",
-        "postalCode": "93420",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "500 Paseo Camarillo, Suite 104"
-        ],
-        "city": "Camarillo",
-        "state": "CA",
-        "postalCode": "93010",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "1400 E. Church Street"
-        ],
-        "city": "Santa Maria",
-        "state": "CA",
-        "postalCode": "93454",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "1911 Johnson Avenue"
-        ],
-        "city": "San Luis Obispo",
-        "state": "CA",
-        "postalCode": "93401",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "1325 E. Church Street",
-          "Suite 301"
-        ],
-        "city": "Santa Maria",
-        "state": "CA",
-        "postalCode": "93454",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "715 Tank Farm Road, Suite B"
         ],
         "city": "San Luis Obispo",
         "state": "CA",
@@ -208,6 +128,39 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "715 Tank Farm Road, Suite C"
+        ],
+        "city": "San Luis Obispo",
+        "state": "CA",
+        "postalCode": "93401",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "715 Tank Farm Road, Suite B"
+        ],
+        "city": "San Luis Obispo",
+        "state": "CA",
+        "postalCode": "93401",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "500 Paseo Camarillo, Suite 104"
+        ],
+        "city": "Camarillo",
+        "state": "CA",
+        "postalCode": "93010",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "1700 North Rose Avenue, Suite 470"
         ],
         "city": "Oxnard",
@@ -219,11 +172,11 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "123 Spiegel Catalog Drive"
+          "2601 East Main Street, Suite 100A"
         ],
-        "city": "Chicago",
-        "state": "IL",
-        "postalCode": "60609",
+        "city": "Ventura",
+        "state": "CA",
+        "postalCode": "93003",
         "country": "USA"
       },
       {
@@ -241,6 +194,17 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "1400 E. Church Street"
+        ],
+        "city": "Santa Maria",
+        "state": "CA",
+        "postalCode": "93454",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "345 S. Halcyon Road"
         ],
         "city": "Arroyo Grande",
@@ -252,11 +216,47 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "715 Tank Farm Road, Suite C"
+          "850 Fair Oaks",
+          "Suite 310"
         ],
-        "city": "San Luis Obispo",
+        "city": "Arroyo Grande",
         "state": "CA",
-        "postalCode": "93401",
+        "postalCode": "93420",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1325 E. Church Street",
+          "Suite 301"
+        ],
+        "city": "Santa Maria",
+        "state": "CA",
+        "postalCode": "93454",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1325 E. Church Street",
+          "Suite 301"
+        ],
+        "city": "Santa Maria",
+        "state": "CA",
+        "postalCode": "93454",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "123 Spiegel Catalog Drive"
+        ],
+        "city": "Chicago",
+        "state": "IL",
+        "postalCode": "60609",
         "country": "USA"
       }
     ],

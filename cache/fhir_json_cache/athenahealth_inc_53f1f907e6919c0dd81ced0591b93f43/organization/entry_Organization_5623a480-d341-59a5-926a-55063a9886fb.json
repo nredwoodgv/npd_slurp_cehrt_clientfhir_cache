@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821391442"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851037162"
+        "value": "1285511170"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,30 +22,25 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285511170"
+        "value": "1851037162"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1295655587"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1821391442"
       }
     ],
     "address": [
       {
         "line": [
-          "233 S 13TH ST",
-          "STE 1100"
+          "233 S 13TH ST"
         ],
         "city": "LINCOLN",
         "state": "NE",
         "postalCode": "68508-2003"
-      },
-      {
-        "line": [
-          "431 MASON PARK BLVD STE C"
-        ],
-        "city": "KATY",
-        "state": "TX",
-        "postalCode": "77450-6234"
       },
       {
         "line": [
@@ -61,36 +52,11 @@
       },
       {
         "line": [
-          "6319 S Fairview"
+          "1880 N STONEBRIDGE DR"
         ],
-        "city": "WESTMONT",
-        "state": "IL",
-        "postalCode": "60559-2889"
-      },
-      {
-        "line": [
-          "4320 N BELT LINE RD",
-          "STE A214"
-        ],
-        "city": "IRVING",
+        "city": "MCKINNEY",
         "state": "TX",
-        "postalCode": "75038-3533"
-      },
-      {
-        "line": [
-          "233 S 13TH ST"
-        ],
-        "city": "LINCOLN",
-        "state": "NE",
-        "postalCode": "68508-2003"
-      },
-      {
-        "line": [
-          "6015 FAYETTEVILLE RD"
-        ],
-        "city": "DURHAM",
-        "state": "NC",
-        "postalCode": "27713-6254"
+        "postalCode": "75071-7438"
       },
       {
         "line": [
@@ -102,11 +68,36 @@
       },
       {
         "line": [
-          "1880 N STONEBRIDGE DR"
+          "431 MASON PARK BLVD STE C"
         ],
-        "city": "MCKINNEY",
+        "city": "KATY",
         "state": "TX",
-        "postalCode": "75071-7438"
+        "postalCode": "77450-6234"
+      },
+      {
+        "line": [
+          "6319 S Fairview"
+        ],
+        "city": "WESTMONT",
+        "state": "IL",
+        "postalCode": "60559-2889"
+      },
+      {
+        "line": [
+          "6015 FAYETTEVILLE RD"
+        ],
+        "city": "DURHAM",
+        "state": "NC",
+        "postalCode": "27713-6254"
+      },
+      {
+        "line": [
+          "233 S 13TH ST",
+          "STE 1100"
+        ],
+        "city": "LINCOLN",
+        "state": "NE",
+        "postalCode": "68508-2003"
       },
       {
         "line": [
@@ -124,6 +115,15 @@
         "city": "MILWAUKEE",
         "state": "WI",
         "postalCode": "53226-3255"
+      },
+      {
+        "line": [
+          "4320 N BELT LINE RD",
+          "STE A214"
+        ],
+        "city": "IRVING",
+        "state": "TX",
+        "postalCode": "75038-3533"
       }
     ],
     "extension": [

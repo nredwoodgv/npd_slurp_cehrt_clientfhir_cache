@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376813972"
+        "value": "1891962221"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891962221"
+        "value": "1376813972"
       },
       {
         "system": "urn:oid:2.16.840.1.113883.4.7",
@@ -26,6 +26,14 @@
       }
     ],
     "address": [
+      {
+        "line": [
+          "320 POMFRET ST"
+        ],
+        "city": "PUTNAM",
+        "state": "CT",
+        "postalCode": "06260-1859"
+      },
       {
         "line": [
           "320 POMFRET ST"
@@ -44,38 +52,6 @@
       },
       {
         "line": [
-          "150 WARE ROAD"
-        ],
-        "city": "DAYVILLE",
-        "state": "CT",
-        "postalCode": "06241-1126"
-      },
-      {
-        "line": [
-          "10 THURBER ROAD"
-        ],
-        "city": "PUTNAM",
-        "state": "CT",
-        "postalCode": "06260-2518"
-      },
-      {
-        "line": [
-          "612 HARTFORD PIKE"
-        ],
-        "city": "DAYVILLE",
-        "state": "CT",
-        "postalCode": "06241-2106"
-      },
-      {
-        "line": [
-          "72 CHURCH STREET"
-        ],
-        "city": "PUTNAM",
-        "state": "CT",
-        "postalCode": "06260-1810"
-      },
-      {
-        "line": [
           "12 LATHROP RD"
         ],
         "city": "PLAINFIELD",
@@ -84,19 +60,11 @@
       },
       {
         "line": [
-          "44 CANTERBURY ROAD"
+          "612 HARTFORD PIKE"
         ],
-        "city": "BROOKLYN",
+        "city": "DAYVILLE",
         "state": "CT",
-        "postalCode": "06234-1903"
-      },
-      {
-        "line": [
-          "320 POMFRET ST"
-        ],
-        "city": "PUTNAM",
-        "state": "CT",
-        "postalCode": "06260-1859"
+        "postalCode": "06241-2159"
       },
       {
         "line": [
@@ -108,7 +76,7 @@
       },
       {
         "line": [
-          "44 CANTERBURY RD"
+          "44 CANTERBURY ROAD"
         ],
         "city": "BROOKLYN",
         "state": "CT",
@@ -120,7 +88,39 @@
         ],
         "city": "DAYVILLE",
         "state": "CT",
-        "postalCode": "06241-2159"
+        "postalCode": "06241-2106"
+      },
+      {
+        "line": [
+          "150 WARE ROAD"
+        ],
+        "city": "DAYVILLE",
+        "state": "CT",
+        "postalCode": "06241-1126"
+      },
+      {
+        "line": [
+          "72 CHURCH STREET"
+        ],
+        "city": "PUTNAM",
+        "state": "CT",
+        "postalCode": "06260-1810"
+      },
+      {
+        "line": [
+          "44 CANTERBURY RD"
+        ],
+        "city": "BROOKLYN",
+        "state": "CT",
+        "postalCode": "06234-1903"
+      },
+      {
+        "line": [
+          "10 THURBER ROAD"
+        ],
+        "city": "PUTNAM",
+        "state": "CT",
+        "postalCode": "06260-2518"
       },
       {
         "line": [

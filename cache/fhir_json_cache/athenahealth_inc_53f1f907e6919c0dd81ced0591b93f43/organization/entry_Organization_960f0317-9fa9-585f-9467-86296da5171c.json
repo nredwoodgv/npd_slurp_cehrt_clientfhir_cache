@@ -14,14 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235170283"
+        "value": "1710090089"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710090089"
+        "value": "1235170283"
       }
     ],
     "address": [
+      {
+        "line": [
+          "3702 S ALAMEDA ST"
+        ],
+        "city": "CORPUS CHRISTI",
+        "state": "TX",
+        "postalCode": "78411-1630"
+      },
+      {
+        "line": [
+          "NONE"
+        ],
+        "city": "CORPUS CHRISTI",
+        "state": "TX",
+        "postalCode": "78411-2549"
+      },
       {
         "line": [
           "5920 SARATOGA ST",
@@ -41,14 +57,6 @@
       },
       {
         "line": [
-          "114 Lang Rd."
-        ],
-        "city": "PORTLAND",
-        "state": "TX",
-        "postalCode": "78374-2654"
-      },
-      {
-        "line": [
           "5917 CROSSTOWN EXPY"
         ],
         "city": "CORPUS CHRISTI",
@@ -57,19 +65,11 @@
       },
       {
         "line": [
-          "3702 S ALAMEDA ST"
+          "114 Lang Rd."
         ],
-        "city": "CORPUS CHRISTI",
+        "city": "PORTLAND",
         "state": "TX",
-        "postalCode": "78411-1630"
-      },
-      {
-        "line": [
-          "NONE"
-        ],
-        "city": "CORPUS CHRISTI",
-        "state": "TX",
-        "postalCode": "78411-2549"
+        "postalCode": "78374-2654"
       }
     ],
     "extension": [

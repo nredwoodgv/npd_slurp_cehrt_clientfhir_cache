@@ -14,11 +14,23 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1205023843"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1063691467"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861673246"
+        "value": "1316120298"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1447620539"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1043407687"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,7 +38,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306033949"
+        "value": "1629434113"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1851574735"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710168919"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,31 +58,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588850952"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1629259825"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316120298"
+        "value": "1639445836"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508047986"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710168919"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952582330"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629434113"
+        "value": "1588850952"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,7 +74,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1447620539"
+        "value": "1235310616"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -78,11 +82,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851574735"
+        "value": "1306033949"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205023843"
+        "value": "1952582330"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861673246"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -94,15 +102,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235310616"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043407687"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639445836"
+        "value": "1508047986"
       }
     ],
     "address": [
@@ -110,25 +110,25 @@
         "line": [
           "9300 Valley Children's Place"
         ],
-        "city": "MADERA",
-        "state": "CA",
-        "postalCode": "93636-8762"
-      },
-      {
-        "line": [
-          "9300 Valley Children's Place"
-        ],
-        "city": "MADERA",
-        "state": "CA",
-        "postalCode": "93636-8761"
-      },
-      {
-        "line": [
-          "9300 Valley Children's Place"
-        ],
         "city": "Madera",
         "state": "CA",
         "postalCode": "93636-8761"
+      },
+      {
+        "line": [
+          "9300 Valley Children's Place"
+        ],
+        "city": "MADERA",
+        "state": "CA",
+        "postalCode": "93636-8761"
+      },
+      {
+        "line": [
+          "9300 Valley Children's Place"
+        ],
+        "city": "MADERA",
+        "state": "CA",
+        "postalCode": "93636-8762"
       }
     ],
     "extension": [

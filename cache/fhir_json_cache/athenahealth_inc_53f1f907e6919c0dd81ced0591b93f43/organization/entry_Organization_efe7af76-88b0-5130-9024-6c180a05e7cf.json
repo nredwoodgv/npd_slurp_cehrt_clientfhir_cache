@@ -14,10 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1366344483"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1407000813"
       }
     ],
     "address": [
+      {
+        "line": [
+          "4021 W 63RD ST STE C"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60629-4642"
+      },
       {
         "line": [
           "1975 E COURT ST"

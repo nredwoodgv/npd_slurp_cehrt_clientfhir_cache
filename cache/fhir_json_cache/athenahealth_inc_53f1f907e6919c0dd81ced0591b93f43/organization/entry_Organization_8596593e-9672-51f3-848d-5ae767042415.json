@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346014602"
+        "value": "1316617996"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386518876"
+        "value": "1184471872"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,25 +26,34 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316617996"
+        "value": "1386518876"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1346014602"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1679216618"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184471872"
       }
     ],
     "address": [
       {
         "line": [
-          "501 SW 7TH ST STE A"
+          "1169 EASTERN PKWY STE 2313"
         ],
-        "city": "DES MOINES",
-        "state": "IA",
-        "postalCode": "50309-4538"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40217-1444"
+      },
+      {
+        "line": [
+          "2201 MURPHY AVE",
+          "SUITE 103"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37203-1892"
       },
       {
         "line": [
@@ -57,19 +66,19 @@
       },
       {
         "line": [
-          "1169 EASTERN PKWY STE 2313"
+          "501 SW 7TH ST STE A"
         ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40217-1444"
+        "city": "DES MOINES",
+        "state": "IA",
+        "postalCode": "50309-4538"
       },
       {
         "line": [
-          "3454 OAK ALLEY CT STE 202"
+          "3660 GUION RD STE 210"
         ],
-        "city": "TOLEDO",
-        "state": "OH",
-        "postalCode": "43606-1370"
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "postalCode": "46222-1691"
       },
       {
         "line": [
@@ -79,6 +88,14 @@
         "city": "WILMINGTON",
         "state": "DE",
         "postalCode": "19802-2545"
+      },
+      {
+        "line": [
+          "3454 OAK ALLEY CT STE 202"
+        ],
+        "city": "TOLEDO",
+        "state": "OH",
+        "postalCode": "43606-1370"
       },
       {
         "line": [
@@ -105,23 +122,6 @@
         "city": "LONDON",
         "state": "KY",
         "postalCode": "40741-1800"
-      },
-      {
-        "line": [
-          "2201 MURPHY AVE",
-          "SUITE 103"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37203-1892"
-      },
-      {
-        "line": [
-          "3660 GUION RD STE 210"
-        ],
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "postalCode": "46222-1691"
       }
     ],
     "extension": [

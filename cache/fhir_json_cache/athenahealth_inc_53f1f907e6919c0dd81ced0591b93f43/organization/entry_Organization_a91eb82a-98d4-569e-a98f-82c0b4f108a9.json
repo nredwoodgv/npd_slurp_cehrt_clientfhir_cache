@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205845369"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679501746"
+        "value": "1346244688"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,34 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346244688"
+        "value": "1679501746"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1205845369"
       }
     ],
     "address": [
-      {
-        "line": [
-          "9645 BARKER CYPRESS RD STE 110"
-        ],
-        "city": "CYPRESS",
-        "state": "TX",
-        "postalCode": "77433-5292"
-      },
-      {
-        "line": [
-          "22485 Tomball Parkway, Ste 2100"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77070-1560"
-      },
-      {
-        "line": [
-          "20171 Chasewood Park Dr"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77070-1437"
-      },
       {
         "line": [
           "605 Holderrieth Blvd"
@@ -64,11 +40,11 @@
       },
       {
         "line": [
-          "24429 Tomball Pkwy"
+          "8731 Katy Frwy Ste 400"
         ],
-        "city": "TOMBALL",
+        "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77375-8214"
+        "postalCode": "77024-1701"
       },
       {
         "line": [
@@ -88,11 +64,19 @@
       },
       {
         "line": [
-          "9180 Katy Frwy Ste 202"
+          "27800 Northwest Frwy"
         ],
-        "city": "HOUSTON",
+        "city": "CYPRESS",
         "state": "TX",
-        "postalCode": "77055-7443"
+        "postalCode": "77433-5302"
+      },
+      {
+        "line": [
+          "13603 Michel Rd"
+        ],
+        "city": "TOMBALL",
+        "state": "TX",
+        "postalCode": "77375-6410"
       },
       {
         "line": [
@@ -104,19 +88,19 @@
       },
       {
         "line": [
-          "1631 North Loop West Ste 300"
+          "20171 Chasewood Park Dr"
         ],
         "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77008-1528"
+        "postalCode": "77070-1437"
       },
       {
         "line": [
-          "54727 Tomball Pkwy"
+          "10655 Steepletop Dr"
         ],
-        "city": "TOMBALL",
+        "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77375-7877"
+        "postalCode": "77065-4222"
       },
       {
         "line": [
@@ -125,6 +109,14 @@
         "city": "HOUSTON",
         "state": "TX",
         "postalCode": "77065-3429"
+      },
+      {
+        "line": [
+          "24429 Tomball Pkwy"
+        ],
+        "city": "TOMBALL",
+        "state": "TX",
+        "postalCode": "77375-8214"
       },
       {
         "line": [
@@ -144,19 +136,19 @@
       },
       {
         "line": [
-          "10655 Steepletop Dr"
+          "22485 Tomball Parkway, Ste 2100"
         ],
         "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77065-4222"
+        "postalCode": "77070-1560"
       },
       {
         "line": [
-          "11250 Fallbrook Dr"
+          "9180 Katy Frwy Ste 202"
         ],
         "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77065-4229"
+        "postalCode": "77055-7443"
       },
       {
         "line": [
@@ -168,11 +160,11 @@
       },
       {
         "line": [
-          "13603 Michel Rd"
+          "5215 Hollister Rd"
         ],
-        "city": "TOMBALL",
+        "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77375-6410"
+        "postalCode": "77040-6205"
       },
       {
         "line": [
@@ -184,11 +176,11 @@
       },
       {
         "line": [
-          "5215 Hollister Rd"
+          "9645 BARKER CYPRESS RD STE 110"
         ],
-        "city": "HOUSTON",
+        "city": "CYPRESS",
         "state": "TX",
-        "postalCode": "77040-6205"
+        "postalCode": "77433-5292"
       },
       {
         "line": [
@@ -200,6 +192,14 @@
       },
       {
         "line": [
+          "11250 Fallbrook Dr"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77065-4229"
+      },
+      {
+        "line": [
           "17080 Red Oak Dr"
         ],
         "city": "HOUSTON",
@@ -208,11 +208,19 @@
       },
       {
         "line": [
-          "8731 Katy Frwy Ste 400"
+          "1631 North Loop West Ste 300"
         ],
         "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77024-1701"
+        "postalCode": "77008-1528"
+      },
+      {
+        "line": [
+          "54727 Tomball Pkwy"
+        ],
+        "city": "TOMBALL",
+        "state": "TX",
+        "postalCode": "77375-7877"
       },
       {
         "line": [
@@ -221,14 +229,6 @@
         "city": "HUMBLE",
         "state": "TX",
         "postalCode": "77338-3909"
-      },
-      {
-        "line": [
-          "27800 Northwest Frwy"
-        ],
-        "city": "CYPRESS",
-        "state": "TX",
-        "postalCode": "77433-5302"
       }
     ],
     "extension": [

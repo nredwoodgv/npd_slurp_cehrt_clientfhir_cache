@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       }
     ],
     "address": [
-      {
-        "line": [
-          "4700 Alliance Blvd"
-        ],
-        "city": "PLANO",
-        "state": "TX",
-        "postalCode": "75093-5323"
-      },
       {
         "line": [
           "8200 Walnut Hill Lane"
@@ -37,6 +29,14 @@
         "city": "DALLAS",
         "state": "TX",
         "postalCode": "75231-4426"
+      },
+      {
+        "line": [
+          "2020 N. Glenbrook Dr"
+        ],
+        "city": "GARLAND",
+        "state": "TX",
+        "postalCode": "75040-4125"
       },
       {
         "line": [
@@ -49,11 +49,11 @@
       },
       {
         "line": [
-          "2020 N. Glenbrook Dr"
+          "4700 Alliance Blvd"
         ],
-        "city": "GARLAND",
+        "city": "PLANO",
         "state": "TX",
-        "postalCode": "75040-4125"
+        "postalCode": "75093-5323"
       },
       {
         "line": [

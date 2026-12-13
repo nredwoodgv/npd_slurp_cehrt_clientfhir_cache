@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528061157"
+        "value": "1942622204"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,25 +22,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942622204"
+        "value": "1528061157"
       }
     ],
     "address": [
       {
         "line": [
-          "500 W WHITESTONE BLVD STE 100"
+          "600 N BELL BLVD STE 100"
         ],
         "city": "CEDAR PARK",
         "state": "TX",
-        "postalCode": "78613-2271"
-      },
-      {
-        "line": [
-          "16420 RANCH ROAD 620 STE 104"
-        ],
-        "city": "ROUND ROCK",
-        "state": "TX",
-        "postalCode": "78681-5794"
+        "postalCode": "78613-2216"
       },
       {
         "line": [
@@ -60,11 +52,19 @@
       },
       {
         "line": [
-          "600 N BELL BLVD STE 100"
+          "500 W WHITESTONE BLVD STE 100"
         ],
         "city": "CEDAR PARK",
         "state": "TX",
-        "postalCode": "78613-2216"
+        "postalCode": "78613-2271"
+      },
+      {
+        "line": [
+          "16420 RANCH ROAD 620 STE 104"
+        ],
+        "city": "ROUND ROCK",
+        "state": "TX",
+        "postalCode": "78681-5794"
       }
     ],
     "extension": [

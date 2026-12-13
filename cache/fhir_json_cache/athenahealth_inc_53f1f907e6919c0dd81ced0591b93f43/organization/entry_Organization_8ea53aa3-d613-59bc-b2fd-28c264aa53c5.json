@@ -14,37 +14,29 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982384988"
+        "value": "1730969502"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730969502"
+        "value": "1982384988"
       }
     ],
     "address": [
       {
         "line": [
-          "5225 LIBRARY RD PMB 197"
+          "11121 9 MILE RD"
         ],
-        "city": "BETHEL PARK",
-        "state": "PA",
-        "postalCode": "15102-2714"
+        "city": "MODESTO",
+        "state": "IL",
+        "postalCode": "62667-7109"
       },
       {
         "line": [
-          "200 E 66TH ST STE 207"
+          "11253 S APOPKA VINELAND RD"
         ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10065-9175"
-      },
-      {
-        "line": [
-          "7938 HAWAII KAI DR"
-        ],
-        "city": "HONOLULU",
-        "state": "HI",
-        "postalCode": "96825-2856"
+        "city": "ORLANDO",
+        "state": "FL",
+        "postalCode": "32836-6110"
       },
       {
         "line": [
@@ -53,14 +45,6 @@
         "city": "Weston",
         "state": "FL",
         "postalCode": "33331-3015"
-      },
-      {
-        "line": [
-          "2820 NE 214TH ST STE 1009"
-        ],
-        "city": "MIAMI",
-        "state": "FL",
-        "postalCode": "33180-1271"
       },
       {
         "line": [
@@ -80,22 +64,6 @@
       },
       {
         "line": [
-          "1825 BUTTERMILK CT"
-        ],
-        "city": "VIRGINIA BEACH",
-        "state": "VA",
-        "postalCode": "23456-6934"
-      },
-      {
-        "line": [
-          "901 VILLAGE BLVD STE 702"
-        ],
-        "city": "WEST PALM BEACH",
-        "state": "FL",
-        "postalCode": "33409-1947"
-      },
-      {
-        "line": [
           "4955 Via Los Santos"
         ],
         "city": "SANTA BARBARA",
@@ -104,35 +72,11 @@
       },
       {
         "line": [
-          "10 TORREY PINES LN"
+          "2820 NE 214TH ST STE 1009"
         ],
-        "city": "NEWPORT BEACH",
-        "state": "CA",
-        "postalCode": "92660-5139"
-      },
-      {
-        "line": [
-          "13990 CRAIG WAY"
-        ],
-        "city": "BROOMFIELD",
-        "state": "CO",
-        "postalCode": "80020-6056"
-      },
-      {
-        "line": [
-          "151 E REDSTONE AVE"
-        ],
-        "city": "CRESTVIEW",
+        "city": "MIAMI",
         "state": "FL",
-        "postalCode": "32539-5352"
-      },
-      {
-        "line": [
-          "1000 FORSYTHE RD"
-        ],
-        "city": "PRESTO",
-        "state": "PA",
-        "postalCode": "15142-1013"
+        "postalCode": "33180-1271"
       },
       {
         "line": [
@@ -144,27 +88,27 @@
       },
       {
         "line": [
+          "10 TORREY PINES LN"
+        ],
+        "city": "NEWPORT BEACH",
+        "state": "CA",
+        "postalCode": "92660-5139"
+      },
+      {
+        "line": [
+          "151 E REDSTONE AVE"
+        ],
+        "city": "CRESTVIEW",
+        "state": "FL",
+        "postalCode": "32539-5352"
+      },
+      {
+        "line": [
           "24545 TOWN CENTER DR APT 5403"
         ],
         "city": "VALENCIA",
         "state": "CA",
         "postalCode": "91355-1396"
-      },
-      {
-        "line": [
-          "4955 VIA LOS SANTOS"
-        ],
-        "city": "SANTA BARBARA",
-        "state": "CA",
-        "postalCode": "93111-1331"
-      },
-      {
-        "line": [
-          "28429 COVECREST DR"
-        ],
-        "city": "RANCHO PALOS VERDES",
-        "state": "CA",
-        "postalCode": "90275-3320"
       },
       {
         "line": [
@@ -176,11 +120,27 @@
       },
       {
         "line": [
-          "11121 9 MILE RD"
+          "28429 COVECREST DR"
         ],
-        "city": "MODESTO",
-        "state": "IL",
-        "postalCode": "62667-7109"
+        "city": "RANCHO PALOS VERDES",
+        "state": "CA",
+        "postalCode": "90275-3320"
+      },
+      {
+        "line": [
+          "7938 HAWAII KAI DR"
+        ],
+        "city": "HONOLULU",
+        "state": "HI",
+        "postalCode": "96825-2856"
+      },
+      {
+        "line": [
+          "200 E 66TH ST STE 207"
+        ],
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10065-9175"
       },
       {
         "line": [
@@ -192,11 +152,51 @@
       },
       {
         "line": [
-          "11253 S APOPKA VINELAND RD"
+          "4955 VIA LOS SANTOS"
         ],
-        "city": "ORLANDO",
+        "city": "SANTA BARBARA",
+        "state": "CA",
+        "postalCode": "93111-1331"
+      },
+      {
+        "line": [
+          "901 VILLAGE BLVD STE 702"
+        ],
+        "city": "WEST PALM BEACH",
         "state": "FL",
-        "postalCode": "32836-6110"
+        "postalCode": "33409-1947"
+      },
+      {
+        "line": [
+          "13990 CRAIG WAY"
+        ],
+        "city": "BROOMFIELD",
+        "state": "CO",
+        "postalCode": "80020-6056"
+      },
+      {
+        "line": [
+          "1000 FORSYTHE RD"
+        ],
+        "city": "PRESTO",
+        "state": "PA",
+        "postalCode": "15142-1013"
+      },
+      {
+        "line": [
+          "5225 LIBRARY RD PMB 197"
+        ],
+        "city": "BETHEL PARK",
+        "state": "PA",
+        "postalCode": "15102-2714"
+      },
+      {
+        "line": [
+          "1825 BUTTERMILK CT"
+        ],
+        "city": "VIRGINIA BEACH",
+        "state": "VA",
+        "postalCode": "23456-6934"
       }
     ],
     "extension": [

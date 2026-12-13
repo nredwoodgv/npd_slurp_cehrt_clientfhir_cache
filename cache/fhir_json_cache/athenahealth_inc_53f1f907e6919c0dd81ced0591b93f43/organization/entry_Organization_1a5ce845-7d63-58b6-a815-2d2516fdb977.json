@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902857352"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326099763"
+        "value": "1144271586"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619494366"
+        "value": "1730790551"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +30,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1144271586"
+        "value": "1619494366"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1043261498"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,11 +42,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730790551"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043261498"
+        "value": "1326099763"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -55,25 +51,13 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1588180475"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902857352"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1000 W MORENO ST"
-        ],
-        "city": "PENSACOLA",
-        "state": "FL",
-        "postalCode": "32501-2347"
-      },
-      {
-        "line": [
-          "1000 W Moreno St"
-        ],
-        "city": "PENSACOLA",
-        "state": "FL",
-        "postalCode": "32501-2347"
-      },
       {
         "line": [
           "1000 W Moreno St"
@@ -84,7 +68,15 @@
       },
       {
         "line": [
-          "1000 W Moreno Street"
+          "1000 W Moreno St"
+        ],
+        "city": "PENSACOLA",
+        "state": "FL",
+        "postalCode": "32501-2347"
+      },
+      {
+        "line": [
+          "1000 WEST MORENO STREET"
         ],
         "city": "PENSACOLA",
         "state": "FL",
@@ -100,6 +92,14 @@
       },
       {
         "line": [
+          "1000 W MORENO ST"
+        ],
+        "city": "PENSACOLA",
+        "state": "FL",
+        "postalCode": "32501-2347"
+      },
+      {
+        "line": [
           "1717 North \"E\" Street"
         ],
         "city": "PENSACOLA",
@@ -108,7 +108,7 @@
       },
       {
         "line": [
-          "1000 WEST MORENO STREET"
+          "1000 W Moreno Street"
         ],
         "city": "PENSACOLA",
         "state": "FL",

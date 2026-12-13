@@ -14,14 +14,31 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548567498"
+        "value": "1386911006"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386911006"
+        "value": "1548567498"
       }
     ],
     "address": [
+      {
+        "line": [
+          "2500 Grant Rd"
+        ],
+        "city": "MOUNTAIN VIEW",
+        "state": "CA",
+        "postalCode": "94040-4302"
+      },
+      {
+        "line": [
+          "2490 Hospital Dr",
+          "300"
+        ],
+        "city": "MOUNTAIN VIEW",
+        "state": "CA",
+        "postalCode": "94040-4124"
+      },
       {
         "line": [
           "15251 National Ave",
@@ -39,23 +56,6 @@
         "city": "LOS GATOS",
         "state": "CA",
         "postalCode": "95032-2637"
-      },
-      {
-        "line": [
-          "2500 Grant Rd"
-        ],
-        "city": "MOUNTAIN VIEW",
-        "state": "CA",
-        "postalCode": "94040-4302"
-      },
-      {
-        "line": [
-          "2490 Hospital Dr",
-          "300"
-        ],
-        "city": "MOUNTAIN VIEW",
-        "state": "CA",
-        "postalCode": "94040-4124"
       },
       {
         "line": [

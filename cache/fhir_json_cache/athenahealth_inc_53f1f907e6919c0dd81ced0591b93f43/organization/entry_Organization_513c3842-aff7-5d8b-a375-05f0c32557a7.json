@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982657029"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1942255195"
       },
       {
@@ -27,37 +31,9 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1952382947"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982657029"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1035 West Beverly Blvd"
-        ],
-        "city": "MONTEBELLO",
-        "state": "CA",
-        "postalCode": "90640-4138"
-      },
-      {
-        "line": [
-          "1720 E. Cesar Chavez Blvd"
-        ],
-        "city": "LOS ANGELES",
-        "state": "CA",
-        "postalCode": "90033-2496"
-      },
-      {
-        "line": [
-          "4681 N. Eagle Rock Blvd"
-        ],
-        "city": "LOS ANGELES",
-        "state": "CA",
-        "postalCode": "90041-2023"
-      },
       {
         "line": [
           "610 N. Garfield Ave"
@@ -68,11 +44,11 @@
       },
       {
         "line": [
-          "8203 Telegraph Rd"
+          "150 BELLEFONTAINE ST"
         ],
-        "city": "PICO RIVERA",
+        "city": "PASADENA",
         "state": "CA",
-        "postalCode": "90660-4905"
+        "postalCode": "91105-3102"
       },
       {
         "line": [
@@ -84,30 +60,6 @@
       },
       {
         "line": [
-          "5125 Monte Vista St"
-        ],
-        "city": "LOS ANGELES",
-        "state": "CA",
-        "postalCode": "90042-3931"
-      },
-      {
-        "line": [
-          "6071 YORK BLVD"
-        ],
-        "city": "LOS ANGELES",
-        "state": "CA",
-        "postalCode": "90042-3503"
-      },
-      {
-        "line": [
-          "400 W HUNTINGTON DR"
-        ],
-        "city": "ARCADIA",
-        "state": "CA",
-        "postalCode": "91007-3470"
-      },
-      {
-        "line": [
           "5522 GRACEWOOD AVE"
         ],
         "city": "ARCADIA",
@@ -116,19 +68,19 @@
       },
       {
         "line": [
-          "2221 Lincoln Park Ave"
+          "1035 West Beverly Blvd"
         ],
-        "city": "LOS ANGELES",
+        "city": "MONTEBELLO",
         "state": "CA",
-        "postalCode": "90031-2496"
+        "postalCode": "90640-4138"
       },
       {
         "line": [
-          "416 N GARFIELD AVE"
+          "4681 N. Eagle Rock Blvd"
         ],
-        "city": "MONTEREY PARK",
+        "city": "LOS ANGELES",
         "state": "CA",
-        "postalCode": "91754-1203"
+        "postalCode": "90041-2023"
       },
       {
         "line": [
@@ -140,11 +92,59 @@
       },
       {
         "line": [
-          "150 BELLEFONTAINE ST"
+          "5125 Monte Vista St"
         ],
-        "city": "PASADENA",
+        "city": "LOS ANGELES",
         "state": "CA",
-        "postalCode": "91105-3102"
+        "postalCode": "90042-3931"
+      },
+      {
+        "line": [
+          "8203 Telegraph Rd"
+        ],
+        "city": "PICO RIVERA",
+        "state": "CA",
+        "postalCode": "90660-4905"
+      },
+      {
+        "line": [
+          "400 W HUNTINGTON DR"
+        ],
+        "city": "ARCADIA",
+        "state": "CA",
+        "postalCode": "91007-3470"
+      },
+      {
+        "line": [
+          "6071 YORK BLVD"
+        ],
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postalCode": "90042-3503"
+      },
+      {
+        "line": [
+          "1720 E. Cesar Chavez Blvd"
+        ],
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postalCode": "90033-2496"
+      },
+      {
+        "line": [
+          "416 N GARFIELD AVE"
+        ],
+        "city": "MONTEREY PARK",
+        "state": "CA",
+        "postalCode": "91754-1203"
+      },
+      {
+        "line": [
+          "2221 Lincoln Park Ave"
+        ],
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postalCode": "90031-2496"
       }
     ],
     "extension": [

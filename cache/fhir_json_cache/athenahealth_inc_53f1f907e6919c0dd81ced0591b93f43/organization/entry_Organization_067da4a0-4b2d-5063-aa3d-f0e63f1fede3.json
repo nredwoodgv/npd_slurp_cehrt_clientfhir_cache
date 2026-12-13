@@ -14,15 +14,39 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1154746899"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1407615826"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1003075607"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821482530"
+        "value": "1790116911"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790275576"
+        "value": "1760015317"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1447598321"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1093531923"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1205336690"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1811796469"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,39 +58,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205336690"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760015317"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093531923"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851751549"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568095065"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831232669"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154746899"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811796469"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407615826"
+        "value": "1902065766"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -74,57 +66,33 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790116911"
+        "value": "1790275576"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1447598321"
+        "value": "1821482530"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902065766"
+        "value": "1851751549"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831232669"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1568095065"
       }
     ],
     "address": [
       {
         "line": [
-          "325 AVENUE B NW"
+          "225 E Lincoln Ave"
         ],
-        "city": "WINTER HAVEN",
+        "city": "LAKE WALES",
         "state": "FL",
-        "postalCode": "33881-4651"
-      },
-      {
-        "line": [
-          "1010 N CHURCH AVE"
-        ],
-        "city": "MULBERRY",
-        "state": "FL",
-        "postalCode": "33860-2040"
-      },
-      {
-        "line": [
-          "47 5th Street NW"
-        ],
-        "city": "WINTER HAVEN",
-        "state": "FL",
-        "postalCode": "33881-4672"
-      },
-      {
-        "line": [
-          "201 Magnolia Ave. SW"
-        ],
-        "city": "WINTER HAVEN",
-        "state": "FL",
-        "postalCode": "33880-2927"
-      },
-      {
-        "line": [
-          "200 AVENUE B NW"
-        ],
-        "city": "WINTER HAVEN",
-        "state": "FL",
-        "postalCode": "33881-4536"
+        "postalCode": "33853-3546"
       },
       {
         "line": [
@@ -136,6 +104,14 @@
       },
       {
         "line": [
+          "201 Magnolia Ave. SW"
+        ],
+        "city": "WINTER HAVEN",
+        "state": "FL",
+        "postalCode": "33880-2927"
+      },
+      {
+        "line": [
           "950 CR 17A West"
         ],
         "city": "AVON PARK",
@@ -144,11 +120,11 @@
       },
       {
         "line": [
-          "2370 NORTH BLVD W"
+          "47 5th Street NW"
         ],
-        "city": "DAVENPORT",
+        "city": "WINTER HAVEN",
         "state": "FL",
-        "postalCode": "33837-8984"
+        "postalCode": "33881-4672"
       },
       {
         "line": [
@@ -160,11 +136,19 @@
       },
       {
         "line": [
-          "225 E Lincoln Ave"
+          "2370 NORTH BLVD W"
         ],
-        "city": "LAKE WALES",
+        "city": "DAVENPORT",
         "state": "FL",
-        "postalCode": "33853-3546"
+        "postalCode": "33837-8984"
+      },
+      {
+        "line": [
+          "325 AVENUE B NW"
+        ],
+        "city": "WINTER HAVEN",
+        "state": "FL",
+        "postalCode": "33881-4651"
       },
       {
         "line": [
@@ -173,6 +157,30 @@
         "city": "WINTER HAVEN",
         "state": "FL",
         "postalCode": "33880-2957"
+      },
+      {
+        "line": [
+          "200 AVENUE B NW"
+        ],
+        "city": "WINTER HAVEN",
+        "state": "FL",
+        "postalCode": "33881-4536"
+      },
+      {
+        "line": [
+          "1010 N CHURCH AVE"
+        ],
+        "city": "MULBERRY",
+        "state": "FL",
+        "postalCode": "33860-2040"
+      },
+      {
+        "line": [
+          "5901 US HIGHWAY 27 S"
+        ],
+        "city": "SEBRING",
+        "state": "FL",
+        "postalCode": "33870-2117"
       }
     ],
     "extension": [

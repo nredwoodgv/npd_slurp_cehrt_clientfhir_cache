@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861613598"
+        "value": "1750623732"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,21 +22,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710472162"
+        "value": "1861613598"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750623732"
+        "value": "1710472162"
       }
     ],
     "address": [
       {
         "line": [
-          "720 W CENTRAL AVE STE 102"
+          "252 W 9TH ST"
         ],
-        "city": "EL DORADO",
+        "city": "HOISINGTON",
         "state": "KS",
-        "postalCode": "67042-2112"
+        "postalCode": "67544-1725"
       },
       {
         "line": [
@@ -56,19 +56,19 @@
       },
       {
         "line": [
-          "252 W 9TH ST"
-        ],
-        "city": "HOISINGTON",
-        "state": "KS",
-        "postalCode": "67544-1725"
-      },
-      {
-        "line": [
           "1527 MADISON ST"
         ],
         "city": "FREDONIA",
         "state": "KS",
         "postalCode": "66736-1751"
+      },
+      {
+        "line": [
+          "720 W CENTRAL AVE STE 102"
+        ],
+        "city": "EL DORADO",
+        "state": "KS",
+        "postalCode": "67042-2112"
       }
     ],
     "extension": [

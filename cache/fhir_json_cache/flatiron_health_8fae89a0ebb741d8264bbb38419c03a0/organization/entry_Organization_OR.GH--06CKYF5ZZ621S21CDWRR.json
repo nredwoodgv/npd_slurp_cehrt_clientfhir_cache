@@ -10,27 +10,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1111111111"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "000003"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "000000000"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "11111111111"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000001"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "111111111"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,7 +18,27 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "000003"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000004"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "111111111"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1111111111"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "11111111111"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "000000000"
       }
     ],
     "active": true,
@@ -46,27 +46,7 @@
     "telecom": [
       {
         "system": "phone",
-        "value": "(111)111-1111"
-      },
-      {
-        "system": "phone",
-        "value": "(561)748-2488"
-      },
-      {
-        "system": "phone",
-        "value": "(555)867-5309"
-      },
-      {
-        "system": "phone",
         "value": "(561)482-6611"
-      },
-      {
-        "system": "phone",
-        "value": "(850)678-4131"
-      },
-      {
-        "system": "phone",
-        "value": "(555)555-5555"
       },
       {
         "system": "phone",
@@ -74,11 +54,31 @@
       },
       {
         "system": "phone",
+        "value": "(561)748-2488"
+      },
+      {
+        "system": "phone",
         "value": "(305)642-6966"
       },
       {
         "system": "phone",
+        "value": "(111)111-1111"
+      },
+      {
+        "system": "phone",
+        "value": "(555)555-5555"
+      },
+      {
+        "system": "phone",
         "value": "(850)278-3000"
+      },
+      {
+        "system": "phone",
+        "value": "(850)678-4131"
+      },
+      {
+        "system": "phone",
+        "value": "(555)867-5309"
       }
     ],
     "address": [
@@ -86,11 +86,22 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "21020 State Road 7, Ste 200B"
+          "9970 Central Park Blvd North, Suite 304"
         ],
         "city": "Boca Raton",
         "state": "FL",
         "postalCode": "33428",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "5667 NW 29th Street"
+        ],
+        "city": "Margate",
+        "state": "FL",
+        "postalCode": "33063",
         "country": "USA"
       },
       {
@@ -108,63 +119,19 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "1313 Mockingbird Lane"
+          "78 S.W. 13th Avenue Suite 200"
         ],
-        "city": "Mockingbird Heights",
-        "state": "CA",
-        "postalCode": "90210",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "21 Barkley Circle"
-        ],
-        "city": "Fort Myers",
+        "city": "Miami",
         "state": "FL",
-        "postalCode": "33907",
+        "postalCode": "33135",
         "country": "USA"
       },
       {
         "use": "work",
         "type": "postal",
         "line": [
-          "2101 Riverside Drive, Suite 101"
-        ],
-        "city": "Coral Springs",
-        "state": "FL",
-        "postalCode": "33071",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "9970 Central Park Blvd North, Suite 304"
-        ],
-        "city": "Boca Raton",
-        "state": "FL",
-        "postalCode": "33428",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "2190 Highway 85N"
-        ],
-        "city": "Niceville",
-        "state": "FL",
-        "postalCode": "32578",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "8931 Colonial Center Dr.",
-          "Suite 400"
+          "8925 Colonial Center Dr.",
+          "Suite 1001"
         ],
         "city": "Fort Myers",
         "state": "FL",
@@ -175,8 +142,8 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "8925 Colonial Center Dr.",
-          "Suite 1001"
+          "8931 Colonial Center Dr.",
+          "Suite 400"
         ],
         "city": "Fort Myers",
         "state": "FL",
@@ -199,23 +166,67 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "5667 NW 29th Street"
+          "550 Twin Cities Boulevard",
+          "Suite C"
         ],
-        "city": "Margate",
+        "city": "Niceville",
         "state": "FL",
-        "postalCode": "33063",
+        "postalCode": "32578",
         "country": "USA"
       },
       {
         "use": "work",
         "type": "postal",
         "line": [
-          "4571 Colonial Blvd",
-          "Suite 110"
+          "7800 U.S. 98"
+        ],
+        "city": "Miramar Beach",
+        "state": "FL",
+        "postalCode": "32550",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "21 Barkley Circle"
         ],
         "city": "Fort Myers",
         "state": "FL",
-        "postalCode": "33966",
+        "postalCode": "33907",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2190 Highway 85N"
+        ],
+        "city": "Niceville",
+        "state": "FL",
+        "postalCode": "32578",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2101 Riverside Drive, Suite 101"
+        ],
+        "city": "Coral Springs",
+        "state": "FL",
+        "postalCode": "33071",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "21020 State Road 7, Ste 200B"
+        ],
+        "city": "Boca Raton",
+        "state": "FL",
+        "postalCode": "33428",
         "country": "USA"
       },
       {
@@ -234,11 +245,23 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "78 S.W. 13th Avenue Suite 200"
+          "4571 Colonial Blvd",
+          "Suite 110"
         ],
-        "city": "Miami",
+        "city": "Fort Myers",
         "state": "FL",
-        "postalCode": "33135",
+        "postalCode": "33966",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1313 Mockingbird Lane"
+        ],
+        "city": "Mockingbird Heights",
+        "state": "CA",
+        "postalCode": "90210",
         "country": "USA"
       },
       {
@@ -262,29 +285,6 @@
         "city": "Mockingbird Heights",
         "state": "CA",
         "postalCode": "90210",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "7800 U.S. 98"
-        ],
-        "city": "Miramar Beach",
-        "state": "FL",
-        "postalCode": "32550",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "550 Twin Cities Boulevard",
-          "Suite C"
-        ],
-        "city": "Niceville",
-        "state": "FL",
-        "postalCode": "32578",
         "country": "USA"
       }
     ],

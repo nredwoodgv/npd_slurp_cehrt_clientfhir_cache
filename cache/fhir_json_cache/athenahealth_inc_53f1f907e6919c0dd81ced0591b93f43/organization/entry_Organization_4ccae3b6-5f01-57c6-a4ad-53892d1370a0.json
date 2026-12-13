@@ -18,11 +18,27 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861810186"
+        "value": "1730571100"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1861818379"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861810186"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326463357"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1194767186"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831132133"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -31,22 +47,6 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1972734200"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194767186"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730571100"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326463357"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831132133"
       }
     ],
     "address": [
@@ -68,19 +68,19 @@
       },
       {
         "line": [
-          "6401 Prairie Street",
-          "Suite 2800"
+          "6401 PRAIRIE ST",
+          "STE 2800"
         ],
-        "city": "MUSKEGON",
+        "city": "Norton Shores",
         "state": "MI",
         "postalCode": "49444-7841"
       },
       {
         "line": [
-          "6401 PRAIRIE ST",
-          "STE 2800"
+          "6401 Prairie Street",
+          "Suite 2800"
         ],
-        "city": "Norton Shores",
+        "city": "MUSKEGON",
         "state": "MI",
         "postalCode": "49444-7841"
       }

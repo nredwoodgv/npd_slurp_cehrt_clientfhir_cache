@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013187863"
+        "value": "1780668434"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1780668434"
+        "value": "1013187863"
       }
     ],
     "address": [
-      {
-        "line": [
-          "150 N ROBERTSON BLVD #200"
-        ],
-        "city": "BEVERLY HILLS",
-        "state": "CA",
-        "postalCode": "90211-2144"
-      },
       {
         "line": [
           "23845 MCBEAN PKWY"
@@ -40,12 +32,11 @@
       },
       {
         "line": [
-          "450 N. ROXBURY DR",
-          "SUITE 600"
+          "150 N ROBERTSON BLVD #200"
         ],
         "city": "BEVERLY HILLS",
         "state": "CA",
-        "postalCode": "90210-4240"
+        "postalCode": "90211-2144"
       },
       {
         "line": [
@@ -72,6 +63,15 @@
         "city": "BEVERLY HILLS",
         "state": "CA",
         "postalCode": "90210-4226"
+      },
+      {
+        "line": [
+          "450 N. ROXBURY DR",
+          "SUITE 600"
+        ],
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90210-4240"
       }
     ],
     "extension": [

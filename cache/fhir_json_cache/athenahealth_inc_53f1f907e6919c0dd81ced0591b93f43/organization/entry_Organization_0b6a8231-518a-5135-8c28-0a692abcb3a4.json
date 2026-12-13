@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043083595"
+        "value": "1790679264"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154200970"
+        "value": "1326810086"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,14 +30,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790679264"
+        "value": "1154200970"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326810086"
+        "value": "1043083595"
       }
     ],
     "address": [
+      {
+        "line": [
+          "11 Court St",
+          "Ste 210"
+        ],
+        "city": "Exeter",
+        "state": "NH",
+        "postalCode": "03833-2745"
+      },
       {
         "line": [
           "1 Tara Blvd",
@@ -55,15 +64,6 @@
         "city": "Bedford",
         "state": "NH",
         "postalCode": "03110-6716"
-      },
-      {
-        "line": [
-          "11 Court St",
-          "Ste 210"
-        ],
-        "city": "Exeter",
-        "state": "NH",
-        "postalCode": "03833-2745"
       }
     ],
     "extension": [

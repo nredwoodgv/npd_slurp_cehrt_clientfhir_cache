@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528608437"
+        "value": "1376761288"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568838928"
+        "value": "1528608437"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,21 +30,37 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174741094"
+        "value": "1568838928"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376761288"
+        "value": "1174741094"
       }
     ],
     "address": [
       {
         "line": [
-          "3402 Aroostook Rd"
+          "353 11th Avenue"
         ],
-        "city": "EAGLE LAKE",
+        "city": "MADAWASKA",
         "state": "ME",
-        "postalCode": "04739-0310"
+        "postalCode": "04756-3004"
+      },
+      {
+        "line": [
+          "3 Mountain View Drive"
+        ],
+        "city": "FORT KENT",
+        "state": "ME",
+        "postalCode": "04743-1614"
+      },
+      {
+        "line": [
+          "381 MAIN ST"
+        ],
+        "city": "MADAWASKA",
+        "state": "ME",
+        "postalCode": "04756-1165"
       },
       {
         "line": [
@@ -64,46 +80,6 @@
       },
       {
         "line": [
-          "3 Mountain View Drive"
-        ],
-        "city": "FORT KENT",
-        "state": "ME",
-        "postalCode": "04743-1614"
-      },
-      {
-        "line": [
-          "12 BOLDUC AVE"
-        ],
-        "city": "FORT KENT",
-        "state": "ME",
-        "postalCode": "04743-1602"
-      },
-      {
-        "line": [
-          "381 MAIN ST"
-        ],
-        "city": "MADAWASKA",
-        "state": "ME",
-        "postalCode": "04756-1165"
-      },
-      {
-        "line": [
-          "353 11th Avenue"
-        ],
-        "city": "MADAWASKA",
-        "state": "ME",
-        "postalCode": "04756-3004"
-      },
-      {
-        "line": [
-          "108 PLEASANT ST"
-        ],
-        "city": "FORT KENT",
-        "state": "ME",
-        "postalCode": "04743-1576"
-      },
-      {
-        "line": [
           "3402 AROOSTOOK RD"
         ],
         "city": "EAGLE LAKE",
@@ -117,6 +93,30 @@
         "city": "EAGLE LAKE",
         "state": "ME",
         "postalCode": "04739-0309"
+      },
+      {
+        "line": [
+          "443 US Route 1"
+        ],
+        "city": "FRENCHVILLE",
+        "state": "ME",
+        "postalCode": "04745-6115"
+      },
+      {
+        "line": [
+          "169 Main Street"
+        ],
+        "city": "VAN BUREN",
+        "state": "ME",
+        "postalCode": "04785-1248"
+      },
+      {
+        "line": [
+          "25 Bolduc Ave"
+        ],
+        "city": "FORT KENT",
+        "state": "ME",
+        "postalCode": "04743-1601"
       },
       {
         "line": [
@@ -144,6 +144,22 @@
       },
       {
         "line": [
+          "3402 Aroostook Rd"
+        ],
+        "city": "EAGLE LAKE",
+        "state": "ME",
+        "postalCode": "04739-0310"
+      },
+      {
+        "line": [
+          "12 BOLDUC AVE"
+        ],
+        "city": "FORT KENT",
+        "state": "ME",
+        "postalCode": "04743-1602"
+      },
+      {
+        "line": [
           "431 US Route 1"
         ],
         "city": "FRENCHVILLE",
@@ -152,27 +168,11 @@
       },
       {
         "line": [
-          "443 US Route 1"
-        ],
-        "city": "FRENCHVILLE",
-        "state": "ME",
-        "postalCode": "04745-6115"
-      },
-      {
-        "line": [
-          "169 Main Street"
-        ],
-        "city": "VAN BUREN",
-        "state": "ME",
-        "postalCode": "04785-1248"
-      },
-      {
-        "line": [
-          "25 Bolduc Ave"
+          "108 PLEASANT ST"
         ],
         "city": "FORT KENT",
         "state": "ME",
-        "postalCode": "04743-1601"
+        "postalCode": "04743-1576"
       }
     ],
     "extension": [

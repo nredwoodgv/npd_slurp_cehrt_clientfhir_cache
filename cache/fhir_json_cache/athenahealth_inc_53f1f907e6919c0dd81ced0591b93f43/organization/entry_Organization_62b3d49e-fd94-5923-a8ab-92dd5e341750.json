@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871589333"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831185065"
+        "value": "1952593915"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,17 +22,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952593915"
+        "value": "1417967365"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417967365"
+        "value": "1871589333"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831185065"
       }
     ],
     "address": [
       {
         "line": [
-          "929 N Saint Francis Ave"
+          "929 N St Francis St"
         ],
         "city": "Wichita",
         "state": "KS",
@@ -52,9 +52,9 @@
       },
       {
         "line": [
-          "929 N St Francis St"
+          "929 N Saint Francis Ave"
         ],
-        "city": "Wichita",
+        "city": "WICHITA",
         "state": "KS",
         "postalCode": "67214-3821"
       },
@@ -62,7 +62,7 @@
         "line": [
           "929 N Saint Francis Ave"
         ],
-        "city": "WICHITA",
+        "city": "Wichita",
         "state": "KS",
         "postalCode": "67214-3821"
       }

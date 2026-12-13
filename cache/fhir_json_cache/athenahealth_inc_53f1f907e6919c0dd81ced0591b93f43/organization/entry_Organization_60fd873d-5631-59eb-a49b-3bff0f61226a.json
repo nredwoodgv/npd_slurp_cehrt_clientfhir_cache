@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336527621"
+        "value": "1801274196"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801274196"
+        "value": "1336527621"
       }
     ],
     "address": [
@@ -41,8 +41,7 @@
       },
       {
         "line": [
-          "911 W 38th St",
-          "Suite 400"
+          "911 W 38th, Suite 400"
         ],
         "city": "AUSTIN",
         "state": "TX",
@@ -58,7 +57,8 @@
       },
       {
         "line": [
-          "911 W 38th, Suite 400"
+          "911 W 38th St",
+          "Suite 400"
         ],
         "city": "AUSTIN",
         "state": "TX",

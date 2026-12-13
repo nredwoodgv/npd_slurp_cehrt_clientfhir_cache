@@ -14,23 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417023904"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679551238"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972634889"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1568414373"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457746661"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,11 +22,27 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104868892"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1417023904"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972634889"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1144251059"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104868892"
+        "value": "1679551238"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1457746661"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -60,27 +60,11 @@
     "address": [
       {
         "line": [
-          "149 Prouty Drive"
+          "60 Maple Lane"
         ],
-        "city": "NEWPORT",
+        "city": "BARTON",
         "state": "VT",
-        "postalCode": "05855-9326"
-      },
-      {
-        "line": [
-          "2853 US Route 5"
-        ],
-        "city": "DERBY",
-        "state": "VT",
-        "postalCode": "05829-9833"
-      },
-      {
-        "line": [
-          "577 Washington HIghway"
-        ],
-        "city": "MORRISVILLE",
-        "state": "VT",
-        "postalCode": "05661-8973"
+        "postalCode": "05822-8637"
       },
       {
         "line": [
@@ -100,19 +84,11 @@
       },
       {
         "line": [
-          "3086 Glover Street"
+          "Outside Facility"
         ],
-        "city": "GLOVER",
+        "city": "NEWPORT",
         "state": "VT",
-        "postalCode": "05839-9701"
-      },
-      {
-        "line": [
-          "468 Hospital Drive Suite 2"
-        ],
-        "city": "SAINT JOHNSBURY",
-        "state": "VT",
-        "postalCode": "05819-0905"
+        "postalCode": "05855-9326"
       },
       {
         "line": [
@@ -124,6 +100,38 @@
       },
       {
         "line": [
+          "468 Hospital Drive Suite 2"
+        ],
+        "city": "SAINT JOHNSBURY",
+        "state": "VT",
+        "postalCode": "05819-0905"
+      },
+      {
+        "line": [
+          "149 Prouty Drive"
+        ],
+        "city": "NEWPORT",
+        "state": "VT",
+        "postalCode": "05855-9326"
+      },
+      {
+        "line": [
+          "3086 Glover Street"
+        ],
+        "city": "GLOVER",
+        "state": "VT",
+        "postalCode": "05839-9701"
+      },
+      {
+        "line": [
+          "2853 US Route 5"
+        ],
+        "city": "DERBY",
+        "state": "VT",
+        "postalCode": "05829-9833"
+      },
+      {
+        "line": [
           "180 Prouty Drive"
         ],
         "city": "NEWPORT",
@@ -132,19 +140,11 @@
       },
       {
         "line": [
-          "60 Maple Lane"
+          "577 Washington HIghway"
         ],
-        "city": "BARTON",
+        "city": "MORRISVILLE",
         "state": "VT",
-        "postalCode": "05822-8637"
-      },
-      {
-        "line": [
-          "Outside Facility"
-        ],
-        "city": "NEWPORT",
-        "state": "VT",
-        "postalCode": "05855-9326"
+        "postalCode": "05661-8973"
       }
     ],
     "extension": [

@@ -14,19 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962602300"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1053373951"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
+        "value": "1881656247"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
+        "value": "1669801585"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962602300"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,7 +38,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
+        "value": "1124080320"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,18 +46,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215348487"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649232984"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1013 SOUTH WELLS ST"
-        ],
-        "city": "EDNA",
-        "state": "TX",
-        "postalCode": "77957-4045"
-      },
       {
         "line": [
           "2701 HOSPITAL DR"
@@ -72,59 +64,11 @@
       },
       {
         "line": [
-          "5621 CORSICA RD STE B"
+          "4001 MERIDIAN"
         ],
-        "city": "CORPUS CHRISTI",
-        "state": "TX",
-        "postalCode": "78414-6375"
-      },
-      {
-        "line": [
-          "3401 E. Airline"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-4551"
-      },
-      {
-        "line": [
-          "4652 US Hwy 77A South"
-        ],
-        "city": "YOAKUM",
-        "state": "TX",
-        "postalCode": "77995-5365"
-      },
-      {
-        "line": [
-          "2550 N Esplanade St"
-        ],
-        "city": "CUERO",
-        "state": "TX",
-        "postalCode": "77954-4723"
-      },
-      {
-        "line": [
-          "1013 South Wells Street"
-        ],
-        "city": "EDNA",
-        "state": "TX",
-        "postalCode": "77957-4045"
-      },
-      {
-        "line": [
-          "1200 N VIRGINIA ST"
-        ],
-        "city": "PORT LAVACA",
-        "state": "TX",
-        "postalCode": "77979-2507"
-      },
-      {
-        "line": [
-          "605 E SAN ANTONIO ST STE 508E"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6020"
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postalCode": "37064-0501"
       },
       {
         "line": [
@@ -136,6 +80,70 @@
       },
       {
         "line": [
+          "601 E SAN ANTONIO ST STE 203W"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6051"
+      },
+      {
+        "line": [
+          "1400 N TEXANA ST"
+        ],
+        "city": "HALLETTSVILLE",
+        "state": "TX",
+        "postalCode": "77964-2021"
+      },
+      {
+        "line": [
+          "601 E San Antonio Ste 303W"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6002"
+      },
+      {
+        "line": [
+          "5621 CORSICA RD STE B"
+        ],
+        "city": "CORPUS CHRISTI",
+        "state": "TX",
+        "postalCode": "78414-6375"
+      },
+      {
+        "line": [
+          "1013 SOUTH WELLS ST"
+        ],
+        "city": "EDNA",
+        "state": "TX",
+        "postalCode": "77957-4045"
+      },
+      {
+        "line": [
+          "1013 South Wells Street"
+        ],
+        "city": "EDNA",
+        "state": "TX",
+        "postalCode": "77957-4045"
+      },
+      {
+        "line": [
+          "2701 HOSPITAL DR"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-5749"
+      },
+      {
+        "line": [
+          "305 SANDY CORNER RD"
+        ],
+        "city": "EL CAMPO",
+        "state": "TX",
+        "postalCode": "77437-9535"
+      },
+      {
+        "line": [
           "1200 Carl Ramert Dr."
         ],
         "city": "YOAKUM",
@@ -144,11 +152,140 @@
       },
       {
         "line": [
+          "3401 E. Airline"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-4551"
+      },
+      {
+        "line": [
           "601 E SAN ANTONIO ST STE 101W"
         ],
         "city": "VICTORIA",
         "state": "TX",
         "postalCode": "77901-6004"
+      },
+      {
+        "line": [
+          "3103 E Airline"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-4546"
+      },
+      {
+        "line": [
+          "2810 N BEN WILSON ST",
+          "STE 100"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-5641"
+      },
+      {
+        "line": [
+          "101 JAMES COLEMAN DR"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-3147"
+      },
+      {
+        "line": [
+          "605 E SAN ANTONIO ST STE 508E"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6020"
+      },
+      {
+        "line": [
+          "6502 NURSERY DR STE 300"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-1181"
+      },
+      {
+        "line": [
+          "9006 N NAVARRO ST STE C"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-1566"
+      },
+      {
+        "line": [
+          "601 E San Antonio St STE 203W"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6051"
+      },
+      {
+        "line": [
+          "1303 N JOHN STOCKBAUER DR"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-4654"
+      },
+      {
+        "line": [
+          "4409 JOHN STOCKBAUER DR"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-2899"
+      },
+      {
+        "line": [
+          "506 E SAN ANTONIO ST"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6060"
+      },
+      {
+        "line": [
+          "3301 E Mockingbird Ln"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-2437"
+      },
+      {
+        "line": [
+          "605 E San Antonio St Ste 510E"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6011"
+      },
+      {
+        "line": [
+          "601 E San Antonio Ste 102W"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-6051"
+      },
+      {
+        "line": [
+          "1200 N VIRGINIA ST"
+        ],
+        "city": "PORT LAVACA",
+        "state": "TX",
+        "postalCode": "77979-2507"
+      },
+      {
+        "line": [
+          "1110 N SARAH DEWITT DR"
+        ],
+        "city": "GONZALES",
+        "state": "TX",
+        "postalCode": "78629-3311"
       },
       {
         "line": [
@@ -168,92 +305,27 @@
       },
       {
         "line": [
-          "4409 JOHN STOCKBAUER DR"
+          "601 E SAN ANTONIO STE 402W"
         ],
         "city": "VICTORIA",
         "state": "TX",
-        "postalCode": "77904-2899"
+        "postalCode": "77901-6053"
       },
       {
         "line": [
-          "101 JAMES COLEMAN DR"
+          "4652 US Hwy 77A South"
         ],
-        "city": "VICTORIA",
+        "city": "YOAKUM",
         "state": "TX",
-        "postalCode": "77904-3147"
+        "postalCode": "77995-5365"
       },
       {
         "line": [
-          "1303 N JOHN STOCKBAUER DR"
+          "2550 N Esplanade St"
         ],
-        "city": "VICTORIA",
+        "city": "CUERO",
         "state": "TX",
-        "postalCode": "77904-4654"
-      },
-      {
-        "line": [
-          "1400 N TEXANA ST"
-        ],
-        "city": "HALLETTSVILLE",
-        "state": "TX",
-        "postalCode": "77964-2021"
-      },
-      {
-        "line": [
-          "110 MEDICAL CENTER DR STE 104"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77904-9998"
-      },
-      {
-        "line": [
-          "506 E SAN ANTONIO ST"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6060"
-      },
-      {
-        "line": [
-          "2810 N BEN WILSON ST",
-          "STE 100"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-5641"
-      },
-      {
-        "line": [
-          "605 E San Antonio St Ste 510E"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6011"
-      },
-      {
-        "line": [
-          "2701 HOSPITAL DR"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-5749"
-      },
-      {
-        "line": [
-          "601 E San Antonio Ste 102W"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6051"
-      },
-      {
-        "line": [
-          "305 SANDY CORNER RD"
-        ],
-        "city": "EL CAMPO",
-        "state": "TX",
-        "postalCode": "77437-9535"
+        "postalCode": "77954-4723"
       },
       {
         "line": [
@@ -265,83 +337,11 @@
       },
       {
         "line": [
-          "6502 NURSERY DR STE 300"
+          "110 MEDICAL CENTER DR STE 104"
         ],
         "city": "VICTORIA",
         "state": "TX",
-        "postalCode": "77904-1181"
-      },
-      {
-        "line": [
-          "3103 E Airline"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-4546"
-      },
-      {
-        "line": [
-          "9006 N NAVARRO ST STE C"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77904-1566"
-      },
-      {
-        "line": [
-          "1110 N SARAH DEWITT DR"
-        ],
-        "city": "GONZALES",
-        "state": "TX",
-        "postalCode": "78629-3311"
-      },
-      {
-        "line": [
-          "601 E SAN ANTONIO STE 402W"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6053"
-      },
-      {
-        "line": [
-          "3301 E Mockingbird Ln"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77904-2437"
-      },
-      {
-        "line": [
-          "601 E San Antonio St STE 203W"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6051"
-      },
-      {
-        "line": [
-          "601 E San Antonio Ste 303W"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6002"
-      },
-      {
-        "line": [
-          "601 E SAN ANTONIO ST STE 203W"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77901-6051"
-      },
-      {
-        "line": [
-          "4001 MERIDIAN"
-        ],
-        "city": "FRANKLIN",
-        "state": "TN",
-        "postalCode": "37064-0501"
+        "postalCode": "77904-9998"
       }
     ],
     "extension": [

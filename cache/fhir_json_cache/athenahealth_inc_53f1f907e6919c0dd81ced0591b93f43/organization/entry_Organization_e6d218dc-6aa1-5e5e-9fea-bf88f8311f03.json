@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750621769"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1417846841"
       },
       {
@@ -26,11 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871516799"
+        "value": "1750621769"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1609892223"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871516799"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,11 +40,11 @@
     "address": [
       {
         "line": [
-          "5461 W Lake Street"
+          "6201 West Roosevelt Road"
         ],
-        "city": "CHICAGO",
+        "city": "BERWYN",
         "state": "IL",
-        "postalCode": "60644-2342"
+        "postalCode": "60402-1108"
       },
       {
         "line": [
@@ -64,11 +64,11 @@
       },
       {
         "line": [
-          "6201 West Roosevelt Road"
+          "5461 W Lake Street"
         ],
-        "city": "BERWYN",
+        "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60402-1108"
+        "postalCode": "60644-2342"
       }
     ],
     "extension": [

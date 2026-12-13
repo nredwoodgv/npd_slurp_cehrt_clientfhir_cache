@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417297847"
+        "value": "1558797118"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,14 +22,30 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538420104"
+        "value": "1417297847"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558797118"
+        "value": "1538420104"
       }
     ],
     "address": [
+      {
+        "line": [
+          "2601 E Chapman Ave"
+        ],
+        "city": "ORANGE",
+        "state": "CA",
+        "postalCode": "92869-3206"
+      },
+      {
+        "line": [
+          "3833 Worsham AVE Ste 200"
+        ],
+        "city": "LONG BEACH",
+        "state": "CA",
+        "postalCode": "90808-1745"
+      },
       {
         "line": [
           "1700 Mount Vernon Ave"
@@ -40,11 +56,19 @@
       },
       {
         "line": [
-          "1510 San Pablo St"
+          "17772 Beach Blvd"
         ],
-        "city": "LOS ANGELES",
+        "city": "HUNTINGTON BEACH",
         "state": "CA",
-        "postalCode": "90033-5320"
+        "postalCode": "92647-6819"
+      },
+      {
+        "line": [
+          "17772 BEACH BLVD"
+        ],
+        "city": "HUNTINGTON BEACH",
+        "state": "CA",
+        "postalCode": "92647-6819"
       },
       {
         "line": [
@@ -56,14 +80,6 @@
       },
       {
         "line": [
-          "14662 Newport Beach"
-        ],
-        "city": "TUSTIN",
-        "state": "CA",
-        "postalCode": "92780-6064"
-      },
-      {
-        "line": [
           "3700 E. South Street"
         ],
         "city": "LAKEWOOD",
@@ -72,11 +88,51 @@
       },
       {
         "line": [
-          "17772 Beach Blvd"
+          "400 W. Mineral King Ave"
         ],
-        "city": "HUNTINGTON BEACH",
+        "city": "VISALIA",
         "state": "CA",
-        "postalCode": "92647-6819"
+        "postalCode": "93291-6237"
+      },
+      {
+        "line": [
+          "1154 N. Euclid Street"
+        ],
+        "city": "ANAHEIM",
+        "state": "CA",
+        "postalCode": "92801-1955"
+      },
+      {
+        "line": [
+          "21250 Hawthorne Blvd Suite 435"
+        ],
+        "city": "TORRANCE",
+        "state": "CA",
+        "postalCode": "90503-5504"
+      },
+      {
+        "line": [
+          "14662 Newport Beach"
+        ],
+        "city": "TUSTIN",
+        "state": "CA",
+        "postalCode": "92780-6064"
+      },
+      {
+        "line": [
+          "11190 Warner Ave Ste 212"
+        ],
+        "city": "FOUNTAIN VALLEY",
+        "state": "CA",
+        "postalCode": "92708-4045"
+      },
+      {
+        "line": [
+          "9920 Talbert Ave"
+        ],
+        "city": "FOUNTAIN VALLEY",
+        "state": "CA",
+        "postalCode": "92708-5153"
       },
       {
         "line": [
@@ -89,53 +145,11 @@
       },
       {
         "line": [
-          "681 South Parker St",
-          "Suite 150"
+          "1772 Beach Blvd"
         ],
-        "city": "ORANGE",
+        "city": "HUNTINGTON BEACH",
         "state": "CA",
-        "postalCode": "92868-4761"
-      },
-      {
-        "line": [
-          "11190 Warner Ave Ste 212"
-        ],
-        "city": "FOUNTAIN VALLEY",
-        "state": "CA",
-        "postalCode": "92708-4045"
-      },
-      {
-        "line": [
-          "21250 Hawthorne Blvd Suite 435"
-        ],
-        "city": "TORRANCE",
-        "state": "CA",
-        "postalCode": "90503-5504"
-      },
-      {
-        "line": [
-          "2240 N. Harbor STE #100"
-        ],
-        "city": "FULLERTON",
-        "state": "CA",
-        "postalCode": "92835-8300"
-      },
-      {
-        "line": [
-          "14662 Newport Ave"
-        ],
-        "city": "TUSTIN",
-        "state": "CA",
-        "postalCode": "92780-6064"
-      },
-      {
-        "line": [
-          "16671 Yorba Linda Blvd",
-          "Ste 100"
-        ],
-        "city": "YORBA LINDA",
-        "state": "CA",
-        "postalCode": "92886-2025"
+        "postalCode": "92647-6819"
       },
       {
         "line": [
@@ -148,11 +162,11 @@
       },
       {
         "line": [
-          "400 W. Mineral King Ave"
+          "14662 Newport Ave"
         ],
-        "city": "VISALIA",
+        "city": "TUSTIN",
         "state": "CA",
-        "postalCode": "93291-6237"
+        "postalCode": "92780-6064"
       },
       {
         "line": [
@@ -161,6 +175,56 @@
         "city": "ANAHEIM",
         "state": "CA",
         "postalCode": "92804-3156"
+      },
+      {
+        "line": [
+          "681 South Parker St",
+          "Suite 150"
+        ],
+        "city": "ORANGE",
+        "state": "CA",
+        "postalCode": "92868-4761"
+      },
+      {
+        "line": [
+          "1025 S Anaheim Blvd"
+        ],
+        "city": "ANAHEIM",
+        "state": "CA",
+        "postalCode": "92805-5806"
+      },
+      {
+        "line": [
+          "1510 San Pablo St"
+        ],
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postalCode": "90033-5320"
+      },
+      {
+        "line": [
+          "2240 N. Harbor STE #100"
+        ],
+        "city": "FULLERTON",
+        "state": "CA",
+        "postalCode": "92835-8300"
+      },
+      {
+        "line": [
+          "101 E Valencia Mesa Dr"
+        ],
+        "city": "FULLERTON",
+        "state": "CA",
+        "postalCode": "92835-3809"
+      },
+      {
+        "line": [
+          "16671 Yorba Linda Blvd",
+          "Ste 100"
+        ],
+        "city": "YORBA LINDA",
+        "state": "CA",
+        "postalCode": "92886-2025"
       },
       {
         "line": [
@@ -173,75 +237,11 @@
       },
       {
         "line": [
-          "1772 Beach Blvd"
-        ],
-        "city": "HUNTINGTON BEACH",
-        "state": "CA",
-        "postalCode": "92647-6819"
-      },
-      {
-        "line": [
-          "101 E Valencia Mesa Dr"
-        ],
-        "city": "FULLERTON",
-        "state": "CA",
-        "postalCode": "92835-3809"
-      },
-      {
-        "line": [
-          "3833 Worsham AVE Ste 200"
-        ],
-        "city": "LONG BEACH",
-        "state": "CA",
-        "postalCode": "90808-1745"
-      },
-      {
-        "line": [
-          "17772 BEACH BLVD"
-        ],
-        "city": "HUNTINGTON BEACH",
-        "state": "CA",
-        "postalCode": "92647-6819"
-      },
-      {
-        "line": [
           "7677 Center Ave Suite 104"
         ],
         "city": "HUNTINGTON BEACH",
         "state": "CA",
         "postalCode": "92647-3030"
-      },
-      {
-        "line": [
-          "1025 S Anaheim Blvd"
-        ],
-        "city": "ANAHEIM",
-        "state": "CA",
-        "postalCode": "92805-5806"
-      },
-      {
-        "line": [
-          "9920 Talbert Ave"
-        ],
-        "city": "FOUNTAIN VALLEY",
-        "state": "CA",
-        "postalCode": "92708-5153"
-      },
-      {
-        "line": [
-          "1154 N. Euclid Street"
-        ],
-        "city": "ANAHEIM",
-        "state": "CA",
-        "postalCode": "92801-1955"
-      },
-      {
-        "line": [
-          "2601 E Chapman Ave"
-        ],
-        "city": "ORANGE",
-        "state": "CA",
-        "postalCode": "92869-3206"
       }
     ],
     "extension": [

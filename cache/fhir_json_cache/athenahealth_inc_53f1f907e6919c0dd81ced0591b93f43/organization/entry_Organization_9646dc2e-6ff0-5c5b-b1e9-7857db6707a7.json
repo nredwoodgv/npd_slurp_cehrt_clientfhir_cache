@@ -14,23 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831620293"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1912756164"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720556541"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1457827693"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962281923"
+        "value": "1831620293"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1306319280"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,18 +34,43 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306319280"
+        "value": "1720556541"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1912756164"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962281923"
       }
     ],
     "address": [
       {
         "line": [
-          "6137 Crawfordsville Rd Ste F",
-          "Box 386"
+          "55 CHAPEL ST",
+          "SUITE 300"
         ],
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "postalCode": "46224-3730"
+        "city": "NEWTON",
+        "state": "MA",
+        "postalCode": "02458-1060"
+      },
+      {
+        "line": [
+          "7330 Staples Mill Rd"
+        ],
+        "city": "HENRICO",
+        "state": "VA",
+        "postalCode": "23228-4122"
+      },
+      {
+        "line": [
+          "10 CONCORD CROSSING",
+          "STE 250"
+        ],
+        "city": "CONCORD",
+        "state": "MA",
+        "postalCode": "01742-3499"
       },
       {
         "line": [
@@ -74,24 +91,6 @@
       },
       {
         "line": [
-          "55 CHAPEL ST",
-          "SUITE 300"
-        ],
-        "city": "NEWTON",
-        "state": "MA",
-        "postalCode": "02458-1060"
-      },
-      {
-        "line": [
-          "10 CONCORD CROSSING",
-          "STE 250"
-        ],
-        "city": "CONCORD",
-        "state": "MA",
-        "postalCode": "01742-3499"
-      },
-      {
-        "line": [
           "55 Chapel St, Suite 300"
         ],
         "city": "NEWTON",
@@ -109,20 +108,21 @@
       },
       {
         "line": [
+          "6137 Crawfordsville Rd Ste F",
+          "Box 386"
+        ],
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "postalCode": "46224-3730"
+      },
+      {
+        "line": [
           "55 Chapel St.",
           "Suite 300"
         ],
         "city": "NEWTON",
         "state": "MA",
         "postalCode": "02458-1060"
-      },
-      {
-        "line": [
-          "7330 Staples Mill Rd"
-        ],
-        "city": "HENRICO",
-        "state": "VA",
-        "postalCode": "23228-4122"
       },
       {
         "line": [

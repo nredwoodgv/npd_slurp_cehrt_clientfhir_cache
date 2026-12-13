@@ -22,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730903675"
+        "value": "1578334058"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578334058"
+        "value": "1730903675"
       }
     ],
     "address": [
@@ -58,11 +58,12 @@
       },
       {
         "line": [
-          "606 N 1ST ST"
+          "418 NORTH MAIN STREET",
+          "SUITE 200"
         ],
-        "city": "ALBEMARLE",
-        "state": "NC",
-        "postalCode": "28001-3300"
+        "city": "ROYAL OAK",
+        "state": "MI",
+        "postalCode": "48067-1813"
       },
       {
         "line": [
@@ -75,29 +76,28 @@
       },
       {
         "line": [
+          "4300 PARK RD"
+        ],
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "postalCode": "28209-2271"
+      },
+      {
+        "line": [
+          "606 N 1ST ST"
+        ],
+        "city": "ALBEMARLE",
+        "state": "NC",
+        "postalCode": "28001-3300"
+      },
+      {
+        "line": [
           "100 Whetstone Place",
           "SUITE 208"
         ],
         "city": "MELBOURNE",
         "state": "FL",
         "postalCode": "32901-3294"
-      },
-      {
-        "line": [
-          "418 NORTH MAIN STREET",
-          "SUITE 200"
-        ],
-        "city": "ROYAL OAK",
-        "state": "MI",
-        "postalCode": "48067-1813"
-      },
-      {
-        "line": [
-          "4300 PARK RD"
-        ],
-        "city": "CHARLOTTE",
-        "state": "NC",
-        "postalCode": "28209-2271"
       }
     ],
     "extension": [

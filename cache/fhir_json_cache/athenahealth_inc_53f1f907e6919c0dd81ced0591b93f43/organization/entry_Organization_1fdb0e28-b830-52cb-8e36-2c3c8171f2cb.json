@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588180475"
+        "value": "1730790551"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1619494366"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +30,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326099763"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730790551"
+        "value": "1588180475"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,11 +38,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619494366"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306363007"
+        "value": "1952177446"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,7 +46,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952177446"
+        "value": "1306363007"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326099763"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,7 +58,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528336302"
+        "value": "1982963344"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -66,7 +66,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982963344"
+        "value": "1528336302"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -76,19 +76,19 @@
     "address": [
       {
         "line": [
+          "1549 Airport Blvd Ste 320"
+        ],
+        "city": "PENSACOLA",
+        "state": "FL",
+        "postalCode": "32504-8635"
+      },
+      {
+        "line": [
           "5151 N 9th Ave"
         ],
         "city": "Pensacola",
         "state": "FL",
         "postalCode": "32504-8721"
-      },
-      {
-        "line": [
-          "5153 N. 9th Ave POB"
-        ],
-        "city": "Pensacola",
-        "state": "FL",
-        "postalCode": "32504-8785"
       },
       {
         "line": [
@@ -109,27 +109,11 @@
       },
       {
         "line": [
-          "1549 Airport Blvd Ste 320"
-        ],
-        "city": "PENSACOLA",
-        "state": "FL",
-        "postalCode": "32504-8635"
-      },
-      {
-        "line": [
           "7800 USHwy 98 West"
         ],
         "city": "Miramar Beach",
         "state": "FL",
         "postalCode": "32550-7228"
-      },
-      {
-        "line": [
-          "55 Avenue E"
-        ],
-        "city": "Apalachicola",
-        "state": "FL",
-        "postalCode": "32320-1763"
       },
       {
         "line": [
@@ -141,12 +125,28 @@
       },
       {
         "line": [
+          "5153 N. 9th Ave POB"
+        ],
+        "city": "Pensacola",
+        "state": "FL",
+        "postalCode": "32504-8785"
+      },
+      {
+        "line": [
           "1549 Airport Blvd",
           "Suite 320"
         ],
         "city": "PENSACOLA",
         "state": "FL",
         "postalCode": "32504-8635"
+      },
+      {
+        "line": [
+          "55 Avenue E"
+        ],
+        "city": "Apalachicola",
+        "state": "FL",
+        "postalCode": "32320-1763"
       },
       {
         "line": [

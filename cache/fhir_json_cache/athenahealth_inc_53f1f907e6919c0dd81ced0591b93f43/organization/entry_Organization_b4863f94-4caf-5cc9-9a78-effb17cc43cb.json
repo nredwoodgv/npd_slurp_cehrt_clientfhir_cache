@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417967365"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1952593915"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1063453991"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1417967365"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,14 +40,6 @@
         ],
         "city": "Wichita",
         "state": "KS",
-        "postalCode": "67218-3173"
-      },
-      {
-        "line": [
-          "3600 E Harry St"
-        ],
-        "city": "WICHITA",
-        "state": "KS",
         "postalCode": "67218-3713"
       },
       {
@@ -55,6 +47,14 @@
           "3600 E Harry St"
         ],
         "city": "Wichita",
+        "state": "KS",
+        "postalCode": "67218-3173"
+      },
+      {
+        "line": [
+          "3600 E Harry St"
+        ],
+        "city": "WICHITA",
         "state": "KS",
         "postalCode": "67218-3713"
       }

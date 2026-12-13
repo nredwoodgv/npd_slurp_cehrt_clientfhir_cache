@@ -22,14 +22,30 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295392645"
+        "value": "1699383794"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699383794"
+        "value": "1295392645"
       }
     ],
     "address": [
+      {
+        "line": [
+          "2000 S Colorado Blvd Ste 100"
+        ],
+        "city": "DENVER",
+        "state": "CO",
+        "postalCode": "80222-7917"
+      },
+      {
+        "line": [
+          "1240 E 100 S STE 119"
+        ],
+        "city": "SAINT GEORGE",
+        "state": "UT",
+        "postalCode": "84790-3079"
+      },
       {
         "line": [
           "302 W 5400 S STE 201"
@@ -48,27 +64,11 @@
       },
       {
         "line": [
-          "2000 S Colorado Blvd Ste 100"
-        ],
-        "city": "DENVER",
-        "state": "CO",
-        "postalCode": "80222-7917"
-      },
-      {
-        "line": [
           "1355 Ramar Rd #12"
         ],
         "city": "BULLHEAD CITY",
         "state": "AZ",
         "postalCode": "86442-7100"
-      },
-      {
-        "line": [
-          "1240 E 100 S STE 119"
-        ],
-        "city": "SAINT GEORGE",
-        "state": "UT",
-        "postalCode": "84790-3079"
       }
     ],
     "extension": [

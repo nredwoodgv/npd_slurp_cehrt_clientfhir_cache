@@ -22,14 +22,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982141537"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497701106"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578664470"
       },
       {
@@ -38,11 +30,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1801837539"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1184161739"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801837539"
+        "value": "1497701106"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982141537"
       }
     ],
     "address": [
@@ -56,43 +56,11 @@
       },
       {
         "line": [
-          "600 Northern Blvd"
-        ],
-        "city": "ALBANY",
-        "state": "NY",
-        "postalCode": "12204-1004"
-      },
-      {
-        "line": [
-          "2215 Burdett Avenue"
-        ],
-        "city": "TROY",
-        "state": "NY",
-        "postalCode": "12180-2446"
-      },
-      {
-        "line": [
           "855 Rt 146"
         ],
         "city": "CLIFTON PARK",
         "state": "NY",
         "postalCode": "12065-2807"
-      },
-      {
-        "line": [
-          "1270 Belmont Avenue"
-        ],
-        "city": "SCHENECTADY",
-        "state": "NY",
-        "postalCode": "12308-2104"
-      },
-      {
-        "line": [
-          "425 New Scotland Ave"
-        ],
-        "city": "ALBANY",
-        "state": "NY",
-        "postalCode": "12208-2726"
       },
       {
         "line": [
@@ -112,11 +80,19 @@
       },
       {
         "line": [
+          "2215 Burdett Avenue"
+        ],
+        "city": "TROY",
+        "state": "NY",
+        "postalCode": "12180-2446"
+      },
+      {
+        "line": [
           "600 Northern Blvd"
         ],
         "city": "ALBANY",
         "state": "NY",
-        "postalCode": "12204-2715"
+        "postalCode": "12204-1004"
       },
       {
         "line": [
@@ -125,6 +101,30 @@
         "city": "ALBANY",
         "state": "NY",
         "postalCode": "12208-1744"
+      },
+      {
+        "line": [
+          "1270 Belmont Avenue"
+        ],
+        "city": "SCHENECTADY",
+        "state": "NY",
+        "postalCode": "12308-2104"
+      },
+      {
+        "line": [
+          "425 New Scotland Ave"
+        ],
+        "city": "ALBANY",
+        "state": "NY",
+        "postalCode": "12208-2726"
+      },
+      {
+        "line": [
+          "600 Northern Blvd"
+        ],
+        "city": "ALBANY",
+        "state": "NY",
+        "postalCode": "12204-2715"
       }
     ],
     "extension": [

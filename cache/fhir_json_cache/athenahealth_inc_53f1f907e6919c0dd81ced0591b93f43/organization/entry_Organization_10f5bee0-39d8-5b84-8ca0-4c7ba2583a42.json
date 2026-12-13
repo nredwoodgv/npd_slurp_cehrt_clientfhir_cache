@@ -26,11 +26,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1932496932"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1336842160"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1932496932"
+        "value": "1467493213"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,15 +46,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104236249"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1467493213"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598982837"
+        "value": "1932368537"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,15 +54,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1932368537"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1346620846"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598982837"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1487873691"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104236249"
       }
     ],
     "address": [
@@ -89,14 +89,6 @@
       },
       {
         "line": [
-          "5445 Ali dr Dept 200"
-        ],
-        "city": "Grand Blanc",
-        "state": "MI",
-        "postalCode": "48439-5193"
-      },
-      {
-        "line": [
           "3645 Genesys Pkwy"
         ],
         "city": "Grand Blanc",
@@ -108,6 +100,14 @@
         "city": "GRAND BLANC",
         "state": "MI",
         "postalCode": "48439-7334"
+      },
+      {
+        "line": [
+          "5445 Ali dr Dept 200"
+        ],
+        "city": "Grand Blanc",
+        "state": "MI",
+        "postalCode": "48439-5193"
       }
     ],
     "extension": [

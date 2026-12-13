@@ -14,37 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922337617"
+        "value": "1871508614"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871508614"
+        "value": "1922337617"
       }
     ],
     "address": [
       {
         "line": [
-          "1015 Magazine Street"
+          "101 Potter's Lane"
         ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40203-2017"
-      },
-      {
-        "line": [
-          "950 Cross Avenue"
-        ],
-        "city": "MADISON",
+        "city": "CLARKSVILLE",
         "state": "IN",
-        "postalCode": "47250-2002"
-      },
-      {
-        "line": [
-          "945 S. 4th Street"
-        ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40203-3594"
+        "postalCode": "47129-1017"
       },
       {
         "line": [
@@ -56,11 +40,11 @@
       },
       {
         "line": [
-          "923 EASTERN STAR CT"
+          "1496 N. Gardner Street"
         ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40204-2334"
+        "city": "SCOTTSBURG",
+        "state": "IN",
+        "postalCode": "47170-7751"
       },
       {
         "line": [
@@ -80,43 +64,11 @@
       },
       {
         "line": [
-          "1496 N. Gardner Street"
+          "950 Cross Avenue"
         ],
-        "city": "SCOTTSBURG",
+        "city": "MADISON",
         "state": "IN",
-        "postalCode": "47170-7751"
-      },
-      {
-        "line": [
-          "3928 Horne Ave"
-        ],
-        "city": "NEW ALBANY",
-        "state": "IN",
-        "postalCode": "47150-9999"
-      },
-      {
-        "line": [
-          "3625 SAINT JOSEPH RD"
-        ],
-        "city": "NEW ALBANY",
-        "state": "IN",
-        "postalCode": "47150-9745"
-      },
-      {
-        "line": [
-          "2715 Charlestowns Roadq"
-        ],
-        "city": "JEFFERSONVILLE",
-        "state": "IN",
-        "postalCode": "47130-8163"
-      },
-      {
-        "line": [
-          "73 Quartermaster Court"
-        ],
-        "city": "JEFFERSONVILLE",
-        "state": "IN",
-        "postalCode": "47130-3623"
+        "postalCode": "47250-2002"
       },
       {
         "line": [
@@ -128,11 +80,19 @@
       },
       {
         "line": [
-          "4915 Charlestown Road"
+          "945 S. 4th Street"
         ],
-        "city": "NEW ALBANY",
-        "state": "IN",
-        "postalCode": "47150-9426"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40203-3594"
+      },
+      {
+        "line": [
+          "923 EASTERN STAR CT"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40204-2334"
       },
       {
         "line": [
@@ -141,6 +101,71 @@
         "city": "CLARKSVILLE",
         "state": "IN",
         "postalCode": "47129-2452"
+      },
+      {
+        "line": [
+          "3928 Horne Ave"
+        ],
+        "city": "NEW ALBANY",
+        "state": "IN",
+        "postalCode": "47150-9999"
+      },
+      {
+        "line": [
+          "3625 St. Joseph Rd."
+        ],
+        "city": "NEW ALBANY",
+        "state": "IN",
+        "postalCode": "47150-9731"
+      },
+      {
+        "line": [
+          "1015 Magazine Street"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40203-2017"
+      },
+      {
+        "line": [
+          "920 South 4th Street"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40203-3206"
+      },
+      {
+        "line": [
+          "2101 Broadway Street"
+        ],
+        "city": "CLARKSVILLE",
+        "state": "IN",
+        "postalCode": "47129-1017"
+      },
+      {
+        "line": [
+          "443 Spring Street",
+          "Suite 100"
+        ],
+        "city": "JEFFERSONVILLE",
+        "state": "IN",
+        "postalCode": "47130-4494"
+      },
+      {
+        "line": [
+          "73 Quartermaster Court"
+        ],
+        "city": "JEFFERSONVILLE",
+        "state": "IN",
+        "postalCode": "47130-3623"
+      },
+      {
+        "line": [
+          "4915 Charlestown Road"
+        ],
+        "city": "NEW ALBANY",
+        "state": "IN",
+        "postalCode": "47150-9426"
       },
       {
         "line": [
@@ -161,28 +186,19 @@
       },
       {
         "line": [
-          "2101 Broadway Street"
-        ],
-        "city": "CLARKSVILLE",
-        "state": "IN",
-        "postalCode": "47129-1017"
-      },
-      {
-        "line": [
-          "920 South 4th Street"
-        ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40203-3206"
-      },
-      {
-        "line": [
-          "443 Spring Street",
-          "Suite 100"
+          "2715 Charlestowns Roadq"
         ],
         "city": "JEFFERSONVILLE",
         "state": "IN",
-        "postalCode": "47130-4494"
+        "postalCode": "47130-8163"
+      },
+      {
+        "line": [
+          "3625 SAINT JOSEPH RD"
+        ],
+        "city": "NEW ALBANY",
+        "state": "IN",
+        "postalCode": "47150-9745"
       },
       {
         "line": [
@@ -191,22 +207,6 @@
         "city": "LOUISVILLE",
         "state": "KY",
         "postalCode": "40203-3294"
-      },
-      {
-        "line": [
-          "3625 St. Joseph Rd."
-        ],
-        "city": "NEW ALBANY",
-        "state": "IN",
-        "postalCode": "47150-9731"
-      },
-      {
-        "line": [
-          "101 Potter's Lane"
-        ],
-        "city": "CLARKSVILLE",
-        "state": "IN",
-        "postalCode": "47129-1017"
       }
     ],
     "extension": [

@@ -22,33 +22,25 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427299841"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1417133380"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1316188147"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1427299841"
       }
     ],
     "address": [
       {
         "line": [
-          "One Wyoming Street"
+          "76 Troy Town Dr."
         ],
-        "city": "DAYTON",
+        "city": "Troy",
         "state": "OH",
-        "postalCode": "45409-2722"
-      },
-      {
-        "line": [
-          "ONE WYOMING ST"
-        ],
-        "city": "DAYTON",
-        "state": "OH",
-        "postalCode": "45409-2722"
+        "postalCode": "45373-2328"
       },
       {
         "line": [
@@ -60,11 +52,19 @@
       },
       {
         "line": [
-          "76 Troy Town Dr."
+          "ONE WYOMING ST"
         ],
-        "city": "Troy",
+        "city": "DAYTON",
         "state": "OH",
-        "postalCode": "45373-2328"
+        "postalCode": "45409-2722"
+      },
+      {
+        "line": [
+          "One Wyoming Street"
+        ],
+        "city": "DAYTON",
+        "state": "OH",
+        "postalCode": "45409-2722"
       }
     ],
     "extension": [

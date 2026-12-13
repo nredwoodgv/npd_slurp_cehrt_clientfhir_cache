@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669681573"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770605446"
+        "value": "1346366523"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,13 +22,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346366523"
+        "value": "1669681573"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1770605446"
       }
     ],
     "address": [
       {
         "line": [
-          "5050 NE HOYT # 626"
+          "5050 NE HOYT ST",
+          "STE 626"
         ],
         "city": "PORTLAND",
         "state": "OR",
@@ -40,23 +41,7 @@
       },
       {
         "line": [
-          "5050 NE Hoyt #626"
-        ],
-        "city": "PORTLAND",
-        "state": "OR",
-        "postalCode": "97213-2991"
-      },
-      {
-        "line": [
-          "9820 NE CASCADES"
-        ],
-        "city": "PORTLAND",
-        "state": "OR",
-        "postalCode": "97220-6825"
-      },
-      {
-        "line": [
-          "5050 NE Hoyt St Suite626"
+          "5050 NE Hoyt St Suite 626"
         ],
         "city": "PORTLAND",
         "state": "OR",
@@ -72,14 +57,6 @@
       },
       {
         "line": [
-          "5050 NE HOYT ST STE 626"
-        ],
-        "city": "PORTLAND",
-        "state": "OR",
-        "postalCode": "97213-2956"
-      },
-      {
-        "line": [
           "9820 NE CASCADES PKWY"
         ],
         "city": "PORTLAND",
@@ -88,7 +65,31 @@
       },
       {
         "line": [
-          "5050 NE Hoyt St Suite 626"
+          "5050 NE Hoyt #626"
+        ],
+        "city": "PORTLAND",
+        "state": "OR",
+        "postalCode": "97213-2991"
+      },
+      {
+        "line": [
+          "5050 NE HOYT # 626"
+        ],
+        "city": "PORTLAND",
+        "state": "OR",
+        "postalCode": "97213-2956"
+      },
+      {
+        "line": [
+          "9820 NE CASCADES"
+        ],
+        "city": "PORTLAND",
+        "state": "OR",
+        "postalCode": "97220-6825"
+      },
+      {
+        "line": [
+          "5050 NE Hoyt St Suite626"
         ],
         "city": "PORTLAND",
         "state": "OR",

@@ -14,6 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730626169"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972770303"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1811944101"
       },
       {
@@ -22,39 +30,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972770303"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003083445"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1821265265"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730626169"
+        "value": "1003083445"
       }
     ],
     "address": [
-      {
-        "line": [
-          "310 KINGWOOD EXECUTIVE DR STE A"
-        ],
-        "city": "KINGWOOD",
-        "state": "TX",
-        "postalCode": "77339-2752"
-      },
-      {
-        "line": [
-          "2840 KELLER SPRINGS RD",
-          "STE 1104"
-        ],
-        "city": "CARROLLTON",
-        "state": "TX",
-        "postalCode": "75006-4876"
-      },
       {
         "line": [
           "11551 Forest Central Dr. Ste 133"
@@ -65,7 +48,24 @@
       },
       {
         "line": [
+          "310 KINGWOOD EXECUTIVE DR STE A"
+        ],
+        "city": "KINGWOOD",
+        "state": "TX",
+        "postalCode": "77339-2752"
+      },
+      {
+        "line": [
           "2840 Keller Springs Road, Ste 1104"
+        ],
+        "city": "CARROLLTON",
+        "state": "TX",
+        "postalCode": "75006-4876"
+      },
+      {
+        "line": [
+          "2840 KELLER SPRINGS RD",
+          "STE 1104"
         ],
         "city": "CARROLLTON",
         "state": "TX",

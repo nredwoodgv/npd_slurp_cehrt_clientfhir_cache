@@ -3,7 +3,7 @@
     "resourceType": "Organization",
     "id": "68cb6216-82bd-592c-b51a-74145dbb3b9a",
     "meta": {
-      "lastUpdated": "2024-11-09T02:22:02.000Z"
+      "lastUpdated": "2026-12-07T13:10:18.659Z"
     },
     "identifier": [
       {
@@ -44,9 +44,6 @@
     "endpoint": [
       {
         "reference": "urn:uuid:f9386e6c-9634-5919-8808-87d9e58a6842"
-      },
-      {
-        "reference": "urn:uuid:b284fb2d-3f9c-4842-bed8-eab6c5ba0234"
       }
     ],
     "partOf": {
@@ -60,12 +57,6 @@
             "url": "portalEndpoint",
             "valueReference": {
               "reference": "urn:uuid:f9386e6c-9634-5919-8808-87d9e58a6842"
-            }
-          },
-          {
-            "url": "portalEndpoint",
-            "valueReference": {
-              "reference": "urn:uuid:b284fb2d-3f9c-4842-bed8-eab6c5ba0234"
             }
           }
         ]

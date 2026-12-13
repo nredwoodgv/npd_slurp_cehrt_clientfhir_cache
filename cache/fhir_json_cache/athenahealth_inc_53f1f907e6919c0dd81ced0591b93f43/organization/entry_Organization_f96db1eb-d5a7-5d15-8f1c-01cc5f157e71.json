@@ -14,29 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922587054"
+        "value": "1861863185"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861863185"
+        "value": "1922587054"
       }
     ],
     "address": [
       {
         "line": [
-          "2435 Forest Dr."
+          "1655 BERNARDIN AVE STE 350-A"
         ],
         "city": "COLUMBIA",
         "state": "SC",
-        "postalCode": "29204-2026"
-      },
-      {
-        "line": [
-          "200 FLEETWOOD DRIVE"
-        ],
-        "city": "EASLEY",
-        "state": "SC",
-        "postalCode": "29640-2022"
+        "postalCode": "29204-2039"
       },
       {
         "line": [
@@ -48,7 +40,8 @@
       },
       {
         "line": [
-          "1655 BERNARDIN AVE STE 350-A"
+          "2601 LAUREL ST",
+          "STE 130"
         ],
         "city": "COLUMBIA",
         "state": "SC",
@@ -56,12 +49,19 @@
       },
       {
         "line": [
-          "2601 LAUREL ST",
-          "STE 130"
+          "200 FLEETWOOD DRIVE"
+        ],
+        "city": "EASLEY",
+        "state": "SC",
+        "postalCode": "29640-2022"
+      },
+      {
+        "line": [
+          "2435 Forest Dr."
         ],
         "city": "COLUMBIA",
         "state": "SC",
-        "postalCode": "29204-2039"
+        "postalCode": "29204-2026"
       }
     ],
     "extension": [

@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073567483"
+        "value": "1255387957"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1255387957"
+        "value": "1073567483"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -28,11 +28,27 @@
     "address": [
       {
         "line": [
+          "2100 Madison Ave"
+        ],
+        "city": "GRANITE CITY",
+        "state": "IL",
+        "postalCode": "62040-4101"
+      },
+      {
+        "line": [
           "2100 Madison Ave."
         ],
         "city": "GRANITE CITY",
         "state": "IL",
         "postalCode": "62040-4701"
+      },
+      {
+        "line": [
+          "1261 University Dr."
+        ],
+        "city": "EDWARDSVILLE",
+        "state": "IL",
+        "postalCode": "62025-5582"
       },
       {
         "line": [
@@ -57,22 +73,6 @@
         "city": "GRANITE CITY",
         "state": "IL",
         "postalCode": "62040-4641"
-      },
-      {
-        "line": [
-          "1261 University Dr."
-        ],
-        "city": "EDWARDSVILLE",
-        "state": "IL",
-        "postalCode": "62025-5582"
-      },
-      {
-        "line": [
-          "2100 Madison Ave"
-        ],
-        "city": "GRANITE CITY",
-        "state": "IL",
-        "postalCode": "62040-4101"
       }
     ],
     "extension": [

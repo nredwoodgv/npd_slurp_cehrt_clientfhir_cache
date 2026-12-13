@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902043433"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598929135"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1881981033"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437194669"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -35,9 +23,46 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1033294673"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598929135"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902043433"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437194669"
       }
     ],
     "address": [
+      {
+        "line": [
+          "520 W Main St"
+        ],
+        "city": "Smithville",
+        "state": "TN",
+        "postalCode": "37166-1138"
+      },
+      {
+        "line": [
+          "2010 Church St",
+          "Suite 700"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37203-2081"
+      },
+      {
+        "line": [
+          "2000 Hayes Street, Suite 1502"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37203-2645"
+      },
       {
         "line": [
           "1615 McMinnville Hwy"
@@ -57,11 +82,20 @@
       },
       {
         "line": [
-          "225 Big Station Camp Blvd Ste 201"
+          "300 20th Ave N",
+          "Suite 202"
         ],
-        "city": "GALLATIN",
+        "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37066-8466"
+        "postalCode": "37203-2131"
+      },
+      {
+        "line": [
+          "1805 N Jackson St"
+        ],
+        "city": "TULLAHOMA",
+        "state": "TN",
+        "postalCode": "37388-2290"
       },
       {
         "line": [
@@ -73,20 +107,44 @@
       },
       {
         "line": [
+          "225 Big Station Camp Blvd Ste 201"
+        ],
+        "city": "GALLATIN",
+        "state": "TN",
+        "postalCode": "37066-8466"
+      },
+      {
+        "line": [
+          "4230 Harding Road Suite 330"
+        ],
+        "city": "Nashville",
+        "state": "TN",
+        "postalCode": "37205-2018"
+      },
+      {
+        "line": [
+          "1330 Cedar Ln"
+        ],
+        "city": "TULLAHOMA",
+        "state": "TN",
+        "postalCode": "37388-2283"
+      },
+      {
+        "line": [
+          "1829 Sharp Springs Rd"
+        ],
+        "city": "WINCHESTER",
+        "state": "TN",
+        "postalCode": "37398-2472"
+      },
+      {
+        "line": [
           "4230 Harding Rd",
           "Suite 400"
         ],
         "city": "Nashville",
         "state": "TN",
         "postalCode": "37205-2013"
-      },
-      {
-        "line": [
-          "100 Physicians Way, Suite 300"
-        ],
-        "city": "LEBANON",
-        "state": "TN",
-        "postalCode": "37090-8013"
       },
       {
         "line": [
@@ -108,28 +166,11 @@
       },
       {
         "line": [
-          "1330 Cedar Ln"
+          "100 Physicians Way, Suite 300"
         ],
-        "city": "TULLAHOMA",
+        "city": "LEBANON",
         "state": "TN",
-        "postalCode": "37388-2283"
-      },
-      {
-        "line": [
-          "4230 Harding Road Suite 330"
-        ],
-        "city": "Nashville",
-        "state": "TN",
-        "postalCode": "37205-2018"
-      },
-      {
-        "line": [
-          "300 20th Ave N",
-          "Suite 202"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37203-2131"
+        "postalCode": "37090-8013"
       },
       {
         "line": [
@@ -142,52 +183,11 @@
       },
       {
         "line": [
-          "520 W Main St"
-        ],
-        "city": "Smithville",
-        "state": "TN",
-        "postalCode": "37166-1138"
-      },
-      {
-        "line": [
           "4230 Harding Road Suite 330"
         ],
         "city": "NASHVILLE",
         "state": "TN",
         "postalCode": "37205-2013"
-      },
-      {
-        "line": [
-          "1805 N Jackson St"
-        ],
-        "city": "TULLAHOMA",
-        "state": "TN",
-        "postalCode": "37388-2290"
-      },
-      {
-        "line": [
-          "2000 Hayes Street, Suite 1502"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37203-2645"
-      },
-      {
-        "line": [
-          "2010 Church St",
-          "Suite 700"
-        ],
-        "city": "NASHVILLE",
-        "state": "TN",
-        "postalCode": "37203-2081"
-      },
-      {
-        "line": [
-          "1829 Sharp Springs Rd"
-        ],
-        "city": "WINCHESTER",
-        "state": "TN",
-        "postalCode": "37398-2472"
       }
     ],
     "extension": [

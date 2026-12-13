@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831331503"
+        "value": "1699940270"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699940270"
+        "value": "1831331503"
       }
     ],
     "address": [
+      {
+        "line": [
+          "300 Medical Pkwy STE 212"
+        ],
+        "city": "CHESAPEAKE",
+        "state": "VA",
+        "postalCode": "23320-4985"
+      },
       {
         "line": [
           "736 Battlefield Blvd N"
@@ -32,11 +40,11 @@
       },
       {
         "line": [
-          "300 Medical Pkwy STE 212"
+          "800 BATTLEFIELD BLVD N"
         ],
         "city": "CHESAPEAKE",
         "state": "VA",
-        "postalCode": "23320-4985"
+        "postalCode": "23320-4802"
       },
       {
         "line": [
@@ -54,14 +62,6 @@
         "city": "SUFFOLK",
         "state": "VA",
         "postalCode": "23435-3769"
-      },
-      {
-        "line": [
-          "800 BATTLEFIELD BLVD N"
-        ],
-        "city": "CHESAPEAKE",
-        "state": "VA",
-        "postalCode": "23320-4802"
       }
     ],
     "extension": [

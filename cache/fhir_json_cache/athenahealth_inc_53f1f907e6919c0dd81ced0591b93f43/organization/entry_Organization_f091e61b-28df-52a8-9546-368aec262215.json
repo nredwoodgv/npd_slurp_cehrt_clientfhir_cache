@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588132062"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1790098218"
       },
       {
@@ -26,18 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588132062"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1154965093"
       }
     ],
     "address": [
-      {
-        "line": [
-          "11825 APPLE VALLEY RD"
-        ],
-        "city": "APPLE VALLEY",
-        "state": "CA",
-        "postalCode": "92308-9364"
-      },
       {
         "line": [
           "8945 MAGNOLIA AVE STE 200",
@@ -49,11 +41,11 @@
       },
       {
         "line": [
-          "14837 Peyton Dr"
+          "8945 MAGNOLIA AVE STE 200"
         ],
-        "city": "CHINO HILLS",
+        "city": "RIVERSIDE",
         "state": "CA",
-        "postalCode": "91709-0001"
+        "postalCode": "92503-4436"
       },
       {
         "line": [
@@ -66,19 +58,27 @@
       },
       {
         "line": [
-          "8945 MAGNOLIA AVE STE 200"
+          "11825 APPLE VALLEY RD"
         ],
-        "city": "RIVERSIDE",
+        "city": "APPLE VALLEY",
         "state": "CA",
-        "postalCode": "92503-4436"
+        "postalCode": "92308-9364"
       },
       {
         "line": [
-          "14837 PEYTON DR"
+          "14837 Peyton Dr"
         ],
         "city": "CHINO HILLS",
         "state": "CA",
-        "postalCode": "91709-2075"
+        "postalCode": "91709-0001"
+      },
+      {
+        "line": [
+          "800 S MAIN ST"
+        ],
+        "city": "CORONA",
+        "state": "CA",
+        "postalCode": "92882-3420"
       },
       {
         "line": [
@@ -91,11 +91,11 @@
       },
       {
         "line": [
-          "800 S MAIN ST"
+          "14837 PEYTON DR"
         ],
-        "city": "CORONA",
+        "city": "CHINO HILLS",
         "state": "CA",
-        "postalCode": "92882-3420"
+        "postalCode": "91709-2075"
       }
     ],
     "extension": [

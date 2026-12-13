@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346360138"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1013061886"
       },
       {
@@ -26,18 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1346360138"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1053473199"
       }
     ],
     "address": [
-      {
-        "line": [
-          "5301 WISCONSIN AVE NW STE 520"
-        ],
-        "city": "WASHINGTON",
-        "state": "DC",
-        "postalCode": "20015-2015"
-      },
       {
         "line": [
           "5550 FRIENDSHIP BLVD",
@@ -49,6 +41,14 @@
       },
       {
         "line": [
+          "5215 LOUGHBORO RD NW"
+        ],
+        "city": "WASHINGTON",
+        "state": "DC",
+        "postalCode": "20016-2618"
+      },
+      {
+        "line": [
           "5255 LOUGHBORO RD NW"
         ],
         "city": "WASHINGTON",
@@ -57,11 +57,12 @@
       },
       {
         "line": [
-          "5215 LOUGHBORO RD NW"
+          "5301 WISCONSIN AVE NW",
+          "STE 520"
         ],
         "city": "WASHINGTON",
         "state": "DC",
-        "postalCode": "20016-2618"
+        "postalCode": "20015-2015"
       },
       {
         "line": [

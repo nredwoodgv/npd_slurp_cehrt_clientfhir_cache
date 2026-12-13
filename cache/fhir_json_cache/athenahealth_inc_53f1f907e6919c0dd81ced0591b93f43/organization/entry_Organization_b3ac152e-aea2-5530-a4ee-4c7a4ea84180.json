@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417117912"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1437160215"
       },
       {
@@ -26,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1740014000"
+        "value": "1417117912"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -35,38 +31,17 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1033943394"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1740014000"
       }
     ],
     "address": [
       {
         "line": [
-          "1350 East Lookout Drive"
-        ],
-        "city": "RICHARDSON",
-        "state": "TX",
-        "postalCode": "75082-4106"
-      },
-      {
-        "line": [
           "16980 Dallas Parkway",
           "SUITE 200"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75248-1974"
-      },
-      {
-        "line": [
-          "4400 Walnut St"
-        ],
-        "city": "Greenville",
-        "state": "TX",
-        "postalCode": "75401-5586"
-      },
-      {
-        "line": [
-          "16980 Dallas Parkway",
-          "Ste 200"
         ],
         "city": "DALLAS",
         "state": "TX",
@@ -80,6 +55,31 @@
         "city": "ARLINGTON",
         "state": "TX",
         "postalCode": "76014-3175"
+      },
+      {
+        "line": [
+          "4400 Walnut St"
+        ],
+        "city": "Greenville",
+        "state": "TX",
+        "postalCode": "75401-5586"
+      },
+      {
+        "line": [
+          "1350 East Lookout Drive"
+        ],
+        "city": "RICHARDSON",
+        "state": "TX",
+        "postalCode": "75082-4106"
+      },
+      {
+        "line": [
+          "16980 Dallas Parkway",
+          "Ste 200"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75248-1974"
       }
     ],
     "extension": [

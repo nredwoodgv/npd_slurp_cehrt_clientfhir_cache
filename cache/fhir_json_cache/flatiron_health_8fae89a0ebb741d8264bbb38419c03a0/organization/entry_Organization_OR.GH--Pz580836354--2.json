@@ -58,6 +58,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598961245"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000000000"
       },
       {
@@ -119,6 +123,10 @@
       {
         "system": "phone",
         "value": "(805)988-7085"
+      },
+      {
+        "system": "phone",
+        "value": "(831)427-7110"
       },
       {
         "system": "phone",
@@ -262,6 +270,17 @@
         "city": "Camarillo",
         "state": "CA",
         "postalCode": "93010",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1779 Dominican Way Ste B"
+        ],
+        "city": "Santa Cruz",
+        "state": "CA",
+        "postalCode": "95065",
         "country": "USA"
       },
       {

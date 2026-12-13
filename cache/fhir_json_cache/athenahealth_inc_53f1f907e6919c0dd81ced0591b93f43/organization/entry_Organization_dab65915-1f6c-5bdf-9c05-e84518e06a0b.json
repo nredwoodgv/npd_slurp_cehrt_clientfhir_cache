@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669708467"
+        "value": "1215079678"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215079678"
+        "value": "1669708467"
       }
     ],
     "address": [
@@ -32,11 +32,20 @@
       },
       {
         "line": [
-          "2450 S Telshor Blvd"
+          "4351 E LOHMAN AVE",
+          "STE 320"
         ],
         "city": "LAS CRUCES",
         "state": "NM",
-        "postalCode": "88011-5069"
+        "postalCode": "88011-8262"
+      },
+      {
+        "line": [
+          "3900 E LOHMAN AVE STE B"
+        ],
+        "city": "LAS CRUCES",
+        "state": "NM",
+        "postalCode": "88011-5061"
       },
       {
         "line": [
@@ -48,23 +57,6 @@
       },
       {
         "line": [
-          "2450 S TELSHOR BLVD"
-        ],
-        "city": "LAS CRUCES",
-        "state": "NM",
-        "postalCode": "88011-5069"
-      },
-      {
-        "line": [
-          "4351 E LOHMAN AVE",
-          "STE 320"
-        ],
-        "city": "LAS CRUCES",
-        "state": "NM",
-        "postalCode": "88011-8262"
-      },
-      {
-        "line": [
           "4351 E LOHMAN AVE"
         ],
         "city": "LAS CRUCES",
@@ -73,11 +65,19 @@
       },
       {
         "line": [
-          "3900 E LOHMAN AVE STE B"
+          "2450 S Telshor Blvd"
         ],
         "city": "LAS CRUCES",
         "state": "NM",
-        "postalCode": "88011-5061"
+        "postalCode": "88011-5069"
+      },
+      {
+        "line": [
+          "2450 S TELSHOR BLVD"
+        ],
+        "city": "LAS CRUCES",
+        "state": "NM",
+        "postalCode": "88011-5069"
       }
     ],
     "extension": [

@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043501448"
+        "value": "1891755351"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891755351"
+        "value": "1043501448"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3815 HIGHLAND AVE"
-        ],
-        "city": "DOWNERS GROVE",
-        "state": "IL",
-        "postalCode": "60515-1500"
-      },
       {
         "line": [
           "7447 W TALCOTT AVE"
@@ -37,21 +29,6 @@
         "city": "CHICAGO",
         "state": "IL",
         "postalCode": "60631-3708"
-      },
-      {
-        "line": [],
-        "city": "WILMETTE",
-        "state": "IL",
-        "postalCode": "60091-2999"
-      },
-      {
-        "line": [
-          "2400 N Ashland Ave",
-          "SUITE 250"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60614-2021"
       },
       {
         "line": [
@@ -64,11 +41,20 @@
       },
       {
         "line": [
-          "1044 N FRANCISCO"
+          "3815 HIGHLAND AVE"
+        ],
+        "city": "DOWNERS GROVE",
+        "state": "IL",
+        "postalCode": "60515-1500"
+      },
+      {
+        "line": [
+          "2400 N Ashland Ave",
+          "SUITE 250"
         ],
         "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60622-2743"
+        "postalCode": "60614-2021"
       },
       {
         "line": [
@@ -78,6 +64,20 @@
         "city": "CHICAGO",
         "state": "IL",
         "postalCode": "60657-5188"
+      },
+      {
+        "line": [],
+        "city": "WILMETTE",
+        "state": "IL",
+        "postalCode": "60091-2999"
+      },
+      {
+        "line": [
+          "1044 N FRANCISCO"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60622-2743"
       }
     ],
     "extension": [
