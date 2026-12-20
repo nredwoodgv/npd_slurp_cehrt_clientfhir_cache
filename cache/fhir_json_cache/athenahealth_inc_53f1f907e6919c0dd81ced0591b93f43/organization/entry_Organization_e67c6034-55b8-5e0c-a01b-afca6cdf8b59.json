@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538432711"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497986764"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1699392589"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285916254"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +22,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1538432711"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1285916254"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1821370891"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497986764"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -56,7 +56,7 @@
     "address": [
       {
         "line": [
-          "1 Medical Plaza Pl"
+          "1 MEDICAL PLAZA"
         ],
         "city": "MINDEN",
         "state": "LA",
@@ -72,12 +72,11 @@
       },
       {
         "line": [
-          "216 W Union Street",
-          "Ste A"
+          "911 MARGARET PL"
         ],
-        "city": "MINDEN",
+        "city": "SHREVEPORT",
         "state": "LA",
-        "postalCode": "71055-0125"
+        "postalCode": "71101-4347"
       },
       {
         "line": [
@@ -89,15 +88,16 @@
       },
       {
         "line": [
-          "911 MARGARET PL"
+          "101 Murrell Street",
+          "Suite 1"
         ],
-        "city": "SHREVEPORT",
+        "city": "MINDEN",
         "state": "LA",
-        "postalCode": "71101-4347"
+        "postalCode": "71055-3169"
       },
       {
         "line": [
-          "1111 Homer Road"
+          "1 Medical Plaza Pl"
         ],
         "city": "MINDEN",
         "state": "LA",
@@ -105,7 +105,7 @@
       },
       {
         "line": [
-          "1 MEDICAL PLAZA"
+          "1111 Homer Road"
         ],
         "city": "MINDEN",
         "state": "LA",
@@ -121,12 +121,12 @@
       },
       {
         "line": [
-          "101 Murrell Street",
-          "Suite 1"
+          "216 W Union Street",
+          "Ste A"
         ],
         "city": "MINDEN",
         "state": "LA",
-        "postalCode": "71055-3169"
+        "postalCode": "71055-0125"
       }
     ],
     "extension": [

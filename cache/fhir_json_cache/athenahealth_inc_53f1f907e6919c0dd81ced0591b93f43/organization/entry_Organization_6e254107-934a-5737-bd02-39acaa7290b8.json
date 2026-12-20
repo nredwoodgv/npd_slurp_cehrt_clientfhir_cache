@@ -14,21 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851510002"
+        "value": "1588738538"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588738538"
+        "value": "1851510002"
       }
     ],
     "address": [
       {
         "line": [
-          "421 CARRIAGE DR"
+          "252 Rural Acres Drive"
         ],
         "city": "BECKLEY",
         "state": "WV",
-        "postalCode": "25801-2805"
+        "postalCode": "25801-3503"
       },
       {
         "line": [
@@ -40,11 +40,19 @@
       },
       {
         "line": [
-          "202 Bill Baker Way"
+          "421 CARRIAGE DR"
         ],
         "city": "BECKLEY",
         "state": "WV",
-        "postalCode": "25801-3503"
+        "postalCode": "25801-2805"
+      },
+      {
+        "line": [
+          "430 Main Street W"
+        ],
+        "city": "OAK HILL",
+        "state": "WV",
+        "postalCode": "25901-3414"
       },
       {
         "line": [
@@ -56,14 +64,6 @@
       },
       {
         "line": [
-          "252 Rural Acres Drive"
-        ],
-        "city": "BECKLEY",
-        "state": "WV",
-        "postalCode": "25801-3503"
-      },
-      {
-        "line": [
           "1731 HARPER RD"
         ],
         "city": "BECKLEY",
@@ -72,11 +72,11 @@
       },
       {
         "line": [
-          "430 Main Street W"
+          "202 Bill Baker Way"
         ],
-        "city": "OAK HILL",
+        "city": "BECKLEY",
         "state": "WV",
-        "postalCode": "25901-3414"
+        "postalCode": "25801-3503"
       }
     ],
     "extension": [

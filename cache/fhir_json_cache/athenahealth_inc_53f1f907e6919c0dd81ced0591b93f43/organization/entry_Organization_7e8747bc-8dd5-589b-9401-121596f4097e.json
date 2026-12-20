@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598929135"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902043433"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881981033"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033294673"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598929135"
+        "value": "1033294673"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881981033"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,17 +40,17 @@
     "address": [
       {
         "line": [
-          "4323 Carothers Pkwy, STE 310"
+          "4323 Carothers Pkwy Ste 308"
         ],
-        "city": "FRANKLIN",
+        "city": "Franklin",
         "state": "TN",
         "postalCode": "37067-5918"
       },
       {
         "line": [
-          "4323 Carothers Pkwy Ste 308"
+          "4323 Carothers Pkwy, STE 310"
         ],
-        "city": "Franklin",
+        "city": "FRANKLIN",
         "state": "TN",
         "postalCode": "37067-5918"
       },

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891107553"
+        "value": "1295181956"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,15 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295181956"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619218575"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194216283"
+        "value": "1891107553"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -39,16 +31,24 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1245585991"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1194216283"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1619218575"
       }
     ],
     "address": [
       {
         "line": [
-          "421 N Rodeo Dr Ste Ph1"
+          "2121 Santa Monica Blvd"
         ],
-        "city": "BEVERLY HILLS",
+        "city": "SANTA MONICA",
         "state": "CA",
-        "postalCode": "90210-4531"
+        "postalCode": "90404-2303"
       },
       {
         "line": [
@@ -56,15 +56,16 @@
         ],
         "city": "LOS ANGELES",
         "state": "CA",
-        "postalCode": "90048-1865"
+        "postalCode": "90048-1804"
       },
       {
         "line": [
-          "421 N Rodeo Drive Penthouse 1"
+          "450 N ROXBURY DR",
+          "SUITE 500"
         ],
         "city": "BEVERLY HILLS",
         "state": "CA",
-        "postalCode": "90210-4531"
+        "postalCode": "90210-4226"
       },
       {
         "line": [
@@ -76,7 +77,8 @@
       },
       {
         "line": [
-          "421 N RODEO DR PH 1"
+          "421 N Rodeo",
+          "PH1"
         ],
         "city": "BEVERLY HILLS",
         "state": "CA",
@@ -92,16 +94,23 @@
       },
       {
         "line": [
-          "2121 Santa Monica Blvd"
+          "421 N Rodeo Dr Ste Ph1"
         ],
-        "city": "SANTA MONICA",
+        "city": "BEVERLY HILLS",
         "state": "CA",
-        "postalCode": "90404-2303"
+        "postalCode": "90210-4531"
       },
       {
         "line": [
-          "421 N Rodeo",
-          "PH1"
+          "421 N Rodeo Drive Penthouse 1"
+        ],
+        "city": "BEVERLY HILLS",
+        "state": "CA",
+        "postalCode": "90210-4531"
+      },
+      {
+        "line": [
+          "421 N RODEO DR PH 1"
         ],
         "city": "BEVERLY HILLS",
         "state": "CA",
@@ -113,7 +122,7 @@
         ],
         "city": "LOS ANGELES",
         "state": "CA",
-        "postalCode": "90048-1804"
+        "postalCode": "90048-1865"
       },
       {
         "line": [
@@ -127,15 +136,6 @@
         "line": [
           "450 N ROXBURY DR",
           "SUITE 520"
-        ],
-        "city": "BEVERLY HILLS",
-        "state": "CA",
-        "postalCode": "90210-4226"
-      },
-      {
-        "line": [
-          "450 N ROXBURY DR",
-          "SUITE 500"
         ],
         "city": "BEVERLY HILLS",
         "state": "CA",

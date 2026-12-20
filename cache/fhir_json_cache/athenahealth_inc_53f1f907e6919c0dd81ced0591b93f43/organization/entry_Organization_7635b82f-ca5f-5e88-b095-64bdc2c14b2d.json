@@ -14,6 +14,18 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1336456227"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588971477"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1508489782"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1629538491"
       },
       {
@@ -22,7 +34,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962025148"
+        "value": "1588997233"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,29 +42,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508489782"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588997233"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336456227"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588971477"
+        "value": "1962025148"
       }
     ],
     "address": [
       {
         "line": [
-          "1601 Trinity Street Suite 6"
+          "1601 Trinity Street, STOP A, Suite 9.901S"
         ],
-        "city": "AUSTIN",
+        "city": "Austin",
         "state": "TX",
-        "postalCode": "78712-1765"
+        "postalCode": "78712-1766"
       },
       {
         "line": [
@@ -65,8 +65,7 @@
       },
       {
         "line": [
-          "1601 Trinity St",
-          "Suite 1.106"
+          "1601 Trinity Street Suite 6"
         ],
         "city": "AUSTIN",
         "state": "TX",
@@ -82,11 +81,12 @@
       },
       {
         "line": [
-          "1601 Trinity Street, STOP A, Suite 9.901S"
+          "1601 Trinity St",
+          "Suite 1.106"
         ],
-        "city": "Austin",
+        "city": "AUSTIN",
         "state": "TX",
-        "postalCode": "78712-1766"
+        "postalCode": "78712-1765"
       }
     ],
     "extension": [

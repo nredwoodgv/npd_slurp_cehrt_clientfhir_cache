@@ -14,30 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3301 Matlock Rd"
-        ],
-        "city": "ARLINGTON",
-        "state": "TX",
-        "postalCode": "76015-2908"
-      },
-      {
-        "line": [
-          "900 8th Avenue"
-        ],
-        "city": "FORT WORTH",
-        "state": "TX",
-        "postalCode": "76104-3902"
-      },
       {
         "line": [
           "400 West Arbrook Blvd",
@@ -58,19 +42,11 @@
       },
       {
         "line": [
-          "3501 Matlock Rd"
+          "900 8th Avenue"
         ],
-        "city": "ARLINGTON",
+        "city": "FORT WORTH",
         "state": "TX",
-        "postalCode": "76015-3604"
-      },
-      {
-        "line": [
-          "400 W Arbrook Blvd"
-        ],
-        "city": "ARLINGTON",
-        "state": "TX",
-        "postalCode": "76014-3175"
+        "postalCode": "76104-3902"
       },
       {
         "line": [
@@ -90,11 +66,11 @@
       },
       {
         "line": [
-          "801 W Interstate 20"
+          "3301 Matlock Rd"
         ],
         "city": "ARLINGTON",
         "state": "TX",
-        "postalCode": "76017-5851"
+        "postalCode": "76015-2908"
       },
       {
         "line": [
@@ -103,6 +79,30 @@
         "city": "MANSFIELD",
         "state": "TX",
         "postalCode": "76063-7823"
+      },
+      {
+        "line": [
+          "801 W Interstate 20"
+        ],
+        "city": "ARLINGTON",
+        "state": "TX",
+        "postalCode": "76017-5851"
+      },
+      {
+        "line": [
+          "3501 Matlock Rd"
+        ],
+        "city": "ARLINGTON",
+        "state": "TX",
+        "postalCode": "76015-3604"
+      },
+      {
+        "line": [
+          "400 W Arbrook Blvd"
+        ],
+        "city": "ARLINGTON",
+        "state": "TX",
+        "postalCode": "76014-3175"
       }
     ],
     "extension": [

@@ -14,35 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629068531"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1063024578"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831764927"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346474996"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598713117"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336180165"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174769764"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235552746"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,67 +22,54 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992327845"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548250459"
+        "value": "1174769764"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1033175344"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1992327845"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1346474996"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1629068531"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1336180165"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598713117"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235552746"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831764927"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1548250459"
       }
     ],
     "address": [
       {
         "line": [
-          "122 OKATIE CENTER BLVD NORTHO",
-          "SUITE 210"
-        ],
-        "city": "OKATIE",
-        "state": "SC",
-        "postalCode": "29909-1003"
-      },
-      {
-        "line": [
-          "989 Ribaut Road",
-          "Suite 220"
+          "989 RIBAUT RD",
+          "STE 130"
         ],
         "city": "BEAUFORT",
         "state": "SC",
-        "postalCode": "29902-5481"
-      },
-      {
-        "line": [
-          "11 Todd Drive"
-        ],
-        "city": "BEAUFORT",
-        "state": "SC",
-        "postalCode": "29902-6113"
-      },
-      {
-        "line": [
-          "171 Ashley Avenue"
-        ],
-        "city": "CHARLESTON",
-        "state": "SC",
-        "postalCode": "29425-8908"
-      },
-      {
-        "line": [
-          "955 RIBAUT ROAD"
-        ],
-        "city": "BEAUFORT",
-        "state": "SC",
-        "postalCode": "29902-5441"
-      },
-      {
-        "line": [
-          "1624 PARIS AVE"
-        ],
-        "city": "PORT ROYAL",
-        "state": "SC",
-        "postalCode": "29935-2037"
+        "postalCode": "29902-5472"
       },
       {
         "line": [
@@ -122,11 +81,52 @@
       },
       {
         "line": [
-          "3039 Okatie Hwy"
+          "1810 RICHMOND DRIVE"
         ],
-        "city": "BLUFFTON",
+        "city": "PORT ROYAL",
         "state": "SC",
-        "postalCode": "29910-5101"
+        "postalCode": "29935-2015"
+      },
+      {
+        "line": [
+          "11 Todd Drive"
+        ],
+        "city": "BEAUFORT",
+        "state": "SC",
+        "postalCode": "29902-6113"
+      },
+      {
+        "line": [
+          "9 Sunset Blvd"
+        ],
+        "city": "BEAUFORT",
+        "state": "SC",
+        "postalCode": "29907-1465"
+      },
+      {
+        "line": [
+          "122 OKATIE CENTER BLVD NORTHO",
+          "SUITE 210"
+        ],
+        "city": "OKATIE",
+        "state": "SC",
+        "postalCode": "29909-1003"
+      },
+      {
+        "line": [
+          "1000 Medical Center Drive"
+        ],
+        "city": "HARDEEVILLE",
+        "state": "SC",
+        "postalCode": "29927-3446"
+      },
+      {
+        "line": [
+          "1624 Paris Ave"
+        ],
+        "city": "PORT ROYAL",
+        "state": "SC",
+        "postalCode": "29935-2037"
       },
       {
         "line": [
@@ -143,48 +143,15 @@
         ],
         "city": "PORT ROYAL",
         "state": "SC",
-        "postalCode": "29935-2105"
-      },
-      {
-        "line": [
-          "989 RIBAUT RD",
-          "STE 130"
-        ],
-        "city": "BEAUFORT",
-        "state": "SC",
-        "postalCode": "29902-5472"
-      },
-      {
-        "line": [
-          "955 Ribaut Road"
-        ],
-        "city": "BEAUFORT",
-        "state": "SC",
-        "postalCode": "29902-5441"
-      },
-      {
-        "line": [
-          "1624 Paris Ave"
-        ],
-        "city": "PORT ROYAL",
-        "state": "SC",
-        "postalCode": "29935-2037"
-      },
-      {
-        "line": [
-          "1810 RICHMOND DRIVE"
-        ],
-        "city": "PORT ROYAL",
-        "state": "SC",
         "postalCode": "29935-2015"
       },
       {
         "line": [
-          "800 Fording Island Road"
+          "NA"
         ],
-        "city": "BLUFFTON",
+        "city": "BEAUFORT",
         "state": "SC",
-        "postalCode": "29910-4845"
+        "postalCode": "29902-0110"
       },
       {
         "line": [
@@ -200,15 +167,39 @@
         ],
         "city": "PORT ROYAL",
         "state": "SC",
-        "postalCode": "29935-2015"
+        "postalCode": "29935-2105"
       },
       {
         "line": [
-          "1119 Pick Pocke Plantation Dr"
+          "955 Ribaut Road"
         ],
         "city": "BEAUFORT",
         "state": "SC",
-        "postalCode": "29902-3771"
+        "postalCode": "29902-5441"
+      },
+      {
+        "line": [
+          "1624 PARIS AVE"
+        ],
+        "city": "PORT ROYAL",
+        "state": "SC",
+        "postalCode": "29935-2037"
+      },
+      {
+        "line": [
+          "955 RIBAUT ROAD"
+        ],
+        "city": "BEAUFORT",
+        "state": "SC",
+        "postalCode": "29902-5441"
+      },
+      {
+        "line": [
+          "171 Ashley Avenue"
+        ],
+        "city": "CHARLESTON",
+        "state": "SC",
+        "postalCode": "29425-8908"
       },
       {
         "line": [
@@ -220,19 +211,20 @@
       },
       {
         "line": [
-          "9 Sunset Blvd"
+          "989 Ribaut Road",
+          "Suite 220"
         ],
         "city": "BEAUFORT",
         "state": "SC",
-        "postalCode": "29907-1465"
+        "postalCode": "29902-5481"
       },
       {
         "line": [
-          "NA"
+          "1119 Pick Pocke Plantation Dr"
         ],
         "city": "BEAUFORT",
         "state": "SC",
-        "postalCode": "29902-0110"
+        "postalCode": "29902-3771"
       },
       {
         "line": [
@@ -244,11 +236,19 @@
       },
       {
         "line": [
-          "1000 Medical Center Drive"
+          "800 Fording Island Road"
         ],
-        "city": "HARDEEVILLE",
+        "city": "BLUFFTON",
         "state": "SC",
-        "postalCode": "29927-3446"
+        "postalCode": "29910-4845"
+      },
+      {
+        "line": [
+          "3039 Okatie Hwy"
+        ],
+        "city": "BLUFFTON",
+        "state": "SC",
+        "postalCode": "29910-5101"
       }
     ],
     "extension": [

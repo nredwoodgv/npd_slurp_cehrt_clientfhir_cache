@@ -14,47 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861865107"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962877308"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1780059121"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497120836"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1609655646"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699140038"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1982079323"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881069227"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326749417"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124493564"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861857294"
+        "value": "1033228168"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -62,7 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508458563"
+        "value": "1861857294"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326749417"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881069227"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,11 +38,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124493564"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1679948012"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407221849"
+        "value": "1962877308"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -82,14 +54,50 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1699140038"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1508458563"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1982079323"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1528433968"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033228168"
+        "value": "1780059121"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861865107"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1609655646"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1407221849"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497120836"
       }
     ],
     "address": [
+      {
+        "line": [
+          "2122 MANCHESTER EXPRESSWAY"
+        ],
+        "city": "COLUMBUS",
+        "state": "GA",
+        "postalCode": "31904-6878"
+      },
       {
         "line": [
           "15517 SHOREBIRD LN"
@@ -109,27 +117,19 @@
       },
       {
         "line": [
-          "2122 MANCHESTER EXPY"
-        ],
-        "city": "COLUMBUS",
-        "state": "GA",
-        "postalCode": "31904-6878"
-      },
-      {
-        "line": [
-          "2122 MANCHESTER EXPRESSWAY"
-        ],
-        "city": "COLUMBUS",
-        "state": "GA",
-        "postalCode": "31904-6878"
-      },
-      {
-        "line": [
           "2300 MANCHESTER EXPY STE H202"
         ],
         "city": "COLUMBUS",
         "state": "GA",
         "postalCode": "31904-6803"
+      },
+      {
+        "line": [
+          "2122 MANCHESTER EXPY"
+        ],
+        "city": "COLUMBUS",
+        "state": "GA",
+        "postalCode": "31904-6878"
       }
     ],
     "extension": [

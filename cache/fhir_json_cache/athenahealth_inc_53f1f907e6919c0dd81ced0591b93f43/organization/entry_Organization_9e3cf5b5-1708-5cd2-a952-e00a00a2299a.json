@@ -14,30 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922439389"
+        "value": "1023467594"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023467594"
+        "value": "1922439389"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3901 W 15th St"
-        ],
-        "city": "PLANO",
-        "state": "TX",
-        "postalCode": "75075-7738"
-      },
-      {
-        "line": [
-          "50 W MAIN ST"
-        ],
-        "city": "LEWISVILLE",
-        "state": "TX",
-        "postalCode": "75057-3629"
-      },
       {
         "line": [
           "3316 Colorado Blvd"
@@ -45,14 +29,6 @@
         "city": "DENTON",
         "state": "TX",
         "postalCode": "76210-6864"
-      },
-      {
-        "line": [
-          "2850 E Highway 114"
-        ],
-        "city": "Trophy Club",
-        "state": "TX",
-        "postalCode": "76262-5302"
       },
       {
         "line": [
@@ -64,14 +40,6 @@
       },
       {
         "line": [
-          "3321 COLORADO BLVD"
-        ],
-        "city": "DENTON",
-        "state": "TX",
-        "postalCode": "76210-6817"
-      },
-      {
-        "line": [
           "123 Main St."
         ],
         "city": "NEW YORK",
@@ -80,7 +48,23 @@
       },
       {
         "line": [
-          "3901 W 15th st"
+          "500 W MAIN ST"
+        ],
+        "city": "LEWISVILLE",
+        "state": "TX",
+        "postalCode": "75057-3629"
+      },
+      {
+        "line": [
+          "3321 COLORADO BLVD"
+        ],
+        "city": "DENTON",
+        "state": "TX",
+        "postalCode": "76210-6817"
+      },
+      {
+        "line": [
+          "3901 W 15th St"
         ],
         "city": "PLANO",
         "state": "TX",
@@ -88,11 +72,27 @@
       },
       {
         "line": [
-          "500 W MAIN ST"
+          "2850 E Highway 114"
+        ],
+        "city": "Trophy Club",
+        "state": "TX",
+        "postalCode": "76262-5302"
+      },
+      {
+        "line": [
+          "50 W MAIN ST"
         ],
         "city": "LEWISVILLE",
         "state": "TX",
         "postalCode": "75057-3629"
+      },
+      {
+        "line": [
+          "3901 W 15th st"
+        ],
+        "city": "PLANO",
+        "state": "TX",
+        "postalCode": "75075-7738"
       }
     ],
     "extension": [

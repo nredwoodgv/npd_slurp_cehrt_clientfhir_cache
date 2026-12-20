@@ -14,21 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1134646276"
+        "value": "1063557189"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063557189"
+        "value": "1134646276"
       }
     ],
     "address": [
       {
         "line": [
-          "169 Riverside Dr"
+          "2660 Main Street"
         ],
-        "city": "BINGHAMTON",
+        "city": "WHITNEY POINT",
         "state": "NY",
-        "postalCode": "13905-4198"
+        "postalCode": "13862-2242"
       },
       {
         "line": [
@@ -36,80 +36,7 @@
         ],
         "city": "BINGHAMTON",
         "state": "NY",
-        "postalCode": "13905-4246"
-      },
-      {
-        "line": [
-          "33-57 Harrison St"
-        ],
-        "city": "JOHNSON CITY",
-        "state": "NY",
-        "postalCode": "13790-2107"
-      },
-      {
-        "line": [
-          "123 MAIN ST"
-        ],
-        "city": "BOSTON",
-        "state": "MA",
-        "postalCode": "02115-3533"
-      },
-      {
-        "line": [
-          "169 Riverside"
-        ],
-        "city": "BINGHAMTON",
-        "state": "NY",
         "postalCode": "13905-4198"
-      },
-      {
-        "line": [
-          "169 Riverside Drive"
-        ],
-        "city": "Binghamton",
-        "state": "NY",
-        "postalCode": "13905-4198"
-      },
-      {
-        "line": [
-          "169 Riverside Drive"
-        ],
-        "city": "Binghamton",
-        "state": "NY",
-        "postalCode": "13905-4246"
-      },
-      {
-        "line": [
-          "169 Riverside Drive"
-        ],
-        "city": "BINGHAMTON",
-        "state": "NY",
-        "postalCode": "13905-4246"
-      },
-      {
-        "line": [
-          "3101 Shippers Rd 106"
-        ],
-        "city": "VESTAL",
-        "state": "NY",
-        "postalCode": "13850-2003"
-      },
-      {
-        "line": [
-          "169 Riverside Drive"
-        ],
-        "city": "BINGHAMTON",
-        "state": "NY",
-        "postalCode": "13905-4198"
-      },
-      {
-        "line": [
-          "3101 SHIPPERS RD",
-          "STE 100"
-        ],
-        "city": "VESTAL",
-        "state": "NY",
-        "postalCode": "13850-2003"
       },
       {
         "line": [
@@ -129,19 +56,11 @@
       },
       {
         "line": [
-          "10-42 Mitchell Ave"
+          "33-57 Harrison St"
         ],
-        "city": "Binghamton",
+        "city": "JOHNSON CITY",
         "state": "NY",
-        "postalCode": "13903-1602"
-      },
-      {
-        "line": [
-          "505 Clubhouse Road"
-        ],
-        "city": "Vestal",
-        "state": "NY",
-        "postalCode": "13850-3736"
+        "postalCode": "13790-2107"
       },
       {
         "line": [
@@ -153,6 +72,14 @@
       },
       {
         "line": [
+          "3101 Shippers Rd 106"
+        ],
+        "city": "VESTAL",
+        "state": "NY",
+        "postalCode": "13850-2003"
+      },
+      {
+        "line": [
           "161 Riverside Dr, Ste 106"
         ],
         "city": "Binghamton",
@@ -161,15 +88,32 @@
       },
       {
         "line": [
-          "161 Riverside Drive Suite 106"
+          "10-42 Mitchell Ave"
         ],
         "city": "Binghamton",
         "state": "NY",
-        "postalCode": "13905-4246"
+        "postalCode": "13903-1602"
       },
       {
         "line": [
-          " 169 Riverside Drive"
+          "3101 SHIPPERS RD",
+          "STE 100"
+        ],
+        "city": "VESTAL",
+        "state": "NY",
+        "postalCode": "13850-2003"
+      },
+      {
+        "line": [
+          "169 Riverside"
+        ],
+        "city": "BINGHAMTON",
+        "state": "NY",
+        "postalCode": "13905-4198"
+      },
+      {
+        "line": [
+          "169 Riverside Drive"
         ],
         "city": "Binghamton",
         "state": "NY",
@@ -177,11 +121,11 @@
       },
       {
         "line": [
-          "2660 Main Street"
+          "169 Riverside Dr"
         ],
-        "city": "WHITNEY POINT",
+        "city": "BINGHAMTON",
         "state": "NY",
-        "postalCode": "13862-2242"
+        "postalCode": "13905-4246"
       },
       {
         "line": [
@@ -201,11 +145,67 @@
       },
       {
         "line": [
+          "105 W Sheedy Road"
+        ],
+        "city": "VESTAL",
+        "state": "NY",
+        "postalCode": "13850-3334"
+      },
+      {
+        "line": [
+          "169 Riverside Drive"
+        ],
+        "city": "BINGHAMTON",
+        "state": "NY",
+        "postalCode": "13905-4246"
+      },
+      {
+        "line": [
+          "161 Riverside Drive Suite 106"
+        ],
+        "city": "Binghamton",
+        "state": "NY",
+        "postalCode": "13905-4246"
+      },
+      {
+        "line": [
+          "169 Riverside Drive"
+        ],
+        "city": "Binghamton",
+        "state": "NY",
+        "postalCode": "13905-4246"
+      },
+      {
+        "line": [
+          "169 Riverside Drive"
+        ],
+        "city": "BINGHAMTON",
+        "state": "NY",
+        "postalCode": "13905-4198"
+      },
+      {
+        "line": [
+          "505 Clubhouse Road"
+        ],
+        "city": "Vestal",
+        "state": "NY",
+        "postalCode": "13850-3736"
+      },
+      {
+        "line": [
           "600 High Ave"
         ],
         "city": "ENDICOTT",
         "state": "NY",
         "postalCode": "13760-4789"
+      },
+      {
+        "line": [
+          "421 Plaza Drive"
+        ],
+        "city": "Vestal",
+        "state": "NY",
+        "postalCode": "13850-3658"
       },
       {
         "line": [
@@ -217,19 +217,19 @@
       },
       {
         "line": [
-          "105 W Sheedy Road"
+          "123 MAIN ST"
         ],
-        "city": "VESTAL",
-        "state": "NY",
-        "postalCode": "13850-3334"
+        "city": "BOSTON",
+        "state": "MA",
+        "postalCode": "02115-3533"
       },
       {
         "line": [
-          "421 Plaza Drive"
+          " 169 Riverside Drive"
         ],
-        "city": "Vestal",
+        "city": "Binghamton",
         "state": "NY",
-        "postalCode": "13850-3658"
+        "postalCode": "13905-4198"
       }
     ],
     "extension": [

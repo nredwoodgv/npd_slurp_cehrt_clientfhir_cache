@@ -14,29 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962040147"
+        "value": "1831717511"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831717511"
+        "value": "1962040147"
       }
     ],
     "address": [
       {
         "line": [
-          "325 IVYSTONE DRIVE"
+          "128 HUNTINGTON PLACE"
         ],
-        "city": "MACON",
+        "city": "BONAIRE",
         "state": "GA",
-        "postalCode": "31220-7633"
-      },
-      {
-        "line": [
-          "1601 WATSON BOULEVARD"
-        ],
-        "city": "WARNER ROBINS",
-        "state": "GA",
-        "postalCode": "31093-3431"
+        "postalCode": "31005-4746"
       },
       {
         "line": [
@@ -48,14 +40,6 @@
       },
       {
         "line": [
-          "331 CARILLON LANE"
-        ],
-        "city": "MACON",
-        "state": "GA",
-        "postalCode": "31210-9711"
-      },
-      {
-        "line": [
           "6689 CHRISWOOD DR"
         ],
         "city": "MACON",
@@ -64,27 +48,19 @@
       },
       {
         "line": [
-          "2042 BAKERS MILL ROAD"
-        ],
-        "city": "DACULA",
-        "state": "GA",
-        "postalCode": "30019-4636"
-      },
-      {
-        "line": [
-          "204 WESTBURY COURT"
+          "216 MILL POND CHASE"
         ],
         "city": "WARNER ROBINS",
         "state": "GA",
-        "postalCode": "31088-2621"
+        "postalCode": "31088-1654"
       },
       {
         "line": [
-          "128 HUNTINGTON PLACE"
+          "1601 WATSON BOULEVARD"
         ],
-        "city": "BONAIRE",
+        "city": "WARNER ROBINS",
         "state": "GA",
-        "postalCode": "31005-4746"
+        "postalCode": "31093-3431"
       },
       {
         "line": [
@@ -97,11 +73,35 @@
       },
       {
         "line": [
-          "216 MILL POND CHASE"
+          "331 CARILLON LANE"
+        ],
+        "city": "MACON",
+        "state": "GA",
+        "postalCode": "31210-9711"
+      },
+      {
+        "line": [
+          "325 IVYSTONE DRIVE"
+        ],
+        "city": "MACON",
+        "state": "GA",
+        "postalCode": "31220-7633"
+      },
+      {
+        "line": [
+          "204 WESTBURY COURT"
         ],
         "city": "WARNER ROBINS",
         "state": "GA",
-        "postalCode": "31088-1654"
+        "postalCode": "31088-2621"
+      },
+      {
+        "line": [
+          "2042 BAKERS MILL ROAD"
+        ],
+        "city": "DACULA",
+        "state": "GA",
+        "postalCode": "30019-4636"
       }
     ],
     "extension": [

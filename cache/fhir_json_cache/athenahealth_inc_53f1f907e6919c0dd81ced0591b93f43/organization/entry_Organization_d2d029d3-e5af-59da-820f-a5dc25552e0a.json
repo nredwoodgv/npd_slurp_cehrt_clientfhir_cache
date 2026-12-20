@@ -14,21 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       }
     ],
     "address": [
       {
         "line": [
-          "2551 ALMA RD"
+          "825 E Yellow Jacket Lane"
         ],
-        "city": "McKinney",
+        "city": "ROCKWALL",
         "state": "TX",
-        "postalCode": "75072-6567"
+        "postalCode": "75087-4818"
       },
       {
         "line": [
@@ -41,43 +41,11 @@
       },
       {
         "line": [
-          "3149 Medical Center Dr"
+          "6800 Scenic Dr"
         ],
-        "city": "MCKINNEY",
+        "city": "ROWLETT",
         "state": "TX",
-        "postalCode": "75069-0100"
-      },
-      {
-        "line": [
-          "1493 Richardson Dr"
-        ],
-        "city": "RICHARDSON",
-        "state": "TX",
-        "postalCode": "75080-4400"
-      },
-      {
-        "line": [
-          "4201 MEDICAL CENTER DR STE 290"
-        ],
-        "city": "MCKINNEY",
-        "state": "TX",
-        "postalCode": "75069-1765"
-      },
-      {
-        "line": [
-          "3930 Naaman School Rd STE C"
-        ],
-        "city": "GARLAND",
-        "state": "TX",
-        "postalCode": "75040-0968"
-      },
-      {
-        "line": [
-          "1192 T L TOWNSEND DR"
-        ],
-        "city": "ROCKWALL",
-        "state": "TX",
-        "postalCode": "75087-4917"
+        "postalCode": "75088-4552"
       },
       {
         "line": [
@@ -90,6 +58,14 @@
       },
       {
         "line": [
+          "3930 Naaman School Rd"
+        ],
+        "city": "GARLAND",
+        "state": "TX",
+        "postalCode": "75040-0968"
+      },
+      {
+        "line": [
           "7904 Chiesa Rd"
         ],
         "city": "ROWLETT",
@@ -98,11 +74,27 @@
       },
       {
         "line": [
-          "3361 Leigh Court"
+          "4201 MEDICAL CENTER DR STE 290"
         ],
-        "city": "SACHSE",
+        "city": "MCKINNEY",
         "state": "TX",
-        "postalCode": "75048-4461"
+        "postalCode": "75069-1765"
+      },
+      {
+        "line": [
+          "1601 ELDORADO PKWY"
+        ],
+        "city": "MCKINNEY",
+        "state": "TX",
+        "postalCode": "75069-7942"
+      },
+      {
+        "line": [
+          "3149 Medical Center Dr"
+        ],
+        "city": "MCKINNEY",
+        "state": "TX",
+        "postalCode": "75069-0100"
       },
       {
         "line": [
@@ -111,22 +103,6 @@
         "city": "SACHSE",
         "state": "TX",
         "postalCode": "75048-4619"
-      },
-      {
-        "line": [
-          "3325 W PLANO PKWY"
-        ],
-        "city": "PLANO",
-        "state": "TX",
-        "postalCode": "75075-8010"
-      },
-      {
-        "line": [
-          "825 E Yellow Jacket Lane"
-        ],
-        "city": "ROCKWALL",
-        "state": "TX",
-        "postalCode": "75087-4818"
       },
       {
         "line": [
@@ -139,15 +115,7 @@
       },
       {
         "line": [
-          "6800 Scenic Dr"
-        ],
-        "city": "ROWLETT",
-        "state": "TX",
-        "postalCode": "75088-4552"
-      },
-      {
-        "line": [
-          "3930 Naaman School Rd"
+          "3930 Naaman School Rd STE C"
         ],
         "city": "GARLAND",
         "state": "TX",
@@ -155,11 +123,11 @@
       },
       {
         "line": [
-          "1601 ELDORADO PKWY"
+          "3325 W PLANO PKWY"
         ],
-        "city": "MCKINNEY",
+        "city": "PLANO",
         "state": "TX",
-        "postalCode": "75069-7942"
+        "postalCode": "75075-8010"
       },
       {
         "line": [
@@ -168,6 +136,38 @@
         "city": "ROCKWALL",
         "state": "TX",
         "postalCode": "75032-7805"
+      },
+      {
+        "line": [
+          "1192 T L TOWNSEND DR"
+        ],
+        "city": "ROCKWALL",
+        "state": "TX",
+        "postalCode": "75087-4917"
+      },
+      {
+        "line": [
+          "3361 Leigh Court"
+        ],
+        "city": "SACHSE",
+        "state": "TX",
+        "postalCode": "75048-4461"
+      },
+      {
+        "line": [
+          "2551 ALMA RD"
+        ],
+        "city": "McKinney",
+        "state": "TX",
+        "postalCode": "75072-6567"
+      },
+      {
+        "line": [
+          "1493 Richardson Dr"
+        ],
+        "city": "RICHARDSON",
+        "state": "TX",
+        "postalCode": "75080-4400"
       }
     ],
     "extension": [

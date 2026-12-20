@@ -58,6 +58,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1111111111122"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1235741638"
       },
       {
@@ -343,6 +347,10 @@
       {
         "system": "phone",
         "value": "(423)698-1844"
+      },
+      {
+        "system": "phone",
+        "value": "(629)282-1350"
       },
       {
         "system": "phone",
@@ -708,6 +716,18 @@
         "city": "Chattanooga",
         "state": "TN",
         "postalCode": "37404",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1635 Blackman Road",
+          "Suite 201"
+        ],
+        "city": "Murfeesboro",
+        "state": "TN",
+        "postalCode": "37129",
         "country": "USA"
       },
       {

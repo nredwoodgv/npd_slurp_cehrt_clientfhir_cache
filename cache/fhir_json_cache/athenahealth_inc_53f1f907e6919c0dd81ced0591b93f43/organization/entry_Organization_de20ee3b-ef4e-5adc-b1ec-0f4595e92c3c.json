@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1245266337"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1528390507"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1063614923"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1245266337"
       }
     ],
     "address": [
@@ -36,16 +36,15 @@
       },
       {
         "line": [
-          "9119 S. Exchange"
+          "4440 95th St"
         ],
-        "city": "CHICAGO",
+        "city": "OAK LAWN",
         "state": "IL",
-        "postalCode": "60617-4225"
+        "postalCode": "60453-2600"
       },
       {
         "line": [
-          "9119 S. Exchange",
-          "340B00577200CF"
+          "9119 S. Exchange"
         ],
         "city": "CHICAGO",
         "state": "IL",
@@ -61,11 +60,12 @@
       },
       {
         "line": [
-          "4440 95th St"
+          "9119 S. Exchange",
+          "340B00577200CF"
         ],
-        "city": "OAK LAWN",
+        "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60453-2600"
+        "postalCode": "60617-4225"
       }
     ],
     "extension": [

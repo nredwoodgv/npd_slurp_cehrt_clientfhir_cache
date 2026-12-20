@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326072943"
+        "value": "1790103869"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790103869"
+        "value": "1326072943"
       }
     ],
     "address": [
@@ -29,22 +29,6 @@
         "city": "KYLE",
         "state": "TX",
         "postalCode": "78640-6164"
-      },
-      {
-        "line": [
-          "1602 Rock Prarie Rd Ste 220"
-        ],
-        "city": "College Station",
-        "state": "TX",
-        "postalCode": "77845-8306"
-      },
-      {
-        "line": [
-          "5301 Davis Lane  Suite 200A"
-        ],
-        "city": "Austin",
-        "state": "TX",
-        "postalCode": "78749-4062"
       },
       {
         "line": [
@@ -61,6 +45,22 @@
         "city": "Round Rock",
         "state": "TX",
         "postalCode": "78664-3903"
+      },
+      {
+        "line": [
+          "1602 Rock Prarie Rd Ste 220"
+        ],
+        "city": "College Station",
+        "state": "TX",
+        "postalCode": "77845-8306"
+      },
+      {
+        "line": [
+          "5301 Davis Lane  Suite 200A"
+        ],
+        "city": "Austin",
+        "state": "TX",
+        "postalCode": "78749-4062"
       }
     ],
     "extension": [

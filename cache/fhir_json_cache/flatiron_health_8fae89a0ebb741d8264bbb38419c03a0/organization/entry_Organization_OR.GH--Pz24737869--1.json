@@ -1446,10 +1446,6 @@
       },
       {
         "system": "phone",
-        "value": "(239)231-7260"
-      },
-      {
-        "system": "phone",
         "value": "(614)383-6000"
       },
       {
@@ -2062,10 +2058,6 @@
       },
       {
         "system": "phone",
-        "value": "(281)491-5511"
-      },
-      {
-        "system": "phone",
         "value": "(360)352-2900"
       },
       {
@@ -2087,10 +2079,6 @@
       {
         "system": "phone",
         "value": "(410)758-4030"
-      },
-      {
-        "system": "phone",
-        "value": "(501)508-7163"
       },
       {
         "system": "phone",
@@ -2610,10 +2598,6 @@
       },
       {
         "system": "phone",
-        "value": "(239)231-7258"
-      },
-      {
-        "system": "phone",
         "value": "(912)304-7013"
       },
       {
@@ -2639,6 +2623,10 @@
       {
         "system": "phone",
         "value": "(260)818-7001"
+      },
+      {
+        "system": "phone",
+        "value": "(239)231-7258"
       },
       {
         "system": "phone",
@@ -3006,7 +2994,19 @@
       },
       {
         "system": "phone",
+        "value": "(239)231-7260"
+      },
+      {
+        "system": "phone",
         "value": "(574)725-7025"
+      },
+      {
+        "system": "phone",
+        "value": "(501)508-7163"
+      },
+      {
+        "system": "phone",
+        "value": "(281)491-5511"
       }
     ],
     "address": [
@@ -3449,18 +3449,6 @@
         "city": "Elgin",
         "state": "IL",
         "postalCode": "60123",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "708 Goodlette",
-          "Suite 302"
-        ],
-        "city": "Naples",
-        "state": "FL",
-        "postalCode": "34102",
         "country": "USA"
       },
       {
@@ -5245,18 +5233,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "17520 W Grand Pkwy",
-          "Suite 460"
-        ],
-        "city": "sugar Land",
-        "state": "TX",
-        "postalCode": "77479",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "141 Lilly RD SE"
         ],
         "city": "Olympia",
@@ -5320,17 +5296,6 @@
         "city": "Centreville",
         "state": "MD",
         "postalCode": "21617",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "5620 West Markham Street"
-        ],
-        "city": "Little Rock",
-        "state": "AR",
-        "postalCode": "72205",
         "country": "USA"
       },
       {
@@ -7544,18 +7509,6 @@
         "city": "Spruce Pine",
         "state": "NC",
         "postalCode": "28777",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
-          "15455 Collier Blvd",
-          "Suite 101"
-        ],
-        "city": "Naples",
-        "state": "FL",
-        "postalCode": "34119",
         "country": "USA"
       },
       {
@@ -10579,11 +10532,24 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "5340 Holy Cross Pkwy"
+          "15455 Collier Blvd",
+          "Suite 101"
         ],
-        "city": "Mishawaka",
-        "state": "IN",
-        "postalCode": "46545",
+        "city": "Naples",
+        "state": "FL",
+        "postalCode": "34119",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "708 Goodlette",
+          "Suite 302"
+        ],
+        "city": "Naples",
+        "state": "FL",
+        "postalCode": "34102",
         "country": "USA"
       },
       {
@@ -10624,11 +10590,45 @@
         "use": "work",
         "type": "postal",
         "line": [
+          "5340 Holy Cross Pkwy"
+        ],
+        "city": "Mishawaka",
+        "state": "IN",
+        "postalCode": "46545",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
           "5340 holy Cross Pkwy"
         ],
         "city": "Mishawaka",
         "state": "IN",
         "postalCode": "46545",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "5620 West Markham Street"
+        ],
+        "city": "Little Rock",
+        "state": "AR",
+        "postalCode": "72205",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "17520 W Grand Pkwy",
+          "Suite 460"
+        ],
+        "city": "sugar Land",
+        "state": "TX",
+        "postalCode": "77479",
         "country": "USA"
       }
     ],

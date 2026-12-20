@@ -14,27 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396440244"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366496416"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184673790"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538681283"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942437991"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1134458789"
+        "value": "1841785607"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,7 +22,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1417812710"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1134458789"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1184673790"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1457758617"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1538681283"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,15 +46,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417812710"
+        "value": "1578024196"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831836816"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326656174"
+        "value": "1366496416"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -66,11 +58,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1841785607"
+        "value": "1396440244"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578024196"
+        "value": "1942437991"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326656174"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831836816"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -78,6 +78,15 @@
       }
     ],
     "address": [
+      {
+        "line": [
+          "435 S KINZER AVE",
+          "Suite 6"
+        ],
+        "city": "NEW HOLLAND",
+        "state": "PA",
+        "postalCode": "17557-8706"
+      },
       {
         "line": [
           "625 S Duke St"
@@ -88,19 +97,12 @@
       },
       {
         "line": [
-          "454 NEW HOLLAND AVE"
+          "50 E NEW ST",
+          "630 N Duke St"
         ],
         "city": "LANCASTER",
         "state": "PA",
-        "postalCode": "17602-2289"
-      },
-      {
-        "line": [
-          "304 N WATER ST"
-        ],
-        "city": "LANCASTER",
-        "state": "PA",
-        "postalCode": "17603-3374"
+        "postalCode": "17602-2074"
       },
       {
         "line": [
@@ -109,14 +111,6 @@
         "city": "COATESVILLE",
         "state": "PA",
         "postalCode": "19320-3590"
-      },
-      {
-        "line": [
-          "101 South 9th Street"
-        ],
-        "city": "LEBANON",
-        "state": "PA",
-        "postalCode": "17042-5108"
       },
       {
         "line": [
@@ -129,20 +123,11 @@
       },
       {
         "line": [
-          "435 S KINZER AVE",
-          "Suite 6"
-        ],
-        "city": "NEW HOLLAND",
-        "state": "PA",
-        "postalCode": "17557-8706"
-      },
-      {
-        "line": [
-          "30 N Ann St"
+          "555 N Duke St"
         ],
         "city": "LANCASTER",
         "state": "PA",
-        "postalCode": "17602-3063"
+        "postalCode": "17602-2250"
       },
       {
         "line": [
@@ -162,7 +147,8 @@
       },
       {
         "line": [
-          "584 Springville Road"
+          "435 South Kinzer Ave",
+          "Suite 6"
         ],
         "city": "NEW HOLLAND",
         "state": "PA",
@@ -170,20 +156,19 @@
       },
       {
         "line": [
-          "33 E FARNUM ST"
+          "30 N Ann St"
         ],
         "city": "LANCASTER",
         "state": "PA",
-        "postalCode": "17602-3540"
+        "postalCode": "17602-3063"
       },
       {
         "line": [
-          "50 E NEW ST",
-          "630 N Duke St"
+          "304 N WATER ST"
         ],
         "city": "LANCASTER",
         "state": "PA",
-        "postalCode": "17602-2074"
+        "postalCode": "17603-3374"
       },
       {
         "line": [
@@ -195,16 +180,15 @@
       },
       {
         "line": [
-          "555 N Duke St"
+          "454 NEW HOLLAND AVE"
         ],
         "city": "LANCASTER",
         "state": "PA",
-        "postalCode": "17602-2250"
+        "postalCode": "17602-2289"
       },
       {
         "line": [
-          "435 South Kinzer Ave",
-          "Suite 6"
+          "584 Springville Road"
         ],
         "city": "NEW HOLLAND",
         "state": "PA",
@@ -218,6 +202,22 @@
         "city": "DENVER",
         "state": "PA",
         "postalCode": "17517-0200"
+      },
+      {
+        "line": [
+          "101 South 9th Street"
+        ],
+        "city": "LEBANON",
+        "state": "PA",
+        "postalCode": "17042-5108"
+      },
+      {
+        "line": [
+          "33 E FARNUM ST"
+        ],
+        "city": "LANCASTER",
+        "state": "PA",
+        "postalCode": "17602-3540"
       }
     ],
     "extension": [

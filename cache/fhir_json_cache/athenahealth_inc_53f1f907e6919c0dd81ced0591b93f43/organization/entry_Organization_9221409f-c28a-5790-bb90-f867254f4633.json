@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366725418"
+        "value": "1003238635"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003238635"
+        "value": "1366725418"
       }
     ],
     "address": [
@@ -32,14 +32,6 @@
       },
       {
         "line": [
-          "176 N MAIN ST"
-        ],
-        "city": "SHAVERTOWN",
-        "state": "PA",
-        "postalCode": "18708-1121"
-      },
-      {
-        "line": [
           "1099 S TOWNSHIP BLVD"
         ],
         "city": "PITTSTON",
@@ -48,11 +40,11 @@
       },
       {
         "line": [
-          "111 W End Rd Ste 101"
+          "176 N MAIN ST"
         ],
-        "city": "WILKES BARRE",
+        "city": "SHAVERTOWN",
         "state": "PA",
-        "postalCode": "18706-5448"
+        "postalCode": "18708-1121"
       },
       {
         "line": [
@@ -61,6 +53,14 @@
         "city": "KINGSTON",
         "state": "PA",
         "postalCode": "18704-3702"
+      },
+      {
+        "line": [
+          "111 W End Rd Ste 101"
+        ],
+        "city": "WILKES BARRE",
+        "state": "PA",
+        "postalCode": "18706-5448"
       }
     ],
     "extension": [

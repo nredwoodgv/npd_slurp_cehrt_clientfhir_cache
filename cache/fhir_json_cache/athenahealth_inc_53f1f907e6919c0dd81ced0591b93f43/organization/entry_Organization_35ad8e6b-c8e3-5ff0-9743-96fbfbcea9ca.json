@@ -14,7 +14,19 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1063211944"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1447841945"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669150876"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1912598418"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,22 +38,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1912598418"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063211944"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669150876"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1538750039"
       }
     ],
     "address": [
+      {
+        "line": [
+          "287 MAIN ST"
+        ],
+        "city": "MOREAUVILLE",
+        "state": "LA",
+        "postalCode": "71355-2500"
+      },
+      {
+        "line": [
+          "150 SCHOOL LOOP RD"
+        ],
+        "city": "PLAUCHEVILLE",
+        "state": "LA",
+        "postalCode": "71362-2208"
+      },
       {
         "line": [
           "435 EVERGREEN ST"
@@ -52,11 +68,11 @@
       },
       {
         "line": [
-          "950 LEMOINE ST"
+          "430 W WADDIL ST"
         ],
-        "city": "COTTONPORT",
+        "city": "MARKSVILLE",
         "state": "LA",
-        "postalCode": "71327-3400"
+        "postalCode": "71351-2620"
       },
       {
         "line": [
@@ -65,6 +81,30 @@
         "city": "BUNKIE",
         "state": "LA",
         "postalCode": "71322-4301"
+      },
+      {
+        "line": [
+          "3366 HIGHWAY 107"
+        ],
+        "city": "EFFIE",
+        "state": "LA",
+        "postalCode": "71331-1729"
+      },
+      {
+        "line": [
+          "311 PERSHING AVE"
+        ],
+        "city": "BUNKIE",
+        "state": "LA",
+        "postalCode": "71322-2707"
+      },
+      {
+        "line": [
+          "950 LEMOINE ST"
+        ],
+        "city": "COTTONPORT",
+        "state": "LA",
+        "postalCode": "71327-3400"
       },
       {
         "line": [
@@ -92,51 +132,11 @@
       },
       {
         "line": [
-          "3366 HIGHWAY 107"
-        ],
-        "city": "EFFIE",
-        "state": "LA",
-        "postalCode": "71331-1729"
-      },
-      {
-        "line": [
-          "430 W WADDIL ST"
-        ],
-        "city": "MARKSVILLE",
-        "state": "LA",
-        "postalCode": "71351-2620"
-      },
-      {
-        "line": [
-          "311 PERSHING AVE"
-        ],
-        "city": "BUNKIE",
-        "state": "LA",
-        "postalCode": "71322-2707"
-      },
-      {
-        "line": [
           "5541 Hwy 1"
         ],
         "city": "MARKSVILLE",
         "state": "LA",
         "postalCode": "71351-4711"
-      },
-      {
-        "line": [
-          "150 SCHOOL LOOP RD"
-        ],
-        "city": "PLAUCHEVILLE",
-        "state": "LA",
-        "postalCode": "71362-2208"
-      },
-      {
-        "line": [
-          "287 MAIN ST"
-        ],
-        "city": "MOREAUVILLE",
-        "state": "LA",
-        "postalCode": "71355-2500"
       }
     ],
     "extension": [

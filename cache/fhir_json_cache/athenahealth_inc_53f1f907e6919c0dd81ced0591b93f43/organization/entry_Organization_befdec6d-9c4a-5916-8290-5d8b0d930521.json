@@ -14,54 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598710147"
+        "value": "1922868462"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922868462"
+        "value": "1598710147"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3098 OAK GROVE RD"
-        ],
-        "city": "POPLAR BLUFF",
-        "state": "MO",
-        "postalCode": "63901-8938"
-      },
-      {
-        "line": [
-          "3100 OAK GROVE RD"
-        ],
-        "city": "POPLAR BLUFF",
-        "state": "MO",
-        "postalCode": "63901-1573"
-      },
-      {
-        "line": [
-          "4000 MERIDIAN BLVD"
-        ],
-        "city": "FRANKLIN",
-        "state": "TN",
-        "postalCode": "37067-6325"
-      },
-      {
-        "line": [
-          "1000 W KINGSHIGHWAY STE 3"
-        ],
-        "city": "PARAGOULD",
-        "state": "AR",
-        "postalCode": "72450-4197"
-      },
-      {
-        "line": [
-          "2620 N WESTWOOD BLVD"
-        ],
-        "city": "POPLAR BLUFF",
-        "state": "MO",
-        "postalCode": "63901-3396"
-      },
       {
         "line": [
           "315 S OSTEOPATHY AVE"
@@ -69,6 +29,14 @@
         "city": "KIRKSVILLE",
         "state": "MO",
         "postalCode": "63501-6401"
+      },
+      {
+        "line": [
+          "1231 1ST ST STE 2"
+        ],
+        "city": "KENNETT",
+        "state": "MO",
+        "postalCode": "63857-2521"
       },
       {
         "line": [
@@ -80,11 +48,19 @@
       },
       {
         "line": [
-          "9009 Carothers"
+          "3100 OAK GROVE RD"
         ],
-        "city": "FRANKLIN",
-        "state": "TN",
-        "postalCode": "37064-0501"
+        "city": "POPLAR BLUFF",
+        "state": "MO",
+        "postalCode": "63901-1573"
+      },
+      {
+        "line": [
+          "1000 W KINGSHIGHWAY STE 3"
+        ],
+        "city": "PARAGOULD",
+        "state": "AR",
+        "postalCode": "72450-4197"
       },
       {
         "line": [
@@ -96,6 +72,30 @@
       },
       {
         "line": [
+          "4000 MERIDIAN BLVD"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postalCode": "37067-6325"
+      },
+      {
+        "line": [
+          "3098 OAK GROVE RD"
+        ],
+        "city": "POPLAR BLUFF",
+        "state": "MO",
+        "postalCode": "63901-8938"
+      },
+      {
+        "line": [
+          "9009 Carothers"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postalCode": "37064-0501"
+      },
+      {
+        "line": [
           "2360 KATY LN"
         ],
         "city": "POPLAR BLUFF",
@@ -104,11 +104,11 @@
       },
       {
         "line": [
-          "1231 1ST ST STE 2"
+          "2620 N WESTWOOD BLVD"
         ],
-        "city": "KENNETT",
+        "city": "POPLAR BLUFF",
         "state": "MO",
-        "postalCode": "63857-2521"
+        "postalCode": "63901-3396"
       }
     ],
     "extension": [

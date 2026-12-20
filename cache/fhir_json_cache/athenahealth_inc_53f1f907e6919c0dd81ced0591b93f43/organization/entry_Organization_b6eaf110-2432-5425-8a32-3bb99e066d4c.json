@@ -18,22 +18,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619517521"
+        "value": "1437536521"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437536521"
+        "value": "1619517521"
       }
     ],
     "address": [
-      {
-        "line": [
-          "9003 RESEDA BLVD STE 110"
-        ],
-        "city": "NORTHRIDGE",
-        "state": "CA",
-        "postalCode": "91324-3920"
-      },
       {
         "line": [
           "2975 SYCAMORE DR"
@@ -44,11 +36,19 @@
       },
       {
         "line": [
-          "1011 RANCHO CONEJO BLVD"
+          "6640 VAN NUYS BLVD STE 101"
         ],
-        "city": "NEWBURY PARK",
+        "city": "VAN NUYS",
         "state": "CA",
-        "postalCode": "91320-1718"
+        "postalCode": "91405-4679"
+      },
+      {
+        "line": [
+          "674 COUNTY SQUARE DR STE 105"
+        ],
+        "city": "VENTURA",
+        "state": "CA",
+        "postalCode": "93003-9014"
       },
       {
         "line": [
@@ -60,11 +60,20 @@
       },
       {
         "line": [
-          "674 COUNTY SQUARE DR STE 105"
+          "131 N EL MOLINO AVE STE 180"
         ],
-        "city": "VENTURA",
+        "city": "PASADENA",
         "state": "CA",
-        "postalCode": "93003-9014"
+        "postalCode": "91101-5601"
+      },
+      {
+        "line": [
+          "862 AEROVISTA PL",
+          "STE 210"
+        ],
+        "city": "SAN LUIS OBISPO",
+        "state": "CA",
+        "postalCode": "93401-8759"
       },
       {
         "line": [
@@ -77,19 +86,20 @@
       },
       {
         "line": [
-          "6640 VAN NUYS BLVD STE 101"
+          "1011 RANCHO CONEJO BLVD"
         ],
-        "city": "VAN NUYS",
+        "city": "NEWBURY PARK",
         "state": "CA",
-        "postalCode": "91405-4679"
+        "postalCode": "91320-1718"
       },
       {
         "line": [
-          "131 N EL MOLINO AVE STE 180"
+          "550 SAINT CHARLES DR",
+          "STE 101"
         ],
-        "city": "PASADENA",
+        "city": "THOUSAND OAKS",
         "state": "CA",
-        "postalCode": "91101-5601"
+        "postalCode": "91360-3971"
       },
       {
         "line": [
@@ -102,12 +112,11 @@
       },
       {
         "line": [
-          "862 AEROVISTA PL",
-          "STE 210"
+          "9003 RESEDA BLVD STE 110"
         ],
-        "city": "SAN LUIS OBISPO",
+        "city": "NORTHRIDGE",
         "state": "CA",
-        "postalCode": "93401-8759"
+        "postalCode": "91324-3920"
       }
     ],
     "extension": [

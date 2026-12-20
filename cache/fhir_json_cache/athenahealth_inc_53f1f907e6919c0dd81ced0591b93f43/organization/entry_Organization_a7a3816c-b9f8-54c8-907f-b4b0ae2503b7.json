@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215287362"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730437245"
+        "value": "1568727048"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,197 +22,29 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487902995"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073861431"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568727048"
+        "value": "1487902995"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730437245"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215287362"
       }
     ],
     "address": [
       {
         "line": [
-          "710 S. Lincoln Rd",
-          "710 S. Lincoln Rd"
-        ],
-        "city": "ESCANABA",
-        "state": "MI",
-        "postalCode": "49829-1292"
-      },
-      {
-        "line": [
-          "1414 W FAIR AVE"
-        ],
-        "city": "CAMBRIDGE",
-        "state": "MA",
-        "postalCode": "02142-3223"
-      },
-      {
-        "line": [
-          "850 W BARAGA AVE"
+          "850 W BARAGA AVE, STE 12"
         ],
         "city": "MARQUETTE",
         "state": "MI",
         "postalCode": "49855-4550"
-      },
-      {
-        "line": [
-          "3401 LUDINGTON ST"
-        ],
-        "city": "ESCANABA",
-        "state": "MI",
-        "postalCode": "49829-1300"
-      },
-      {
-        "line": [
-          "901 Lakeshore Drive"
-        ],
-        "city": "ISHPEMING",
-        "state": "MI",
-        "postalCode": "49849-1367"
-      },
-      {
-        "line": [
-          "1400 W ICE LAKE RD"
-        ],
-        "city": "IRON RIVER",
-        "state": "MI",
-        "postalCode": "49935-9526"
-      },
-      {
-        "line": [
-          "850 W BARAGA AVE, STE 32"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-4550"
-      },
-      {
-        "line": [
-          "5089 US 41 SOUTH"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-9001"
-      },
-      {
-        "line": [
-          "1414 W FAIR AVE",
-          "SUITE 250"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-5406"
-      },
-      {
-        "line": [
-          "1414 W FAIR AVE",
-          "STE 249"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-2675"
-      },
-      {
-        "line": [
-          "7870 US 2"
-        ],
-        "city": "MANISTIQUE",
-        "state": "MI",
-        "postalCode": "49854-8992"
-      },
-      {
-        "line": [
-          "500 Campus Dr."
-        ],
-        "city": "HANCOCK",
-        "state": "MI",
-        "postalCode": "49930-1452"
-      },
-      {
-        "line": [
-          "850 W BARAGA AVE STE 31"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-4550"
-      },
-      {
-        "line": [
-          "1"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-2675"
-      },
-      {
-        "line": [
-          "1721 S. Stephenson Ave."
-        ],
-        "city": "IRON MOUNTAIN",
-        "state": "MI",
-        "postalCode": "49801-3637"
-      },
-      {
-        "line": [
-          "901 Lakeshore Dr."
-        ],
-        "city": "ISHPEMING",
-        "state": "MI",
-        "postalCode": "49849-1367"
-      },
-      {
-        "line": [
-          "7870 W. US Hwy 2"
-        ],
-        "city": "MANISTIQUE",
-        "state": "MI",
-        "postalCode": "49854-8992"
-      },
-      {
-        "line": [
-          "39 W SEPARATION CANYON TRL"
-        ],
-        "city": "FLAGSTAFF",
-        "state": "AZ",
-        "postalCode": "86005-8363"
-      },
-      {
-        "line": [
-          "850 W BARAGA AVE, STE 10"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-4550"
-      },
-      {
-        "line": [
-          "500 Campus Drive"
-        ],
-        "city": "HANCOCK",
-        "state": "MI",
-        "postalCode": "49930-1452"
-      },
-      {
-        "line": [
-          "1414 W FAIR AVE",
-          "STE 211"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-2675"
-      },
-      {
-        "line": [
-          "850 W. Baraga Ave."
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-2736"
       },
       {
         "line": [
@@ -228,7 +56,7 @@
       },
       {
         "line": [
-          "850 W BARAGA AVE, STE 12"
+          "850 W BARAGA AVE"
         ],
         "city": "MARQUETTE",
         "state": "MI",
@@ -236,28 +64,19 @@
       },
       {
         "line": [
-          "1400 W WASHINGTON ST"
+          "1721 S. Stephenson Ave."
         ],
-        "city": "MARQUETTE",
+        "city": "IRON MOUNTAIN",
         "state": "MI",
-        "postalCode": "49855-3116"
+        "postalCode": "49801-3637"
       },
       {
         "line": [
-          "850 W BARAGA AVE",
-          "SUITE 32"
+          "7870 W. US Hwy 2"
         ],
-        "city": "MARQUETTE",
+        "city": "MANISTIQUE",
         "state": "MI",
-        "postalCode": "49855-4550"
-      },
-      {
-        "line": [
-          "44 EVERSON WAY"
-        ],
-        "city": "BALLSTON SPA",
-        "state": "NY",
-        "postalCode": "12020-2240"
+        "postalCode": "49854-8992"
       },
       {
         "line": [
@@ -269,37 +88,35 @@
       },
       {
         "line": [
-          "1500 Sand Point Road"
+          "7870 US 2"
         ],
-        "city": "MUNISING",
+        "city": "MANISTIQUE",
         "state": "MI",
-        "postalCode": "49862-1406"
+        "postalCode": "49854-8992"
       },
       {
         "line": [
-          "101 PARRISH CHURCH LN"
+          "N10561 GRANDVIEW LN"
         ],
-        "city": "YORKTOWN",
-        "state": "VA",
-        "postalCode": "23693-3145"
+        "city": "IRONWOOD",
+        "state": "MI",
+        "postalCode": "49938-9622"
       },
       {
         "line": [
-          "1414 W FAIR AVE",
-          "STE 344"
+          "850 W BARAGA AVE STE 31"
         ],
         "city": "MARQUETTE",
         "state": "MI",
-        "postalCode": "49855-2675"
+        "postalCode": "49855-4550"
       },
       {
         "line": [
-          "1415 2ND ST",
-          "UNIT 407"
+          "1400 W ICE LAKE RD"
         ],
-        "city": "SARASOTA",
-        "state": "FL",
-        "postalCode": "34236-5103"
+        "city": "IRON RIVER",
+        "state": "MI",
+        "postalCode": "49935-9526"
       },
       {
         "line": [
@@ -308,6 +125,14 @@
         "city": "MARQUETTE",
         "state": "MI",
         "postalCode": "49855-2675"
+      },
+      {
+        "line": [
+          "1500 Sand Point Road"
+        ],
+        "city": "MUNISING",
+        "state": "MI",
+        "postalCode": "49862-1406"
       },
       {
         "line": [
@@ -320,14 +145,6 @@
       },
       {
         "line": [
-          "1414 W. Fair Ave., Suite 249"
-        ],
-        "city": "MARQUETTE",
-        "state": "MI",
-        "postalCode": "49855-5406"
-      },
-      {
-        "line": [
           "500 OSBORN BLVD"
         ],
         "city": "SAULT SAINTE MARIE",
@@ -336,11 +153,37 @@
       },
       {
         "line": [
-          "N10561 GRANDVIEW LN"
+          "850 W BARAGA AVE",
+          "SUITE 32"
         ],
-        "city": "IRONWOOD",
+        "city": "MARQUETTE",
         "state": "MI",
-        "postalCode": "49938-9622"
+        "postalCode": "49855-4550"
+      },
+      {
+        "line": [
+          "101 PARRISH CHURCH LN"
+        ],
+        "city": "YORKTOWN",
+        "state": "VA",
+        "postalCode": "23693-3145"
+      },
+      {
+        "line": [
+          "1414 W FAIR AVE",
+          "STE 211"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-2675"
+      },
+      {
+        "line": [
+          "1400 W WASHINGTON ST"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-3116"
       },
       {
         "line": [
@@ -353,7 +196,83 @@
       },
       {
         "line": [
-          "850 W BARAGA AVE, STE 31"
+          "1414 W FAIR AVE",
+          "STE 249"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-2675"
+      },
+      {
+        "line": [
+          "1414 W FAIR AVE",
+          "STE 344"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-2675"
+      },
+      {
+        "line": [
+          "5089 US 41 SOUTH"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-9001"
+      },
+      {
+        "line": [
+          "901 Lakeshore Drive"
+        ],
+        "city": "ISHPEMING",
+        "state": "MI",
+        "postalCode": "49849-1367"
+      },
+      {
+        "line": [
+          "500 Campus Dr."
+        ],
+        "city": "HANCOCK",
+        "state": "MI",
+        "postalCode": "49930-1452"
+      },
+      {
+        "line": [
+          "901 Lakeshore Dr."
+        ],
+        "city": "ISHPEMING",
+        "state": "MI",
+        "postalCode": "49849-1367"
+      },
+      {
+        "line": [
+          "710 S. Lincoln Rd",
+          "710 S. Lincoln Rd"
+        ],
+        "city": "ESCANABA",
+        "state": "MI",
+        "postalCode": "49829-1292"
+      },
+      {
+        "line": [
+          "500 Campus Drive"
+        ],
+        "city": "HANCOCK",
+        "state": "MI",
+        "postalCode": "49930-1452"
+      },
+      {
+        "line": [
+          "510 Ashmun Street"
+        ],
+        "city": "SAULT SAINTE MARIE",
+        "state": "MI",
+        "postalCode": "49783-1964"
+      },
+      {
+        "line": [
+          "850 W. BARAGA AVENUE",
+          "SUITE 20"
         ],
         "city": "MARQUETTE",
         "state": "MI",
@@ -361,8 +280,47 @@
       },
       {
         "line": [
-          "850 W. BARAGA AVENUE",
-          "SUITE 20"
+          "1414 W. Fair Ave., Suite 249"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-5406"
+      },
+      {
+        "line": [
+          "205 OSCEOLA ST"
+        ],
+        "city": "CALUMET",
+        "state": "MI",
+        "postalCode": "49913-2134"
+      },
+      {
+        "line": [
+          "3401 LUDINGTON ST"
+        ],
+        "city": "ESCANABA",
+        "state": "MI",
+        "postalCode": "49829-1300"
+      },
+      {
+        "line": [
+          "850 W. Baraga Ave."
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-2736"
+      },
+      {
+        "line": [
+          "710 S LINCOLN RD; STE 700"
+        ],
+        "city": "ESCANABA",
+        "state": "MI",
+        "postalCode": "49829-1292"
+      },
+      {
+        "line": [
+          "850 W BARAGA AVE, STE 31"
         ],
         "city": "MARQUETTE",
         "state": "MI",
@@ -378,6 +336,22 @@
       },
       {
         "line": [
+          "850 W BARAGA AVE, STE 10"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-4550"
+      },
+      {
+        "line": [
+          "850 W BARAGA AVE, STE 32"
+        ],
+        "city": "MARQUETTE",
+        "state": "MI",
+        "postalCode": "49855-4550"
+      },
+      {
+        "line": [
           "405 US 41 EAST"
         ],
         "city": "NEGAUNEE",
@@ -386,19 +360,36 @@
       },
       {
         "line": [
-          "510 Ashmun Street"
+          "1414 W FAIR AVE",
+          "SUITE 250"
         ],
-        "city": "SAULT SAINTE MARIE",
+        "city": "MARQUETTE",
         "state": "MI",
-        "postalCode": "49783-1964"
+        "postalCode": "49855-5406"
       },
       {
         "line": [
-          "205 OSCEOLA ST"
+          "1"
         ],
-        "city": "CALUMET",
+        "city": "MARQUETTE",
         "state": "MI",
-        "postalCode": "49913-2134"
+        "postalCode": "49855-2675"
+      },
+      {
+        "line": [
+          "1820 SW ALEDO LN APT 2101"
+        ],
+        "city": "PORT SAINT LUCIE",
+        "state": "FL",
+        "postalCode": "34953-4124"
+      },
+      {
+        "line": [
+          "39 W SEPARATION CANYON TRL"
+        ],
+        "city": "FLAGSTAFF",
+        "state": "AZ",
+        "postalCode": "86005-8363"
       },
       {
         "line": [
@@ -410,19 +401,28 @@
       },
       {
         "line": [
-          "710 S LINCOLN RD; STE 700"
+          "1415 2ND ST",
+          "UNIT 407"
         ],
-        "city": "ESCANABA",
-        "state": "MI",
-        "postalCode": "49829-1292"
+        "city": "SARASOTA",
+        "state": "FL",
+        "postalCode": "34236-5103"
       },
       {
         "line": [
-          "1820 SW ALEDO LN APT 2101"
+          "1414 W FAIR AVE"
         ],
-        "city": "PORT SAINT LUCIE",
-        "state": "FL",
-        "postalCode": "34953-4124"
+        "city": "CAMBRIDGE",
+        "state": "MA",
+        "postalCode": "02142-3223"
+      },
+      {
+        "line": [
+          "44 EVERSON WAY"
+        ],
+        "city": "BALLSTON SPA",
+        "state": "NY",
+        "postalCode": "12020-2240"
       }
     ],
     "extension": [

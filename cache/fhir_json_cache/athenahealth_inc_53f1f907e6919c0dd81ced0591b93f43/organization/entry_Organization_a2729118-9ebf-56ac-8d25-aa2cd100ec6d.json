@@ -14,23 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861118846"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548739170"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285388546"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1316253875"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598225021"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,18 +22,34 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598225021"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1548739170"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396201000"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861118846"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1285388546"
       }
     ],
     "address": [
       {
         "line": [
-          "655 Main Street",
-          "Suite 2"
+          "4923 Ogletown Stanton Road",
+          "Suite 110"
         ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-2225"
+        "city": "NEWARK",
+        "state": "DE",
+        "postalCode": "19713-2012"
       },
       {
         "line": [
@@ -69,12 +69,12 @@
       },
       {
         "line": [
-          "409 Alfred St",
-          "Units 4 & 5"
+          "655 Main Street",
+          "Suite 2"
         ],
-        "city": "BIDDEFORD",
-        "state": "ME",
-        "postalCode": "04005-3756"
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2225"
       },
       {
         "line": [
@@ -86,28 +86,21 @@
       },
       {
         "line": [
-          "17 Catherine Street"
+          "31 Lower Main Street",
+          "Suite 3"
         ],
-        "city": "SAINT ALBANS",
+        "city": "MORRISVILLE",
         "state": "VT",
-        "postalCode": "05478-2205"
+        "postalCode": "05661-6100"
       },
       {
         "line": [
-          "4923 Ogletown Stanton Road",
-          "Suite 110"
+          "41 Acme Rd",
+          "Suite 3"
         ],
-        "city": "NEWARK",
-        "state": "DE",
-        "postalCode": "19713-2012"
-      },
-      {
-        "line": [
-          "50 Union St"
-        ],
-        "city": "WEST SPRINGFIELD",
-        "state": "MA",
-        "postalCode": "01089-3317"
+        "city": "BREWER",
+        "state": "ME",
+        "postalCode": "04412-1543"
       },
       {
         "line": [
@@ -129,6 +122,14 @@
       },
       {
         "line": [
+          "17 Catherine Street"
+        ],
+        "city": "SAINT ALBANS",
+        "state": "VT",
+        "postalCode": "05478-2205"
+      },
+      {
+        "line": [
           "214 Main St"
         ],
         "city": "VERGENNES",
@@ -137,21 +138,20 @@
       },
       {
         "line": [
-          "41 Acme Rd",
-          "Suite 3"
+          "409 Alfred St",
+          "Units 4 & 5"
         ],
-        "city": "BREWER",
+        "city": "BIDDEFORD",
         "state": "ME",
-        "postalCode": "04412-1543"
+        "postalCode": "04005-3756"
       },
       {
         "line": [
-          "31 Lower Main Street",
-          "Suite 3"
+          "50 Union St"
         ],
-        "city": "MORRISVILLE",
-        "state": "VT",
-        "postalCode": "05661-6100"
+        "city": "WEST SPRINGFIELD",
+        "state": "MA",
+        "postalCode": "01089-3317"
       }
     ],
     "extension": [

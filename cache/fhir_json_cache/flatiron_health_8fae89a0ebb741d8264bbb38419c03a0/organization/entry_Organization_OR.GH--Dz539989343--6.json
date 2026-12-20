@@ -26,6 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013326362"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000000000"
       },
       {
@@ -67,6 +71,10 @@
       {
         "system": "phone",
         "value": "(361)887-0067"
+      },
+      {
+        "system": "phone",
+        "value": "(541)229-4070"
       },
       {
         "system": "phone",
@@ -145,6 +153,17 @@
         "city": "Corpus Christi",
         "state": "TX",
         "postalCode": "78412",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "2880 NW Stewart Pkwy Ste 300"
+        ],
+        "city": "Roseburg",
+        "state": "OR",
+        "postalCode": "97471",
         "country": "USA"
       },
       {

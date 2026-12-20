@@ -14,22 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750560009"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225348584"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1558588772"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750560009"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1861400095"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1225348584"
       }
     ],
     "address": [
+      {
+        "line": [
+          "20300 FORT ST"
+        ],
+        "city": "RIVERVIEW",
+        "state": "MI",
+        "postalCode": "48193-4560"
+      },
       {
         "line": [
           "5050 TOUHY AVE"
@@ -40,28 +48,11 @@
       },
       {
         "line": [
-          "908 W ARYGLE"
+          "28050 GRAND RIVER AVE"
         ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60640-3894"
-      },
-      {
-        "line": [
-          "105 WATER ST"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-2148"
-      },
-      {
-        "line": [
-          "835 MASON ST",
-          "Suite C350"
-        ],
-        "city": "DEARBORN",
+        "city": "FARMINGTON HILLS",
         "state": "MI",
-        "postalCode": "48124-2231"
+        "postalCode": "48336-5919"
       },
       {
         "line": [
@@ -73,19 +64,19 @@
       },
       {
         "line": [
-          "39312 Woodward Ave"
+          "43494 WOODWARD AVE STE 208"
         ],
         "city": "BLOOMFIELD HILLS",
         "state": "MI",
-        "postalCode": "48304-5007"
+        "postalCode": "48302-5054"
       },
       {
         "line": [
-          "909 W Maple Rd, Ste 100"
+          "900 COOK RD"
         ],
-        "city": "CLAWSON",
+        "city": "GROSSE POINTE",
         "state": "MI",
-        "postalCode": "48017-1000"
+        "postalCode": "48236-2739"
       },
       {
         "line": [
@@ -97,19 +88,27 @@
       },
       {
         "line": [
-          "43494 WOODWARD AVE STE 208"
+          "39312 Woodward Ave"
         ],
         "city": "BLOOMFIELD HILLS",
         "state": "MI",
-        "postalCode": "48302-5054"
+        "postalCode": "48304-5007"
       },
       {
         "line": [
-          "20300 FORT ST"
+          "909 W MAPLE RD STE 111"
         ],
-        "city": "RIVERVIEW",
+        "city": "CLAWSON",
         "state": "MI",
-        "postalCode": "48193-4560"
+        "postalCode": "48017-1000"
+      },
+      {
+        "line": [
+          "9912 E Grand River Rd, Ste 1000"
+        ],
+        "city": "BRIGHTON",
+        "state": "MI",
+        "postalCode": "48116-1994"
       },
       {
         "line": [
@@ -129,6 +128,23 @@
       },
       {
         "line": [
+          "909 W Maple Rd, Ste 100"
+        ],
+        "city": "CLAWSON",
+        "state": "MI",
+        "postalCode": "48017-1000"
+      },
+      {
+        "line": [
+          "835 MASON ST",
+          "Suite C350"
+        ],
+        "city": "DEARBORN",
+        "state": "MI",
+        "postalCode": "48124-2231"
+      },
+      {
+        "line": [
           "33400 6 MILE RD STE B"
         ],
         "city": "LIVONIA",
@@ -137,11 +153,11 @@
       },
       {
         "line": [
-          "9912 E Grand River Rd, Ste 1000"
+          "120 DODGE AVE"
         ],
-        "city": "BRIGHTON",
-        "state": "MI",
-        "postalCode": "48116-1994"
+        "city": "EVANSTON",
+        "state": "IL",
+        "postalCode": "60202-3622"
       },
       {
         "line": [
@@ -153,35 +169,19 @@
       },
       {
         "line": [
-          "909 W MAPLE RD STE 111"
+          "908 W ARYGLE"
         ],
-        "city": "CLAWSON",
-        "state": "MI",
-        "postalCode": "48017-1000"
-      },
-      {
-        "line": [
-          "900 COOK RD"
-        ],
-        "city": "GROSSE POINTE",
-        "state": "MI",
-        "postalCode": "48236-2739"
-      },
-      {
-        "line": [
-          "28050 GRAND RIVER AVE"
-        ],
-        "city": "FARMINGTON HILLS",
-        "state": "MI",
-        "postalCode": "48336-5919"
-      },
-      {
-        "line": [
-          "120 DODGE AVE"
-        ],
-        "city": "EVANSTON",
+        "city": "CHICAGO",
         "state": "IL",
-        "postalCode": "60202-3622"
+        "postalCode": "60640-3894"
+      },
+      {
+        "line": [
+          "105 WATER ST"
+        ],
+        "city": "PLYMOUTH",
+        "state": "IN",
+        "postalCode": "46563-2148"
       }
     ],
     "extension": [

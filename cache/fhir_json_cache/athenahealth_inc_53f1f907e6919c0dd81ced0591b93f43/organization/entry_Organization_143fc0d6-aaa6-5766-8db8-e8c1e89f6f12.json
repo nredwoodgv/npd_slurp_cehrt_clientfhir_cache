@@ -18,15 +18,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1306137070"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1134137573"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1801127576"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306137070"
       }
     ],
     "address": [
@@ -41,6 +41,14 @@
       },
       {
         "line": [
+          "236 South Main Street"
+        ],
+        "city": "ARLINGTON",
+        "state": "VA",
+        "postalCode": "22203-1824"
+      },
+      {
+        "line": [
           "5665 Riverdale Ave"
         ],
         "city": "ARLINGTON",
@@ -49,11 +57,51 @@
       },
       {
         "line": [
+          "1381 White Plains Road\t"
+        ],
+        "city": "BRONX",
+        "state": "NY",
+        "postalCode": "10462-4101"
+      },
+      {
+        "line": [
+          "643 Route 211"
+        ],
+        "city": "MIDDLETOWN",
+        "state": "NY",
+        "postalCode": "10941-1749"
+      },
+      {
+        "line": [
           "2710 Long Beach Rd"
         ],
         "city": "ARLINGTON",
         "state": "VA",
         "postalCode": "22203-1824"
+      },
+      {
+        "line": [
+          "8989 Union TPKE"
+        ],
+        "city": "ARLINGTON",
+        "state": "VA",
+        "postalCode": "22203-1824"
+      },
+      {
+        "line": [
+          "5665 Riverdale Ave"
+        ],
+        "city": "BRONX",
+        "state": "NY",
+        "postalCode": "10471-2105"
+      },
+      {
+        "line": [
+          "3231 East Tremont Ave"
+        ],
+        "city": "BRONX",
+        "state": "NY",
+        "postalCode": "10461-5707"
       },
       {
         "line": [
@@ -67,41 +115,9 @@
         "line": [
           "909 Midland Ave"
         ],
-        "city": "ARLINGTON",
-        "state": "VA",
-        "postalCode": "22203-1824"
-      },
-      {
-        "line": [
-          "643 Route 211"
-        ],
-        "city": "MIDDLETOWN",
+        "city": "YONKERS",
         "state": "NY",
-        "postalCode": "10941-1749"
-      },
-      {
-        "line": [
-          "5665 Riverdale Ave"
-        ],
-        "city": "BRONX",
-        "state": "NY",
-        "postalCode": "10471-2105"
-      },
-      {
-        "line": [
-          "2304 Eastchester Rd"
-        ],
-        "city": "BRONX",
-        "state": "NY",
-        "postalCode": "10469-5911"
-      },
-      {
-        "line": [
-          "3231 East Tremont Ave\t"
-        ],
-        "city": "BRONX",
-        "state": "NY",
-        "postalCode": "10461-5707"
+        "postalCode": "10704-1092"
       },
       {
         "line": [
@@ -114,15 +130,7 @@
       },
       {
         "line": [
-          "909 Midland Ave"
-        ],
-        "city": "YONKERS",
-        "state": "NY",
-        "postalCode": "10704-1092"
-      },
-      {
-        "line": [
-          "8989 Union TPKE"
+          "643 Route 211"
         ],
         "city": "ARLINGTON",
         "state": "VA",
@@ -130,19 +138,43 @@
       },
       {
         "line": [
-          "3231 East Tremont Ave"
+          "808A Hicksville Road"
         ],
-        "city": "BRONX",
-        "state": "NY",
-        "postalCode": "10461-5707"
+        "city": "ARLINGTON",
+        "state": "VA",
+        "postalCode": "22203-1824"
       },
       {
         "line": [
-          "808A Hicksville Road"
+          "1381 White Plains Road"
         ],
-        "city": "MASSAPEQUA",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "postalCode": "22203-1824"
+      },
+      {
+        "line": [
+          "8989 Union TPKE"
+        ],
+        "city": "Glendale",
         "state": "NY",
-        "postalCode": "11758-7465"
+        "postalCode": "11385-8010"
+      },
+      {
+        "line": [
+          "1381 White Plains Road"
+        ],
+        "city": "BRONX",
+        "state": "NY",
+        "postalCode": "10462-4101"
+      },
+      {
+        "line": [
+          "2304 Eastchester Rd"
+        ],
+        "city": "BRONX",
+        "state": "NY",
+        "postalCode": "10469-5911"
       },
       {
         "line": [
@@ -154,7 +186,16 @@
       },
       {
         "line": [
-          "643 Route 211"
+          "50 Glen Cove Road",
+          "Suite 1B"
+        ],
+        "city": "GREENVALE",
+        "state": "NY",
+        "postalCode": "11548-1005"
+      },
+      {
+        "line": [
+          "909 Midland Ave"
         ],
         "city": "ARLINGTON",
         "state": "VA",
@@ -170,60 +211,19 @@
       },
       {
         "line": [
-          "50 Glen Cove Road",
-          "Suite 1B"
+          "3231 East Tremont Ave\t"
         ],
-        "city": "GREENVALE",
+        "city": "BRONX",
         "state": "NY",
-        "postalCode": "11548-1005"
-      },
-      {
-        "line": [
-          "1381 White Plains Road"
-        ],
-        "city": "ARLINGTON",
-        "state": "VA",
-        "postalCode": "22203-1824"
+        "postalCode": "10461-5707"
       },
       {
         "line": [
           "808A Hicksville Road"
         ],
-        "city": "ARLINGTON",
-        "state": "VA",
-        "postalCode": "22203-1824"
-      },
-      {
-        "line": [
-          "1381 White Plains Road"
-        ],
-        "city": "BRONX",
+        "city": "MASSAPEQUA",
         "state": "NY",
-        "postalCode": "10462-4101"
-      },
-      {
-        "line": [
-          "8989 Union TPKE"
-        ],
-        "city": "Glendale",
-        "state": "NY",
-        "postalCode": "11385-8010"
-      },
-      {
-        "line": [
-          "1381 White Plains Road\t"
-        ],
-        "city": "BRONX",
-        "state": "NY",
-        "postalCode": "10462-4101"
-      },
-      {
-        "line": [
-          "236 South Main Street"
-        ],
-        "city": "ARLINGTON",
-        "state": "VA",
-        "postalCode": "22203-1824"
+        "postalCode": "11758-7465"
       }
     ],
     "extension": [

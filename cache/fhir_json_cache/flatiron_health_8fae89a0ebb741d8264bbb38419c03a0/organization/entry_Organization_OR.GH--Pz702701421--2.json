@@ -42,6 +42,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871440693"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "000000000"
       },
       {
@@ -123,6 +127,10 @@
       {
         "system": "phone",
         "value": "(770)844-3200"
+      },
+      {
+        "system": "phone",
+        "value": "(706)322-3000"
       },
       {
         "system": "phone",
@@ -339,6 +347,18 @@
         "city": "Cumming",
         "state": "GA",
         "postalCode": "30041",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "660 Cherokee Street NE",
+          "Suite 150"
+        ],
+        "city": "Marietta",
+        "state": "GA",
+        "postalCode": "30060",
         "country": "USA"
       },
       {

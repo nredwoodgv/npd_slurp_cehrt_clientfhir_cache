@@ -18,11 +18,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750797775"
+        "value": "1760898787"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1669888681"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750797775"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1841606860"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1023424041"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -31,21 +43,17 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1679989693"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760898787"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023424041"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1841606860"
       }
     ],
     "address": [
+      {
+        "line": [
+          "315 S TILLEY ST"
+        ],
+        "city": "ADVANCE",
+        "state": "MO",
+        "postalCode": "63730-7230"
+      },
       {
         "line": [
           "4000 MERIDIAN"
@@ -56,25 +64,17 @@
       },
       {
         "line": [
-          "315 S TILLEY ST"
+          "606 W MISSOURI ST"
         ],
-        "city": "ADVANCE",
+        "city": "BLOOMFIELD",
         "state": "MO",
-        "postalCode": "63730-7230"
+        "postalCode": "63825-9706"
       },
       {
         "line": [],
         "city": "POPLAR BLUFF",
         "state": "MO",
         "postalCode": "63902-8938"
-      },
-      {
-        "line": [
-          "20104 STATE HWY O"
-        ],
-        "city": "ADVANCE",
-        "state": "MO",
-        "postalCode": "63730-8372"
       },
       {
         "line": [
@@ -86,11 +86,11 @@
       },
       {
         "line": [
-          "606 W MISSOURI ST"
+          "20104 STATE HWY O"
         ],
-        "city": "BLOOMFIELD",
+        "city": "ADVANCE",
         "state": "MO",
-        "postalCode": "63825-9706"
+        "postalCode": "63730-8372"
       }
     ],
     "extension": [

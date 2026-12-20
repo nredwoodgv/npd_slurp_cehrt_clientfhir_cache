@@ -14,7 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962453308"
+        "value": "1730790551"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1043261498"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1619494366"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,15 +30,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1144271586"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730790551"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306363007"
+        "value": "1619928165"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,15 +42,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619928165"
+        "value": "1306363007"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619494366"
+        "value": "1144271586"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043261498"
+        "value": "1962453308"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -68,17 +68,9 @@
       },
       {
         "line": [
-          "7000 COBBLE CREEK DRIVE"
+          "7000 Cobble Creek Dr"
         ],
-        "city": "PENSACOLA",
-        "state": "FL",
-        "postalCode": "32504-8638"
-      },
-      {
-        "line": [
-          "7000 COBBLE CREEK DR"
-        ],
-        "city": "PENSACOLA",
+        "city": "Pensacola",
         "state": "FL",
         "postalCode": "32504-8638"
       },
@@ -92,9 +84,9 @@
       },
       {
         "line": [
-          "7000 Cobble Creek Dr"
+          "7000 COBBLE CREEK DRIVE"
         ],
-        "city": "Pensacola",
+        "city": "PENSACOLA",
         "state": "FL",
         "postalCode": "32504-8638"
       },
@@ -103,6 +95,14 @@
           "7000 Cobble Creek Drive"
         ],
         "city": "Pensacola",
+        "state": "FL",
+        "postalCode": "32504-8638"
+      },
+      {
+        "line": [
+          "7000 COBBLE CREEK DR"
+        ],
+        "city": "PENSACOLA",
         "state": "FL",
         "postalCode": "32504-8638"
       }

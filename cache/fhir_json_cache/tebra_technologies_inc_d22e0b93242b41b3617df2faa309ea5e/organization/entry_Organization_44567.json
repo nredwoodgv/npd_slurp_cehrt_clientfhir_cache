@@ -1,8 +1,6 @@
 {
   "resource": {
     "resourceType": "Organization",
-    "id": "44567",
-    "name": "GIM PLLC",
     "active": true,
     "identifier": [
       {
@@ -33,7 +31,9 @@
       {
         "reference": "urn:uuid:d6ee5ed9-eb8b-505f-8aa8-2f6c2fac2f9c"
       }
-    ]
+    ],
+    "id": "44567",
+    "name": "GIM PLLC"
   },
   "fullUrl": "https://fhir.prd.cloud.tebra.com/fhir-request/Organization/44567"
 }

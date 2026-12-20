@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669708467"
+        "value": "1215079678"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215079678"
+        "value": "1669708467"
       }
     ],
     "address": [
+      {
+        "line": [
+          "2907 Hillrise Dr Ste B"
+        ],
+        "city": "LAS CRUCES",
+        "state": "NM",
+        "postalCode": "88011-4701"
+      },
       {
         "line": [
           "2450 S TELSHOR"
@@ -45,14 +53,6 @@
         "city": "LAS CRUCES",
         "state": "NM",
         "postalCode": "88011-8258"
-      },
-      {
-        "line": [
-          "2907 Hillrise Dr Ste B"
-        ],
-        "city": "LAS CRUCES",
-        "state": "NM",
-        "postalCode": "88011-4701"
       },
       {
         "line": [

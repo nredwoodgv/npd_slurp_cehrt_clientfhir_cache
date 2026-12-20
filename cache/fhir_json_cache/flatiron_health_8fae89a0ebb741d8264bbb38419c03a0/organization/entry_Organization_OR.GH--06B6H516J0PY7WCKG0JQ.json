@@ -50,15 +50,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669416442"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "11111111111"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "170426485"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669416442"
       }
     ],
     "active": true,
@@ -122,15 +122,15 @@
       },
       {
         "system": "phone",
-        "value": "(865)410-7177"
-      },
-      {
-        "system": "phone",
         "value": "(720)214-6500"
       },
       {
         "system": "phone",
         "value": "(602)557-0060"
+      },
+      {
+        "system": "phone",
+        "value": "(865)410-7177"
       }
     ],
     "address": [
@@ -323,17 +323,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "9245 Park West Blvd"
-        ],
-        "city": "Knoxville",
-        "state": "TN",
-        "postalCode": "37923",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "5275 DTC Parkway"
         ],
         "city": "Greenwood Village",
@@ -361,6 +350,17 @@
         "city": "Scottsdale",
         "state": "AZ",
         "postalCode": "85251",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "9245 Park West Blvd"
+        ],
+        "city": "Knoxville",
+        "state": "TN",
+        "postalCode": "37923",
         "country": "USA"
       }
     ],

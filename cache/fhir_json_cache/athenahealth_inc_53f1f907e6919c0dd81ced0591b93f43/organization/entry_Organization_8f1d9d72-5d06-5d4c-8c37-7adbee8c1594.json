@@ -14,15 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174586283"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154686665"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093459844"
+        "value": "1083967178"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +26,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1083967178"
+        "value": "1154686665"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174586283"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1093459844"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,6 +42,31 @@
       }
     ],
     "address": [
+      {
+        "line": [
+          "407 Cincinnati Street"
+        ],
+        "city": "DELHI",
+        "state": "LA",
+        "postalCode": "71232-3007"
+      },
+      {
+        "line": [
+          "508 BROADWAY ST"
+        ],
+        "city": "DELHI",
+        "state": "LA",
+        "postalCode": "71232-3002"
+      },
+      {
+        "line": [
+          "294 LA-3048",
+          "P O Box 875"
+        ],
+        "city": "RAYVILLE",
+        "state": "LA",
+        "postalCode": "71269-0875"
+      },
       {
         "line": [
           "508 Broadway Street"
@@ -58,31 +83,6 @@
         "city": "RAYVILLE",
         "state": "LA",
         "postalCode": "71269-0874"
-      },
-      {
-        "line": [
-          "294 LA-3048",
-          "P O Box 875"
-        ],
-        "city": "RAYVILLE",
-        "state": "LA",
-        "postalCode": "71269-0875"
-      },
-      {
-        "line": [
-          "508 BROADWAY ST"
-        ],
-        "city": "DELHI",
-        "state": "LA",
-        "postalCode": "71232-3002"
-      },
-      {
-        "line": [
-          "407 Cincinnati Street"
-        ],
-        "city": "DELHI",
-        "state": "LA",
-        "postalCode": "71232-3007"
       },
       {
         "line": [

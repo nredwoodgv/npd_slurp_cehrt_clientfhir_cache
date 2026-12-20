@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033294673"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437194669"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902043433"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1396798302"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +30,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396798302"
+        "value": "1033294673"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437194669"
       }
     ],
     "address": [
@@ -48,11 +48,11 @@
       },
       {
         "line": [
-          "460 Metroplex Drive, Suite 115"
+          "1700 Medical Center Pkwy"
         ],
-        "city": "Nashville",
+        "city": "MURFREESBORO",
         "state": "TN",
-        "postalCode": "37211-3136"
+        "postalCode": "37129-2245"
       },
       {
         "line": [
@@ -64,11 +64,11 @@
       },
       {
         "line": [
-          "1700 Medical Center Pkwy"
+          "460 Metroplex Drive, Suite 115"
         ],
-        "city": "MURFREESBORO",
+        "city": "Nashville",
         "state": "TN",
-        "postalCode": "37129-2245"
+        "postalCode": "37211-3136"
       }
     ],
     "extension": [

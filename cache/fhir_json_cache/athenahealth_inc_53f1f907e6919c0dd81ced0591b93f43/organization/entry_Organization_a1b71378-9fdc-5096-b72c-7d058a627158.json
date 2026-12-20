@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1952229213"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1770834244"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558886218"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1245600493"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,17 +26,29 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952229213"
+        "value": "1245600493"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1558886218"
       }
     ],
     "address": [
       {
         "line": [
-          "308 Main St"
+          "1010 S RIO GRAND"
         ],
-        "city": "OLATHE",
+        "city": "MONTROSE",
         "state": "CO",
-        "postalCode": "81425-4125"
+        "postalCode": "81401-5876"
+      },
+      {
+        "line": [
+          "1250 Valley View Dr."
+        ],
+        "city": "DELTA",
+        "state": "CO",
+        "postalCode": "81416-2229"
       },
       {
         "line": [
@@ -52,11 +60,11 @@
       },
       {
         "line": [
-          "1010 S RIO GRAND"
+          "308 Main St"
         ],
-        "city": "MONTROSE",
+        "city": "OLATHE",
         "state": "CO",
-        "postalCode": "81401-5876"
+        "postalCode": "81425-4125"
       },
       {
         "line": [
@@ -65,14 +73,6 @@
         "city": "MONTROSE",
         "state": "CO",
         "postalCode": "81401-3015"
-      },
-      {
-        "line": [
-          "1250 Valley View Dr."
-        ],
-        "city": "DELTA",
-        "state": "CO",
-        "postalCode": "81416-2229"
       }
     ],
     "extension": [

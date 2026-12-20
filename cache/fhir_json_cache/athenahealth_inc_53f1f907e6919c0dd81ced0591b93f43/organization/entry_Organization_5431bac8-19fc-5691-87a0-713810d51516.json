@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649232984"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1053373951"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962602300"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,11 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
+        "value": "1114235918"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,41 +30,33 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114235918"
+        "value": "1881656247"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649232984"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962602300"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730484031"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124080320"
       }
     ],
     "address": [
       {
         "line": [
-          "1605 Rock Prairie Ste 100"
+          "500 E Washington"
         ],
-        "city": "COLLEGE STATION",
+        "city": "NAVASOTA",
         "state": "TX",
-        "postalCode": "77845-8358"
-      },
-      {
-        "line": [
-          "1686 Hwy 79 West"
-        ],
-        "city": "BUFFALO",
-        "state": "TX",
-        "postalCode": "75831-8999"
-      },
-      {
-        "line": [
-          "600 N. Park"
-        ],
-        "city": "BRENHAM",
-        "state": "TX",
-        "postalCode": "77833-2610"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Ste 4000"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-5991"
+        "postalCode": "77868-3001"
       },
       {
         "line": [
@@ -92,11 +68,11 @@
       },
       {
         "line": [
-          "500 E Washington"
+          "1686 Hwy 79 West"
         ],
-        "city": "NAVASOTA",
+        "city": "BUFFALO",
         "state": "TX",
-        "postalCode": "77868-3001"
+        "postalCode": "75831-8999"
       },
       {
         "line": [
@@ -105,6 +81,30 @@
         "city": "COLLEGE STATION",
         "state": "TX",
         "postalCode": "77845-4081"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Ste 4000"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-5991"
+      },
+      {
+        "line": [
+          "1605 Rock Prairie Ste 100"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-8358"
+      },
+      {
+        "line": [
+          "600 N. Park"
+        ],
+        "city": "BRENHAM",
+        "state": "TX",
+        "postalCode": "77833-2610"
       }
     ],
     "extension": [

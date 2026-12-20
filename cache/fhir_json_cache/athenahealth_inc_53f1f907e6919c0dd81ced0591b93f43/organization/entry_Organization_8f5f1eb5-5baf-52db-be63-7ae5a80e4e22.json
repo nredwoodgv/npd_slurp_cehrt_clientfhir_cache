@@ -14,31 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891755351"
+        "value": "1043501448"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043501448"
+        "value": "1891755351"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2650 Ridge Ave"
-        ],
-        "city": "EVANSTON",
-        "state": "IL",
-        "postalCode": "60201-1718"
-      },
-      {
-        "line": [
-          "3201 Old Glenview Road",
-          "Suite 130"
-        ],
-        "city": "WILMETTE",
-        "state": "IL",
-        "postalCode": "60091-2964"
-      },
       {
         "line": [
           "660 Northwest Moreland Road"
@@ -49,11 +32,28 @@
       },
       {
         "line": [
+          "2650 Ridge Ave"
+        ],
+        "city": "EVANSTON",
+        "state": "IL",
+        "postalCode": "60201-1718"
+      },
+      {
+        "line": [
           "355 RIDGE AVE"
         ],
         "city": "EVANSTON",
         "state": "IL",
         "postalCode": "60202-3328"
+      },
+      {
+        "line": [
+          "3201 Old Glenview Road",
+          "Suite 130"
+        ],
+        "city": "WILMETTE",
+        "state": "IL",
+        "postalCode": "60091-2964"
       }
     ],
     "extension": [

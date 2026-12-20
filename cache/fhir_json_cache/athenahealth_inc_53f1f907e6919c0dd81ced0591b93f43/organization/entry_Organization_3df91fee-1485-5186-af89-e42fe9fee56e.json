@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1073683553"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912327941"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174157986"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114225745"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,21 +26,41 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073683553"
+        "value": "1811659634"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811659634"
+        "value": "1114225745"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174157986"
       }
     ],
     "address": [
       {
         "line": [
-          "2410 SW 27TH AVE"
+          "2140 E County Rd 540A"
         ],
-        "city": "OCALA",
+        "city": "LAKELAND",
         "state": "FL",
-        "postalCode": "34471-4308"
+        "postalCode": "33813-3740"
+      },
+      {
+        "line": [
+          "2445 Lane Park Road"
+        ],
+        "city": "TAVARES",
+        "state": "FL",
+        "postalCode": "32778-9648"
+      },
+      {
+        "line": [
+          "2445 LANE PARK RD"
+        ],
+        "city": "TAVARES",
+        "state": "FL",
+        "postalCode": "32778-9648"
       },
       {
         "line": [
@@ -56,14 +72,6 @@
       },
       {
         "line": [
-          "2445 Lane Park Rd"
-        ],
-        "city": "TAVARES",
-        "state": "FL",
-        "postalCode": "32778-9648"
-      },
-      {
-        "line": [
           "2140 E COUNTY ROAD 540A"
         ],
         "city": "LAKELAND",
@@ -72,7 +80,7 @@
       },
       {
         "line": [
-          "2445 LANE PARK RD"
+          "2445 Lane Park Rd"
         ],
         "city": "TAVARES",
         "state": "FL",
@@ -88,19 +96,11 @@
       },
       {
         "line": [
-          "2445 Lane Park Road"
+          "2410 SW 27TH AVE"
         ],
-        "city": "TAVARES",
+        "city": "OCALA",
         "state": "FL",
-        "postalCode": "32778-9648"
-      },
-      {
-        "line": [
-          "2140 E County Rd 540A"
-        ],
-        "city": "LAKELAND",
-        "state": "FL",
-        "postalCode": "33813-3740"
+        "postalCode": "34471-4308"
       }
     ],
     "extension": [

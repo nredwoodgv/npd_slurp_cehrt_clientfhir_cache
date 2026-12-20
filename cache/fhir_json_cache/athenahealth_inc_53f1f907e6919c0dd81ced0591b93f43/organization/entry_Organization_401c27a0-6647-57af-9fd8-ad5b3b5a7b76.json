@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497401830"
+        "value": "1801682257"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104449560"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,32 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801682257"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104449560"
+        "value": "1497401830"
       }
     ],
     "address": [
-      {
-        "line": [
-          "12419 N TATUM BLVD",
-          "#B114"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85032-7708"
-      },
-      {
-        "line": [
-          "14749 W MOUNTAIN VIEW BLVD",
-          "STE 138"
-        ],
-        "city": "SURPRISE",
-        "state": "AZ",
-        "postalCode": "85374-2704"
-      },
       {
         "line": [
           "2500 ANTHEM VILLAGE DR",
@@ -67,12 +49,30 @@
       },
       {
         "line": [
+          "14749 W MOUNTAIN VIEW BLVD",
+          "STE 138"
+        ],
+        "city": "SURPRISE",
+        "state": "AZ",
+        "postalCode": "85374-2704"
+      },
+      {
+        "line": [
           "3815 S VAL VISTA DRIVE",
           "STE 101"
         ],
         "city": "GILBERT",
         "state": "AZ",
         "postalCode": "85297-7309"
+      },
+      {
+        "line": [
+          "12419 N TATUM BLVD",
+          "#B114"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85032-7708"
       }
     ],
     "extension": [

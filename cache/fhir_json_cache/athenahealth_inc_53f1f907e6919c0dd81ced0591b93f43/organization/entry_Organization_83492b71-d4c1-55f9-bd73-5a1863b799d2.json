@@ -14,15 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720123748"
+        "value": "1326402074"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972967628"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942664677"
+        "value": "1265893291"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,7 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720449739"
+        "value": "1376592964"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972967628"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,19 +38,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326402074"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619338647"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104289693"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417311168"
+        "value": "1881058535"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,11 +46,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710348784"
+        "value": "1235593989"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376592964"
+        "value": "1942664677"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1417311168"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1720123748"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1720449739"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,50 +70,25 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881058535"
+        "value": "1619338647"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235593989"
+        "value": "1710348784"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1265893291"
+        "value": "1104289693"
       }
     ],
     "address": [
       {
         "line": [
-          "107 E McClanahan Street"
+          "439 US HWY 158 W"
         ],
-        "city": "OXFORD",
+        "city": "YANCEYVILLE",
         "state": "NC",
-        "postalCode": "27565-2919"
-      },
-      {
-        "line": [
-          "3790 Guess Road"
-        ],
-        "city": "DURHAM",
-        "state": "NC",
-        "postalCode": "27705-6916"
-      },
-      {
-        "line": [
-          "120 William Penn Plaza"
-        ],
-        "city": "DURHAM",
-        "state": "NC",
-        "postalCode": "27704-2150"
-      },
-      {
-        "line": [
-          "11550 Common Oaks Dr",
-          "Ste 100"
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27614-8093"
+        "postalCode": "27379-8304"
       },
       {
         "line": [
@@ -126,6 +101,38 @@
       },
       {
         "line": [
+          "3790 Guess Road"
+        ],
+        "city": "DURHAM",
+        "state": "NC",
+        "postalCode": "27705-6916"
+      },
+      {
+        "line": [
+          "249 East NC Hwy 54"
+        ],
+        "city": "DURHAM",
+        "state": "NC",
+        "postalCode": "27713-7512"
+      },
+      {
+        "line": [
+          "120 William Penn Plaza"
+        ],
+        "city": "DURHAM",
+        "state": "NC",
+        "postalCode": "27704-2150"
+      },
+      {
+        "line": [
+          "107 E McClanahan Street"
+        ],
+        "city": "OXFORD",
+        "state": "NC",
+        "postalCode": "27565-2919"
+      },
+      {
+        "line": [
           "1111 Huffman Mill Rd."
         ],
         "city": "BURLINGTON",
@@ -134,19 +141,28 @@
       },
       {
         "line": [
+          "11550 Common Oaks Dr."
+        ],
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27614-8093"
+      },
+      {
+        "line": [
+          "11550 Common Oaks Dr",
+          "Ste 100"
+        ],
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27614-8093"
+      },
+      {
+        "line": [
           "100 Perkins Dr"
         ],
         "city": "CHAPEL HILL",
         "state": "NC",
         "postalCode": "27514-1783"
-      },
-      {
-        "line": [
-          "100 Kellie Drive"
-        ],
-        "city": "SMITHFIELD",
-        "state": "NC",
-        "postalCode": "27577-4016"
       },
       {
         "line": [
@@ -159,14 +175,6 @@
       },
       {
         "line": [
-          "249 East NC Hwy 54"
-        ],
-        "city": "DURHAM",
-        "state": "NC",
-        "postalCode": "27713-7512"
-      },
-      {
-        "line": [
           "120 Healthplex Way"
         ],
         "city": "APEX",
@@ -175,19 +183,11 @@
       },
       {
         "line": [
-          "11550 Common Oaks Dr."
+          "100 Kellie Drive"
         ],
-        "city": "RALEIGH",
+        "city": "SMITHFIELD",
         "state": "NC",
-        "postalCode": "27614-8093"
-      },
-      {
-        "line": [
-          "439 US HWY 158 W"
-        ],
-        "city": "YANCEYVILLE",
-        "state": "NC",
-        "postalCode": "27379-8304"
+        "postalCode": "27577-4016"
       }
     ],
     "extension": [

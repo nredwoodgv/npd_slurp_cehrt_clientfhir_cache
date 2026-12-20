@@ -22,23 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821919275"
+        "value": "1518055524"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1518055524"
+        "value": "1821919275"
       }
     ],
     "address": [
-      {
-        "line": [
-          "6501 S. Promontory Dr.",
-          "CHICAGO CHILD TRAUMA CENTER"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60649-1003"
-      },
       {
         "line": [
           "200 LAKEWOOD BLVD.",
@@ -56,6 +47,15 @@
         "city": "CHICAGO",
         "state": "IL",
         "postalCode": "60615-5583"
+      },
+      {
+        "line": [
+          "6501 S. Promontory Dr.",
+          "CHICAGO CHILD TRAUMA CENTER"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60649-1003"
       }
     ],
     "extension": [

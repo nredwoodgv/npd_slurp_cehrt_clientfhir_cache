@@ -14,19 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497986764"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1023449212"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720360795"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285916254"
+        "value": "1497986764"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +26,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1720360795"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1538432711"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1285916254"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -56,19 +56,19 @@
     "address": [
       {
         "line": [
-          "101 Murrell St. Ste 3"
-        ],
-        "city": "MINDEN",
-        "state": "LA",
-        "postalCode": "71055-3169"
-      },
-      {
-        "line": [
           "1 Medical Plaza"
         ],
         "city": "MINDEN",
         "state": "LA",
         "postalCode": "71055-3330"
+      },
+      {
+        "line": [
+          "101 Murrell St. Ste 3"
+        ],
+        "city": "MINDEN",
+        "state": "LA",
+        "postalCode": "71055-3169"
       }
     ],
     "extension": [

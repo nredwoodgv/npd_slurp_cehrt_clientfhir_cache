@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407094436"
+        "value": "1659316008"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,36 +22,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659316008"
+        "value": "1407094436"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2525 West Carefree Hwy",
-          "Building 8 Suite 156"
-        ],
-        "city": "PHOENIX",
-        "state": "AZ",
-        "postalCode": "85085-6093"
-      },
-      {
-        "line": [
-          "1521 W Tangerine Rd",
-          "Suite 161"
-        ],
-        "city": "TUCSON",
-        "state": "AZ",
-        "postalCode": "85755-9418"
-      },
-      {
-        "line": [
-          "Hwy 86 Mile Post 113"
-        ],
-        "city": "SELLS",
-        "state": "AZ",
-        "postalCode": "85634-1234"
-      },
       {
         "line": [
           "4550 East Bell Road",
@@ -72,11 +46,37 @@
       },
       {
         "line": [
+          "Hwy 86 Mile Post 113"
+        ],
+        "city": "SELLS",
+        "state": "AZ",
+        "postalCode": "85634-1234"
+      },
+      {
+        "line": [
+          "2525 West Carefree Hwy",
+          "Building 8 Suite 156"
+        ],
+        "city": "PHOENIX",
+        "state": "AZ",
+        "postalCode": "85085-6093"
+      },
+      {
+        "line": [
           "500 Edgewater"
         ],
         "city": "TUBA CITY",
         "state": "AZ",
         "postalCode": "86045-1111"
+      },
+      {
+        "line": [
+          "1521 W Tangerine Rd",
+          "Suite 161"
+        ],
+        "city": "TUCSON",
+        "state": "AZ",
+        "postalCode": "85755-9418"
       }
     ],
     "extension": [

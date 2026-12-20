@@ -18,26 +18,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962128124"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1639720493"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1376911735"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962128124"
       }
     ],
     "address": [
-      {
-        "line": [
-          "899 E LASALLE ST"
-        ],
-        "city": "VILLE PLATTE",
-        "state": "LA",
-        "postalCode": "70586-4001"
-      },
       {
         "line": [
           "411 East Main Street"
@@ -45,6 +37,14 @@
         "city": "VILLE PLATTE",
         "state": "LA",
         "postalCode": "70586-4609"
+      },
+      {
+        "line": [
+          "899 E LASALLE ST"
+        ],
+        "city": "VILLE PLATTE",
+        "state": "LA",
+        "postalCode": "70586-4001"
       }
     ],
     "extension": [

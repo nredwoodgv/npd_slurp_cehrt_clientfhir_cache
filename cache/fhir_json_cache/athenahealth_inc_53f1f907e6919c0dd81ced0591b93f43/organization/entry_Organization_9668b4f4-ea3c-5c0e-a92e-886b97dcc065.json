@@ -22,14 +22,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1306553177"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1255048443"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578327037"
       },
       {
@@ -38,11 +30,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528775251"
+        "value": "1477209740"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477209740"
+        "value": "1255048443"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,7 +42,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1528775251"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1427765619"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1306553177"
       }
     ],
     "address": [
@@ -65,10 +65,36 @@
       },
       {
         "line": [
+          "2401 HASSELL RD STE 1510"
+        ],
+        "city": "HOFFMAN ESTATES",
+        "state": "IL",
+        "postalCode": "60169-7241"
+      },
+      {
+        "line": [
+          "5209 BURNET RD",
+          "UNIT 300"
+        ],
+        "city": "Austin",
+        "state": "TX",
+        "postalCode": "78701-2402"
+      },
+      {
+        "line": [
           "5209 BURNET RD",
           "UNIT 300"
         ],
         "city": "AUSTIN",
+        "state": "TX",
+        "postalCode": "78701-2402"
+      },
+      {
+        "line": [
+          "823 CONGRESS AVE",
+          "Suite 1200"
+        ],
+        "city": "Austin",
         "state": "TX",
         "postalCode": "78701-2402"
       },
@@ -79,32 +105,6 @@
         "city": "AUSTIN",
         "state": "TX",
         "postalCode": "78756-2443"
-      },
-      {
-        "line": [
-          "5209 BURNET RD",
-          "UNIT 300"
-        ],
-        "city": "Austin",
-        "state": "TX",
-        "postalCode": "78701-2402"
-      },
-      {
-        "line": [
-          "2401 HASSELL RD STE 1510"
-        ],
-        "city": "HOFFMAN ESTATES",
-        "state": "IL",
-        "postalCode": "60169-7241"
-      },
-      {
-        "line": [
-          "823 CONGRESS AVE",
-          "Suite 1200"
-        ],
-        "city": "Austin",
-        "state": "TX",
-        "postalCode": "78701-2402"
       }
     ],
     "extension": [

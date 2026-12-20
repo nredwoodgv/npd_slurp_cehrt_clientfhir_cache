@@ -14,14 +14,63 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346535283"
+        "value": "1184375156"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184375156"
+        "value": "1346535283"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1121 North Church St Entrance A"
+        ],
+        "city": "GREENSBORO",
+        "state": "NC",
+        "postalCode": "27401-1007"
+      },
+      {
+        "line": [
+          "4420 LAKE BOONE TRL"
+        ],
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27607-7505"
+      },
+      {
+        "line": [
+          "3731 NW CARY PKWY STE 101"
+        ],
+        "city": "CARY",
+        "state": "NC",
+        "postalCode": "27513-8436"
+      },
+      {
+        "line": [
+          "2018 NEW GARDEN RD STE C"
+        ],
+        "city": "GREENSBORO",
+        "state": "NC",
+        "postalCode": "27410-2486"
+      },
+      {
+        "line": [
+          "180 KIMEL PARK DR STE 200",
+          "#200"
+        ],
+        "city": "WINSTON SALEM",
+        "state": "NC",
+        "postalCode": "27103-6970"
+      },
+      {
+        "line": [
+          "3000 NEW BERN AVE"
+        ],
+        "city": "RALEIGH",
+        "state": "NC",
+        "postalCode": "27610-1231"
+      },
       {
         "line": [
           "2828 MAPLEWOOD AVE STE B"
@@ -40,60 +89,11 @@
       },
       {
         "line": [
-          "180 KIMEL PARK DR STE 200",
-          "#200"
-        ],
-        "city": "WINSTON SALEM",
-        "state": "NC",
-        "postalCode": "27103-6970"
-      },
-      {
-        "line": [
-          "3731 NW CARY PKWY STE 101"
-        ],
-        "city": "CARY",
-        "state": "NC",
-        "postalCode": "27513-8436"
-      },
-      {
-        "line": [
-          "3000 NEW BERN AVE"
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27610-1231"
-      },
-      {
-        "line": [
-          "2018 NEW GARDEN RD STE C"
-        ],
-        "city": "GREENSBORO",
-        "state": "NC",
-        "postalCode": "27410-2486"
-      },
-      {
-        "line": [
-          "4420 LAKE BOONE TRL"
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27607-7505"
-      },
-      {
-        "line": [
           "702 John Hopkins Dr."
         ],
         "city": "GREENVILLE",
         "state": "NC",
         "postalCode": "27834-3788"
-      },
-      {
-        "line": [
-          "2501 ATRIUM DR STE 150"
-        ],
-        "city": "RALEIGH",
-        "state": "NC",
-        "postalCode": "27607-6674"
       },
       {
         "line": [
@@ -113,11 +113,11 @@
       },
       {
         "line": [
-          "1121 North Church St Entrance A"
+          "2501 ATRIUM DR STE 150"
         ],
-        "city": "GREENSBORO",
+        "city": "RALEIGH",
         "state": "NC",
-        "postalCode": "27401-1007"
+        "postalCode": "27607-6674"
       }
     ],
     "extension": [

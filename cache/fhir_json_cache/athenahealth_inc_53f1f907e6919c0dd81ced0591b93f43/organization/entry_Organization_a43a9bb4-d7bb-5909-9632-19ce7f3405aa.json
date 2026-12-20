@@ -14,18 +14,17 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578994323"
+        "value": "1437397288"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437397288"
+        "value": "1578994323"
       }
     ],
     "address": [
       {
         "line": [
-          "16601 N. 40TH ST",
-          "SUITE 118"
+          "16601 N. 40th St SUite 110"
         ],
         "city": "PHOENIX",
         "state": "AZ",
@@ -41,15 +40,8 @@
       },
       {
         "line": [
-          "8415 N. Pima Rd"
-        ],
-        "city": "SCOTTSDALE",
-        "state": "AZ",
-        "postalCode": "85258-9998"
-      },
-      {
-        "line": [
-          "16601 N. 40th St SUite 110"
+          "16601 N. 40TH ST",
+          "SUITE 118"
         ],
         "city": "PHOENIX",
         "state": "AZ",
@@ -63,6 +55,14 @@
         "city": "PHOENIX",
         "state": "AZ",
         "postalCode": "85032-3355"
+      },
+      {
+        "line": [
+          "8415 N. Pima Rd"
+        ],
+        "city": "SCOTTSDALE",
+        "state": "AZ",
+        "postalCode": "85258-9998"
       }
     ],
     "extension": [

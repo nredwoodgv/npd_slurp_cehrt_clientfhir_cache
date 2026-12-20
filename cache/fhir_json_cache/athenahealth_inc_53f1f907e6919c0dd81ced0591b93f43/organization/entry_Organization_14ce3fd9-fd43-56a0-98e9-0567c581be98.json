@@ -22,15 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538112230"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912527193"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1407803638"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1538112230"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -40,19 +40,19 @@
     "address": [
       {
         "line": [
-          "900 ILLINOIS AVE"
+          "N/A"
         ],
-        "city": "STEVENS POINT",
+        "city": "MENASHA",
         "state": "WI",
-        "postalCode": "54481-3114"
+        "postalCode": "54952-1165"
       },
       {
         "line": [
-          "855 N Westhaven Dr"
+          "500 S Oakwood"
         ],
         "city": "OSHKOSH",
         "state": "WI",
-        "postalCode": "54904-7668"
+        "postalCode": "54904-7944"
       },
       {
         "line": [
@@ -64,31 +64,7 @@
       },
       {
         "line": [
-          "N/A"
-        ],
-        "city": "STEVENS POINT",
-        "state": "WI",
-        "postalCode": "54481-3114"
-      },
-      {
-        "line": [
-          "N/A"
-        ],
-        "city": "MENASHA",
-        "state": "WI",
-        "postalCode": "54952-1165"
-      },
-      {
-        "line": [
-          "2700 W 9th Ave"
-        ],
-        "city": "OSHKOSH",
-        "state": "WI",
-        "postalCode": "54904-7247"
-      },
-      {
-        "line": [
-          "1506 S ONEIDA ST"
+          "1506 S ONEDIA ST"
         ],
         "city": "APPLETON",
         "state": "WI",
@@ -104,19 +80,11 @@
       },
       {
         "line": [
-          "222 West College Ave"
+          "NA"
         ],
-        "city": "APPLETON",
+        "city": "OSHKOSH",
         "state": "WI",
-        "postalCode": "54911-1111"
-      },
-      {
-        "line": [
-          "500 S OAKWOOD RD"
-        ],
-        "city": "Oshkosh",
-        "state": "WI",
-        "postalCode": "54904-7247"
+        "postalCode": "54904-7864"
       },
       {
         "line": [
@@ -128,43 +96,51 @@
       },
       {
         "line": [
-          "1506 S ONEDIA ST"
+          "855 N Westhaven Dr"
+        ],
+        "city": "OSHKOSH",
+        "state": "WI",
+        "postalCode": "54904-7668"
+      },
+      {
+        "line": [
+          "2700 W 9th Ave"
+        ],
+        "city": "OSHKOSH",
+        "state": "WI",
+        "postalCode": "54904-7247"
+      },
+      {
+        "line": [
+          "500 S OAKWOOD RD"
+        ],
+        "city": "Oshkosh",
+        "state": "WI",
+        "postalCode": "54904-7247"
+      },
+      {
+        "line": [
+          "900 ILLINOIS AVE"
+        ],
+        "city": "STEVENS POINT",
+        "state": "WI",
+        "postalCode": "54481-3114"
+      },
+      {
+        "line": [
+          "N/A"
+        ],
+        "city": "STEVENS POINT",
+        "state": "WI",
+        "postalCode": "54481-3114"
+      },
+      {
+        "line": [
+          "1506 S ONEIDA ST"
         ],
         "city": "APPLETON",
         "state": "WI",
         "postalCode": "54915-1305"
-      },
-      {
-        "line": [
-          "1506 S ONIEDA ST"
-        ],
-        "city": "APPLETON",
-        "state": "WI",
-        "postalCode": "54915-1305"
-      },
-      {
-        "line": [
-          "1700 MIDWAY RD"
-        ],
-        "city": "MENASHA",
-        "state": "WI",
-        "postalCode": "54952-1230"
-      },
-      {
-        "line": [
-          "500 S Oakwood"
-        ],
-        "city": "OSHKOSH",
-        "state": "WI",
-        "postalCode": "54904-7944"
-      },
-      {
-        "line": [
-          "NA"
-        ],
-        "city": "OSHKOSH",
-        "state": "WI",
-        "postalCode": "54904-7864"
       },
       {
         "line": [
@@ -176,11 +152,35 @@
       },
       {
         "line": [
+          "1700 MIDWAY RD"
+        ],
+        "city": "MENASHA",
+        "state": "WI",
+        "postalCode": "54952-1230"
+      },
+      {
+        "line": [
+          "222 West College Ave"
+        ],
+        "city": "APPLETON",
+        "state": "WI",
+        "postalCode": "54911-1111"
+      },
+      {
+        "line": [
           "618 MEMORIAL DR"
         ],
         "city": "CHILTON",
         "state": "WI",
         "postalCode": "53014-1568"
+      },
+      {
+        "line": [
+          "1506 S ONIEDA ST"
+        ],
+        "city": "APPLETON",
+        "state": "WI",
+        "postalCode": "54915-1305"
       }
     ],
     "extension": [

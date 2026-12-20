@@ -18,22 +18,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316663602"
+        "value": "1124745807"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124745807"
+        "value": "1316663602"
       }
     ],
     "address": [
-      {
-        "line": [
-          "208 Zachery Drive"
-        ],
-        "city": "MOUNT VERNON",
-        "state": "IL",
-        "postalCode": "62864-6712"
-      },
       {
         "line": [
           "4101 N WATER TOWER PL"
@@ -52,6 +44,14 @@
       },
       {
         "line": [
+          "208 ZACHERY DR"
+        ],
+        "city": "MOUNT VERNON",
+        "state": "IL",
+        "postalCode": "62864-6712"
+      },
+      {
+        "line": [
           "608 E IL Highway 15"
         ],
         "city": "MOUNT VERNON",
@@ -60,7 +60,23 @@
       },
       {
         "line": [
-          "1933 S. 42nd St."
+          "902 S Mcleansboro St"
+        ],
+        "city": "BENTON",
+        "state": "IL",
+        "postalCode": "62812-3413"
+      },
+      {
+        "line": [
+          "1700 White St."
+        ],
+        "city": "MOUNT VERNON",
+        "state": "IL",
+        "postalCode": "62864-4349"
+      },
+      {
+        "line": [
+          "#5 Doctors Park"
         ],
         "city": "MOUNT VERNON",
         "state": "IL",
@@ -76,23 +92,15 @@
       },
       {
         "line": [
-          "#5 Doctors Park"
+          "600 New Fairfield Rd."
         ],
         "city": "MOUNT VERNON",
         "state": "IL",
-        "postalCode": "62864-6251"
+        "postalCode": "62864-9998"
       },
       {
         "line": [
-          "1700 White St."
-        ],
-        "city": "MOUNT VERNON",
-        "state": "IL",
-        "postalCode": "62864-4349"
-      },
-      {
-        "line": [
-          "208 ZACHERY DR"
+          "208 Zachery Drive"
         ],
         "city": "MOUNT VERNON",
         "state": "IL",
@@ -100,19 +108,11 @@
       },
       {
         "line": [
-          "902 S Mcleansboro St"
-        ],
-        "city": "BENTON",
-        "state": "IL",
-        "postalCode": "62812-3413"
-      },
-      {
-        "line": [
-          "600 New Fairfield Rd."
+          "1933 S. 42nd St."
         ],
         "city": "MOUNT VERNON",
         "state": "IL",
-        "postalCode": "62864-9998"
+        "postalCode": "62864-6251"
       }
     ],
     "extension": [

@@ -14,11 +14,19 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053373951"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1669801585"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
+        "value": "1730484031"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215999511"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,11 +38,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053373951"
+        "value": "1215348487"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,37 +50,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215999511"
+        "value": "1881656247"
       }
     ],
     "address": [
       {
         "line": [
-          "1602 Rock Prairie Ste 4000"
+          "1605 Rock Prairie Ste 100"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77845-5991"
-      },
-      {
-        "line": [
-          "1686 Hwy 79 West"
-        ],
-        "city": "BUFFALO",
-        "state": "TX",
-        "postalCode": "75831-3490"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Dr Ste 460"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-8309"
+        "postalCode": "77845-8358"
       },
       {
         "line": [
@@ -88,31 +72,15 @@
       },
       {
         "line": [
-          "500 E Washington"
+          "1602 Rock Prairie Ste 2400"
         ],
-        "city": "NAVASOTA",
+        "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77868-3001"
+        "postalCode": "77845-0001"
       },
       {
         "line": [
           "1602 Rock Prairie Dr Ste 270"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-8789"
-      },
-      {
-        "line": [
-          "3201 University Drive Suite 255"
-        ],
-        "city": "Bryan",
-        "state": "TX",
-        "postalCode": "77802-3483"
-      },
-      {
-        "line": [
-          "1602 Rock Prairie Dr Set 270"
         ],
         "city": "COLLEGE STATION",
         "state": "TX",
@@ -128,19 +96,51 @@
       },
       {
         "line": [
-          "607 W Lassater"
+          "1602 Rock Prairie Dr Set 270"
         ],
-        "city": "CENTERVILLE",
+        "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "75833-1959"
+        "postalCode": "77845-8789"
       },
       {
         "line": [
-          "600 N Park"
+          "1602 Rock Prairie Ste 4000"
         ],
-        "city": "BRENHAM",
+        "city": "COLLEGE STATION",
         "state": "TX",
-        "postalCode": "77833-2610"
+        "postalCode": "77845-5991"
+      },
+      {
+        "line": [
+          "1602 E Rock Prairie Ste 1100"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-0001"
+      },
+      {
+        "line": [
+          "1602 E Rock Prairie Ste 460"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-8309"
+      },
+      {
+        "line": [
+          "3201 University Drive Suite 255"
+        ],
+        "city": "Bryan",
+        "state": "TX",
+        "postalCode": "77802-3483"
+      },
+      {
+        "line": [
+          "1602 Rock Prairie Dr Ste 460"
+        ],
+        "city": "COLLEGE STATION",
+        "state": "TX",
+        "postalCode": "77845-8309"
       },
       {
         "line": [
@@ -160,27 +160,43 @@
       },
       {
         "line": [
-          "1602 Rock Prairie Ste 2400"
+          "1002 W Brown St"
         ],
-        "city": "COLLEGE STATION",
+        "city": "HEARNE",
         "state": "TX",
-        "postalCode": "77845-0001"
+        "postalCode": "77859-3063"
       },
       {
         "line": [
-          "1602 E Rock Prairie Ste 460"
+          "1686 Hwy 79 West"
         ],
-        "city": "COLLEGE STATION",
+        "city": "BUFFALO",
         "state": "TX",
-        "postalCode": "77845-8309"
+        "postalCode": "75831-3490"
       },
       {
         "line": [
-          "1605 Rock Prairie Ste 100"
+          "600 N Park"
         ],
-        "city": "COLLEGE STATION",
+        "city": "BRENHAM",
         "state": "TX",
-        "postalCode": "77845-8358"
+        "postalCode": "77833-2610"
+      },
+      {
+        "line": [
+          "607 W Lassater"
+        ],
+        "city": "CENTERVILLE",
+        "state": "TX",
+        "postalCode": "75833-1959"
+      },
+      {
+        "line": [
+          "500 E Washington"
+        ],
+        "city": "NAVASOTA",
+        "state": "TX",
+        "postalCode": "77868-3001"
       },
       {
         "line": [
@@ -197,22 +213,6 @@
         "city": "COLLEGE STATION",
         "state": "TX",
         "postalCode": "77845-5990"
-      },
-      {
-        "line": [
-          "1002 W Brown St"
-        ],
-        "city": "HEARNE",
-        "state": "TX",
-        "postalCode": "77859-3063"
-      },
-      {
-        "line": [
-          "1602 E Rock Prairie Ste 1100"
-        ],
-        "city": "COLLEGE STATION",
-        "state": "TX",
-        "postalCode": "77845-0001"
       }
     ],
     "extension": [

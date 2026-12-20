@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205845369"
+        "value": "1679501746"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679501746"
+        "value": "1205845369"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,27 +32,11 @@
     "address": [
       {
         "line": [
-          "6011 West Sam Houston Parkway South"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77036-1646"
-      },
-      {
-        "line": [
           "4000 Spencer Highway"
         ],
         "city": "PASADENA",
         "state": "TX",
         "postalCode": "77504-1202"
-      },
-      {
-        "line": [
-          "6621 Fannin Street"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77030-2358"
       },
       {
         "line": [
@@ -64,12 +48,43 @@
       },
       {
         "line": [
-          "11713 SHADOW CREEK PKWY",
-          "STE 150"
+          "4401 Garth Road"
         ],
-        "city": "PEARLAND",
+        "city": "BAYTOWN",
         "state": "TX",
-        "postalCode": "77584-7198"
+        "postalCode": "77521-2122"
+      },
+      {
+        "line": [
+          "23740 Woodford Place Dr"
+        ],
+        "city": "KINGWOOD",
+        "state": "TX",
+        "postalCode": "77339-1483"
+      },
+      {
+        "line": [
+          "18951 Memorial North"
+        ],
+        "city": "HUMBLE",
+        "state": "TX",
+        "postalCode": "77338-4217"
+      },
+      {
+        "line": [
+          "22999 Highway 59 North"
+        ],
+        "city": "KINGWOOD",
+        "state": "TX",
+        "postalCode": "77339-4412"
+      },
+      {
+        "line": [
+          "11250 Fallbrook"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77065-4229"
       },
       {
         "line": [
@@ -81,35 +96,51 @@
       },
       {
         "line": [
-          "6565 Fannin Street"
+          "4126 Southwest Freeway, Suite 225"
         ],
         "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77030-2703"
+        "postalCode": "77027-7310"
       },
       {
         "line": [
-          "1626 W Baker Road"
-        ],
-        "city": "BAYTOWN",
-        "state": "TX",
-        "postalCode": "77521-2271"
-      },
-      {
-        "line": [
-          "10655 Steepletop Drive"
+          "7401 South Main"
         ],
         "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77065-4222"
+        "postalCode": "77030-4509"
       },
       {
         "line": [
-          "22751 PROFESSIONAL DR STE 250"
+          "7401 MAIN ST"
         ],
-        "city": "KINGWOOD",
+        "city": "HOUSTON",
         "state": "TX",
-        "postalCode": "77339-6028"
+        "postalCode": "77030-4509"
+      },
+      {
+        "line": [
+          "500 Medical Center Blvd"
+        ],
+        "city": "WEBSTER",
+        "state": "TX",
+        "postalCode": "77598-4220"
+      },
+      {
+        "line": [
+          "2525 West Bellfort, Suite 150"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77054-5099"
+      },
+      {
+        "line": [
+          "13440 UNIVERSITY BLVD STE 100"
+        ],
+        "city": "SUGAR LAND",
+        "state": "TX",
+        "postalCode": "77479-4907"
       },
       {
         "line": [
@@ -121,11 +152,67 @@
       },
       {
         "line": [
-          "16655 Southwest Freeway"
+          "9250 PINECROFT DR"
         ],
-        "city": "SUGAR LAND",
+        "city": "Shenandoah",
         "state": "TX",
-        "postalCode": "77479-2329"
+        "postalCode": "77380-3280"
+      },
+      {
+        "line": [
+          "18220 State Highway 249"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77070-4347"
+      },
+      {
+        "line": [
+          "520 BLOSSOM ST"
+        ],
+        "city": "WEBSTER",
+        "state": "TX",
+        "postalCode": "77598-4210"
+      },
+      {
+        "line": [
+          "22999 US Highway 59 North"
+        ],
+        "city": "KINGWOOD",
+        "state": "TX",
+        "postalCode": "77339-4412"
+      },
+      {
+        "line": [
+          "20171 Chasewood Park Drive"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77070-1437"
+      },
+      {
+        "line": [
+          "1475 FM 1960 BYPASS RD E"
+        ],
+        "city": "HUMBLE",
+        "state": "TX",
+        "postalCode": "77338-3909"
+      },
+      {
+        "line": [
+          "6400 Fannin, Suite 1500"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77030-1526"
+      },
+      {
+        "line": [
+          "1626 W Baker Road"
+        ],
+        "city": "BAYTOWN",
+        "state": "TX",
+        "postalCode": "77521-2271"
       },
       {
         "line": [
@@ -137,11 +224,124 @@
       },
       {
         "line": [
-          "7401 South Main"
+          "6565 Fannin Street"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77030-2703"
+      },
+      {
+        "line": [
+          "6621 Fannin Street"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77030-2358"
+      },
+      {
+        "line": [
+          "22751 PROFESSIONAL DR STE 250"
+        ],
+        "city": "KINGWOOD",
+        "state": "TX",
+        "postalCode": "77339-6028"
+      },
+      {
+        "line": [
+          "16655 Southwest Freeway"
+        ],
+        "city": "SUGAR LAND",
+        "state": "TX",
+        "postalCode": "77479-2329"
+      },
+      {
+        "line": [
+          "7401 Main Street"
         ],
         "city": "HOUSTON",
         "state": "TX",
         "postalCode": "77030-4509"
+      },
+      {
+        "line": [
+          "2635 W BAKER RD"
+        ],
+        "city": "BAYTOWN",
+        "state": "TX",
+        "postalCode": "77521-2206"
+      },
+      {
+        "line": [
+          "12141 Richmond Avenue"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77082-2408"
+      },
+      {
+        "line": [
+          "11100 Shadow Creek Parkway"
+        ],
+        "city": "PEARLAND",
+        "state": "TX",
+        "postalCode": "77584-7285"
+      },
+      {
+        "line": [
+          "21216 NORTHWEST FWY",
+          "STE 620"
+        ],
+        "city": "CYPRESS",
+        "state": "TX",
+        "postalCode": "77429-1439"
+      },
+      {
+        "line": [
+          "1313 Hermann Drive"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77004-7005"
+      },
+      {
+        "line": [
+          "921 GESSNER RD"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77024-2501"
+      },
+      {
+        "line": [
+          "7718 GARTH RD"
+        ],
+        "city": "BAYTOWN",
+        "state": "TX",
+        "postalCode": "77521-2206"
+      },
+      {
+        "line": [
+          "21820 Kingsland Blvd Ste 101A"
+        ],
+        "city": "KATY",
+        "state": "TX",
+        "postalCode": "77450-2507"
+      },
+      {
+        "line": [
+          "10655 Steepletop Drive"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77065-4222"
+      },
+      {
+        "line": [
+          "7515 Main St, Suite 800"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77030-4518"
       },
       {
         "line": [
@@ -163,91 +363,19 @@
       },
       {
         "line": [
+          "6560 Fannin Street"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77030-2703"
+      },
+      {
+        "line": [
           "1635 NORTH LOOP W"
         ],
         "city": "HOUSTON",
         "state": "TX",
         "postalCode": "77008-1532"
-      },
-      {
-        "line": [
-          "20171 Chasewood Park Drive"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77070-1437"
-      },
-      {
-        "line": [
-          "18951 Memorial North"
-        ],
-        "city": "HUMBLE",
-        "state": "TX",
-        "postalCode": "77338-4217"
-      },
-      {
-        "line": [
-          "6641 Main Street"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77030-4509"
-      },
-      {
-        "line": [
-          "23740 Woodford Place Dr"
-        ],
-        "city": "KINGWOOD",
-        "state": "TX",
-        "postalCode": "77339-1483"
-      },
-      {
-        "line": [
-          "17510 W Grand Parkway South, Suite 200"
-        ],
-        "city": "SUGAR LAND",
-        "state": "TX",
-        "postalCode": "77479-2647"
-      },
-      {
-        "line": [
-          "1211 Highway 6, Suite 70"
-        ],
-        "city": "SUGAR LAND",
-        "state": "TX",
-        "postalCode": "77478-4940"
-      },
-      {
-        "line": [
-          "18220 State Highway 249"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77070-4347"
-      },
-      {
-        "line": [
-          "13440 UNIVERSITY BLVD STE 100"
-        ],
-        "city": "SUGAR LAND",
-        "state": "TX",
-        "postalCode": "77479-4907"
-      },
-      {
-        "line": [
-          "4401 Garth Road"
-        ],
-        "city": "BAYTOWN",
-        "state": "TX",
-        "postalCode": "77521-2122"
-      },
-      {
-        "line": [
-          "7515 Main St, Suite 800"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77030-4518"
       },
       {
         "line": [
@@ -259,76 +387,11 @@
       },
       {
         "line": [
-          "7401 MAIN ST"
+          "17510 W Grand Parkway South, Suite 200"
         ],
-        "city": "HOUSTON",
+        "city": "SUGAR LAND",
         "state": "TX",
-        "postalCode": "77030-4509"
-      },
-      {
-        "line": [
-          "9250 PINECROFT DR"
-        ],
-        "city": "Shenandoah",
-        "state": "TX",
-        "postalCode": "77380-3280"
-      },
-      {
-        "line": [
-          "22999 US Highway 59 North"
-        ],
-        "city": "KINGWOOD",
-        "state": "TX",
-        "postalCode": "77339-4412"
-      },
-      {
-        "line": [
-          "500 Medical Center Blvd"
-        ],
-        "city": "WEBSTER",
-        "state": "TX",
-        "postalCode": "77598-4220"
-      },
-      {
-        "line": [
-          "11100 Shadow Creek Parkway"
-        ],
-        "city": "PEARLAND",
-        "state": "TX",
-        "postalCode": "77584-7285"
-      },
-      {
-        "line": [
-          "1475 FM 1960 BYPASS RD E"
-        ],
-        "city": "HUMBLE",
-        "state": "TX",
-        "postalCode": "77338-3909"
-      },
-      {
-        "line": [
-          "6560 Fannin Street"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77030-2703"
-      },
-      {
-        "line": [
-          "12141 Richmond Avenue"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77082-2408"
-      },
-      {
-        "line": [
-          "21216 NORTHWEST FWY",
-          "STE 620"
-        ],
-        "city": "CYPRESS",
-        "state": "TX",
-        "postalCode": "77429-1439"
+        "postalCode": "77479-2647"
       },
       {
         "line": [
@@ -340,131 +403,11 @@
       },
       {
         "line": [
-          "2525 West Bellfort, Suite 150"
+          "1211 Highway 6, Suite 70"
         ],
-        "city": "HOUSTON",
+        "city": "SUGAR LAND",
         "state": "TX",
-        "postalCode": "77054-5099"
-      },
-      {
-        "line": [
-          "333 North Texas Avenue"
-        ],
-        "city": "WEBSTER",
-        "state": "TX",
-        "postalCode": "77598-4966"
-      },
-      {
-        "line": [
-          "18500 Katy Freeway"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77094-1110"
-      },
-      {
-        "line": [
-          "1313 Hermann Drive"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77004-7005"
-      },
-      {
-        "line": [
-          "6400 Fannin, Suite 1500"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77030-1526"
-      },
-      {
-        "line": [
-          "4126 Southwest Freeway, Suite 225"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77027-7310"
-      },
-      {
-        "line": [
-          "22999 Highway 59 North"
-        ],
-        "city": "KINGWOOD",
-        "state": "TX",
-        "postalCode": "77339-4412"
-      },
-      {
-        "line": [
-          "21820 Kingsland Blvd Ste 101A"
-        ],
-        "city": "KATY",
-        "state": "TX",
-        "postalCode": "77450-2507"
-      },
-      {
-        "line": [
-          "21214 Highway 290"
-        ],
-        "city": "CYPRESS",
-        "state": "TX",
-        "postalCode": "77429-3373"
-      },
-      {
-        "line": [
-          "2635 W BAKER RD"
-        ],
-        "city": "BAYTOWN",
-        "state": "TX",
-        "postalCode": "77521-2206"
-      },
-      {
-        "line": [
-          "921 GESSNER RD"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77024-2501"
-      },
-      {
-        "line": [
-          "411 North First Street"
-        ],
-        "city": "BELLAIRE",
-        "state": "TX",
-        "postalCode": "77401-4027"
-      },
-      {
-        "line": [
-          "7401 Main St"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77030-4509"
-      },
-      {
-        "line": [
-          "520 BLOSSOM ST"
-        ],
-        "city": "WEBSTER",
-        "state": "TX",
-        "postalCode": "77598-4210"
-      },
-      {
-        "line": [
-          "11250 Fallbrook"
-        ],
-        "city": "HOUSTON",
-        "state": "TX",
-        "postalCode": "77065-4229"
-      },
-      {
-        "line": [
-          "7718 GARTH RD"
-        ],
-        "city": "BAYTOWN",
-        "state": "TX",
-        "postalCode": "77521-2206"
+        "postalCode": "77478-4940"
       },
       {
         "line": [
@@ -476,11 +419,27 @@
       },
       {
         "line": [
+          "7401 Main St"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77030-4509"
+      },
+      {
+        "line": [
           "300 Kingwood Medical Drive"
         ],
         "city": "KINGWOOD",
         "state": "TX",
         "postalCode": "77339-6400"
+      },
+      {
+        "line": [
+          "6011 West Sam Houston Parkway South"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77036-1646"
       },
       {
         "line": [
@@ -492,11 +451,52 @@
       },
       {
         "line": [
-          "7401 Main Street"
+          "333 North Texas Avenue"
+        ],
+        "city": "WEBSTER",
+        "state": "TX",
+        "postalCode": "77598-4966"
+      },
+      {
+        "line": [
+          "11713 SHADOW CREEK PKWY",
+          "STE 150"
+        ],
+        "city": "PEARLAND",
+        "state": "TX",
+        "postalCode": "77584-7198"
+      },
+      {
+        "line": [
+          "6641 Main Street"
         ],
         "city": "HOUSTON",
         "state": "TX",
         "postalCode": "77030-4509"
+      },
+      {
+        "line": [
+          "18500 Katy Freeway"
+        ],
+        "city": "HOUSTON",
+        "state": "TX",
+        "postalCode": "77094-1110"
+      },
+      {
+        "line": [
+          "21214 Highway 290"
+        ],
+        "city": "CYPRESS",
+        "state": "TX",
+        "postalCode": "77429-3373"
+      },
+      {
+        "line": [
+          "411 North First Street"
+        ],
+        "city": "BELLAIRE",
+        "state": "TX",
+        "postalCode": "77401-4027"
       }
     ],
     "extension": [

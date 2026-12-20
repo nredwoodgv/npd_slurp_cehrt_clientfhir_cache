@@ -22,11 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1111111111"
+        "value": "1831374255"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831374255"
+        "value": "1111111111"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -362,17 +362,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "1313 Mockingbird Lane"
-        ],
-        "city": "Mockingbird Heights",
-        "state": "CA",
-        "postalCode": "90210",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "3121 North Reynolds Road"
         ],
         "city": "Bryant",
@@ -423,6 +412,17 @@
         "city": "Crossett",
         "state": "AR",
         "postalCode": "71635",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1313 Mockingbird Lane"
+        ],
+        "city": "Mockingbird Heights",
+        "state": "CA",
+        "postalCode": "90210",
         "country": "USA"
       },
       {

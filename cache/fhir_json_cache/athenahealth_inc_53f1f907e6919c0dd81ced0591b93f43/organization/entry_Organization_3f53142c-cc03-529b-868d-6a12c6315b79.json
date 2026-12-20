@@ -14,30 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871666784"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598093718"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346254281"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598089104"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639318520"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770107302"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1376871947"
       },
       {
@@ -46,31 +22,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578363362"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174925663"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336153295"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053356162"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366768160"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1093117574"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821101809"
+        "value": "1578363362"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1639318520"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -78,19 +38,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235299926"
+        "value": "1174925663"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1265713077"
+        "value": "1770107302"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164149365"
+        "value": "1942531769"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497700397"
+        "value": "1821101809"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -98,18 +58,58 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942531769"
+        "value": "1346254281"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871666784"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1366768160"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235299926"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1336153295"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497700397"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598089104"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1265713077"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598093718"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164149365"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053356162"
       }
     ],
     "address": [
       {
         "line": [
-          "236 MCLAWS CIR",
-          "STE 105"
+          "7206 Market St",
+          "Ste A"
         ],
-        "city": "Williamsburg",
-        "state": "VA",
-        "postalCode": "23185-5674"
+        "city": "BOARDMAN",
+        "state": "OH",
+        "postalCode": "44512-4562"
       },
       {
         "line": [
@@ -122,15 +122,6 @@
       },
       {
         "line": [
-          "7206 MARKET ST",
-          "STE A"
-        ],
-        "city": "BOARDMAN",
-        "state": "OH",
-        "postalCode": "44512-4562"
-      },
-      {
-        "line": [
           "236 MCLAWS CIR",
           "STE 105"
         ],
@@ -140,8 +131,8 @@
       },
       {
         "line": [
-          "7206 Market St",
-          "Ste A"
+          "7206 MARKET ST",
+          "STE A"
         ],
         "city": "BOARDMAN",
         "state": "OH",
@@ -155,6 +146,15 @@
         "city": "BROOKFIELD",
         "state": "WI",
         "postalCode": "53005-6266"
+      },
+      {
+        "line": [
+          "236 MCLAWS CIR",
+          "STE 105"
+        ],
+        "city": "Williamsburg",
+        "state": "VA",
+        "postalCode": "23185-5674"
       },
       {
         "line": [

@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871204511"
+        "value": "1407095359"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407095359"
+        "value": "1013341734"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,36 +30,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013341734"
+        "value": "1871204511"
       }
     ],
     "address": [
-      {
-        "line": [
-          "600 West Lanier Ave",
-          "Ste 204"
-        ],
-        "city": "Fayetteville",
-        "state": "GA",
-        "postalCode": "30214-2113"
-      },
-      {
-        "line": [
-          "1365 Rock Quarry Rd",
-          "Suite 202"
-        ],
-        "city": "Stockbridge",
-        "state": "GA",
-        "postalCode": "30281-5023"
-      },
-      {
-        "line": [
-          "755 Old Norcross Rd"
-        ],
-        "city": "Lawrenceville",
-        "state": "GA",
-        "postalCode": "30046-4317"
-      },
       {
         "line": [
           "619 South 8th Street",
@@ -68,6 +42,15 @@
         "city": "Griffin",
         "state": "GA",
         "postalCode": "30224-4260"
+      },
+      {
+        "line": [
+          "1365 Rock Quarry Rd",
+          "Suite 301"
+        ],
+        "city": "Stockbridge",
+        "state": "GA",
+        "postalCode": "30281-5023"
       },
       {
         "line": [
@@ -81,11 +64,29 @@
       {
         "line": [
           "1365 Rock Quarry Rd",
-          "Suite 301"
+          "Suite 202"
         ],
         "city": "Stockbridge",
         "state": "GA",
         "postalCode": "30281-5023"
+      },
+      {
+        "line": [
+          "600 West Lanier Ave",
+          "Ste 204"
+        ],
+        "city": "Fayetteville",
+        "state": "GA",
+        "postalCode": "30214-2113"
+      },
+      {
+        "line": [
+          "2401 Newnan Crossing Blvd East",
+          "Suite 130"
+        ],
+        "city": "Newnan",
+        "state": "GA",
+        "postalCode": "30265-2409"
       },
       {
         "line": [
@@ -100,18 +101,17 @@
         "line": [
           "755 Old Norcross Rd"
         ],
-        "city": "LAWRENCEVILLE",
+        "city": "Lawrenceville",
         "state": "GA",
         "postalCode": "30046-4317"
       },
       {
         "line": [
-          "2401 Newnan Crossing Blvd East",
-          "Suite 130"
+          "755 Old Norcross Rd"
         ],
-        "city": "Newnan",
+        "city": "LAWRENCEVILLE",
         "state": "GA",
-        "postalCode": "30265-2409"
+        "postalCode": "30046-4317"
       }
     ],
     "extension": [

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548640642"
+        "value": "1174744379"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,10 +22,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174744379"
+        "value": "1548640642"
       }
     ],
     "address": [
+      {
+        "line": [
+          "101 MILLS ST"
+        ],
+        "city": "BROOKHAVEN",
+        "state": "MS",
+        "postalCode": "39601-2521"
+      },
+      {
+        "line": [
+          "524 BROOKMAN DR"
+        ],
+        "city": "BROOKHAVEN",
+        "state": "MS",
+        "postalCode": "39601-2384"
+      },
       {
         "line": [
           "427 HIGHWAY 51 N"
@@ -44,19 +60,11 @@
       },
       {
         "line": [
-          "503 SILVER CROSS DR"
+          "1012 D A Biglane Dr"
         ],
         "city": "BROOKHAVEN",
         "state": "MS",
-        "postalCode": "39601-2326"
-      },
-      {
-        "line": [
-          "101 MILLS ST"
-        ],
-        "city": "BROOKHAVEN",
-        "state": "MS",
-        "postalCode": "39601-2521"
+        "postalCode": "39601-2331"
       },
       {
         "line": [
@@ -68,19 +76,11 @@
       },
       {
         "line": [
-          "524 BROOKMAN DR"
+          "503 SILVER CROSS DR"
         ],
         "city": "BROOKHAVEN",
         "state": "MS",
-        "postalCode": "39601-2384"
-      },
-      {
-        "line": [
-          "1012 D A Biglane Dr"
-        ],
-        "city": "BROOKHAVEN",
-        "state": "MS",
-        "postalCode": "39601-2331"
+        "postalCode": "39601-2326"
       }
     ],
     "extension": [

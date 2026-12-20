@@ -14,19 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215348487"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1053373951"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649232984"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,15 +26,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215999511"
+        "value": "1669801585"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,10 +34,34 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215999511"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1962602300"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649232984"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730484031"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881656247"
       }
     ],
     "address": [
+      {
+        "line": [
+          "9006 N Navarro B"
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77904-1566"
+      },
       {
         "line": [
           "208 Marilyn Dr."
@@ -72,14 +80,6 @@
       },
       {
         "line": [
-          "5234 FM 1726"
-        ],
-        "city": "GOLIAD",
-        "state": "TX",
-        "postalCode": "77963-3805"
-      },
-      {
-        "line": [
           "104 S CRESCENT"
         ],
         "city": "VICTORIA",
@@ -88,11 +88,11 @@
       },
       {
         "line": [
-          "705 E SANTA ROSA ST."
+          "5234 FM 1726"
         ],
-        "city": "VICTORIA",
+        "city": "GOLIAD",
         "state": "TX",
-        "postalCode": "77901-8368"
+        "postalCode": "77963-3805"
       },
       {
         "line": [
@@ -104,19 +104,19 @@
       },
       {
         "line": [
-          "9006 N Navarro B"
-        ],
-        "city": "VICTORIA",
-        "state": "TX",
-        "postalCode": "77904-1566"
-      },
-      {
-        "line": [
           "5142 FM 1726"
         ],
         "city": "GOLIAD",
         "state": "TX",
         "postalCode": "77963-3805"
+      },
+      {
+        "line": [
+          "705 E SANTA ROSA ST."
+        ],
+        "city": "VICTORIA",
+        "state": "TX",
+        "postalCode": "77901-8368"
       },
       {
         "line": [

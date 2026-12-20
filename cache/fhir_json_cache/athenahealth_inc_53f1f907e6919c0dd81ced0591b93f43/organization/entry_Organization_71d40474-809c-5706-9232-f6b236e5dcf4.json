@@ -18,10 +18,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902043433"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1033294673"
       },
       {
@@ -30,11 +26,31 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598929135"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902043433"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396798302"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598929135"
+        "value": "1013705391"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437749678"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1063002202"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972193191"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -43,25 +59,25 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1518346469"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437749678"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013705391"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972193191"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063002202"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1559 Sparta St"
+        ],
+        "city": "McMinnville",
+        "state": "TN",
+        "postalCode": "37110-1316"
+      },
+      {
+        "line": [
+          "1559 SPARTA ST"
+        ],
+        "city": "MCMINNVILLE",
+        "state": "TN",
+        "postalCode": "37110-1316"
+      },
       {
         "line": [
           "1559 SPARTA STREET"
@@ -69,6 +85,14 @@
         "city": "MCMINNVILLE",
         "state": "TN",
         "postalCode": "37110-1316"
+      },
+      {
+        "line": [
+          "1559 SPARTA STREET"
+        ],
+        "city": "MCMINNVILLE",
+        "state": "TN",
+        "postalCode": "37110-1169"
       },
       {
         "line": [
@@ -88,46 +112,6 @@
       },
       {
         "line": [
-          "1559 Sparta St"
-        ],
-        "city": "McMinnville",
-        "state": "TN",
-        "postalCode": "37110-1316"
-      },
-      {
-        "line": [
-          "1559 Sparta St"
-        ],
-        "city": "MC MINNVILLE",
-        "state": "TN",
-        "postalCode": "37110-1316"
-      },
-      {
-        "line": [
-          "1559 SPARTA STREET"
-        ],
-        "city": "MCMINNVILLE",
-        "state": "TN",
-        "postalCode": "37110-1169"
-      },
-      {
-        "line": [
-          "1559 SPARTA ST"
-        ],
-        "city": "MCMINNVILLE",
-        "state": "TN",
-        "postalCode": "37110-1316"
-      },
-      {
-        "line": [
-          "1589 Sparta St"
-        ],
-        "city": "McMinnville",
-        "state": "TN",
-        "postalCode": "37110-1316"
-      },
-      {
-        "line": [
           "2413 S Chancery St"
         ],
         "city": "MCMINNVILLE",
@@ -141,6 +125,22 @@
         "city": "MCMINNVILLE",
         "state": "TN",
         "postalCode": "37110-1392"
+      },
+      {
+        "line": [
+          "1589 Sparta St"
+        ],
+        "city": "McMinnville",
+        "state": "TN",
+        "postalCode": "37110-1316"
+      },
+      {
+        "line": [
+          "1559 Sparta St"
+        ],
+        "city": "MC MINNVILLE",
+        "state": "TN",
+        "postalCode": "37110-1316"
       }
     ],
     "extension": [

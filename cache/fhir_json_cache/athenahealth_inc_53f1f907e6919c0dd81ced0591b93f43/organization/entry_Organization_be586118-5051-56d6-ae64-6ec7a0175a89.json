@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598632218"
+        "value": "1598357600"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,7 +22,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1407518780"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1427668169"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598632218"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1336738350"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831064609"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,42 +50,25 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871172957"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831064609"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407518780"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1376358895"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871172957"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1801526009"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1427668169"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598357600"
       }
     ],
     "address": [
       {
         "line": [
-          "6001 MENAUL BLVD NE",
-          "# 1113"
+          "512 S Peterson Avenue #2006"
         ],
-        "city": "ALBUQUERQUE",
-        "state": "NM",
-        "postalCode": "87110-3379"
+        "city": "DOUGLAS",
+        "state": "GA",
+        "postalCode": "31533-5254"
       },
       {
         "line": [
@@ -82,12 +81,46 @@
       },
       {
         "line": [
+          "470 NOOR AVE",
+          "Suite B. #1057"
+        ],
+        "city": "SOUTH SAN FRANCISCO",
+        "state": "CA",
+        "postalCode": "94080-5957"
+      },
+      {
+        "line": [
+          "6 LIBERTY SQUARE #2694"
+        ],
+        "city": "BOSTON",
+        "state": "MA",
+        "postalCode": "02109-5800"
+      },
+      {
+        "line": [
+          "6001 MENAUL BLVD NE",
+          "# 1113"
+        ],
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "postalCode": "87110-3379"
+      },
+      {
+        "line": [
           "613 Washington Blvd",
           "#1151"
         ],
         "city": "JERSEY CITY",
         "state": "NJ",
         "postalCode": "07310-2900"
+      },
+      {
+        "line": [
+          "2550 Albany Avenue, #1074"
+        ],
+        "city": "WEST HARTFORD",
+        "state": "CT",
+        "postalCode": "06117-2335"
       },
       {
         "line": [
@@ -107,6 +140,14 @@
       },
       {
         "line": [
+          "208 S LA SALLE ST STE 814"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60604-1101"
+      },
+      {
+        "line": [
           "80 Arkay Drive",
           "SUITE 230"
         ],
@@ -116,52 +157,11 @@
       },
       {
         "line": [
-          "2550 Albany Avenue, #1074"
-        ],
-        "city": "WEST HARTFORD",
-        "state": "CT",
-        "postalCode": "06117-2335"
-      },
-      {
-        "line": [
-          "470 NOOR AVE",
-          "Suite B. #1057"
-        ],
-        "city": "SOUTH SAN FRANCISCO",
-        "state": "CA",
-        "postalCode": "94080-5957"
-      },
-      {
-        "line": [
-          "208 S LA SALLE ST STE 814"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60604-1101"
-      },
-      {
-        "line": [
           "101 N 1st Ave"
         ],
         "city": "PHOENIX",
         "state": "AZ",
         "postalCode": "85003-1902"
-      },
-      {
-        "line": [
-          "6 LIBERTY SQUARE #2694"
-        ],
-        "city": "BOSTON",
-        "state": "MA",
-        "postalCode": "02109-5800"
-      },
-      {
-        "line": [
-          "512 S Peterson Avenue #2006"
-        ],
-        "city": "DOUGLAS",
-        "state": "GA",
-        "postalCode": "31533-5254"
       }
     ],
     "extension": [

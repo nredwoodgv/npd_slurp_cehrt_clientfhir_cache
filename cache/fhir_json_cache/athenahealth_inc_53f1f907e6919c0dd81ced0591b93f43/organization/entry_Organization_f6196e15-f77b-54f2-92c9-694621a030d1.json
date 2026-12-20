@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285931089"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013031368"
+        "value": "1649228966"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,25 +22,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649228966"
+        "value": "1013031368"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1285931089"
       }
     ],
     "address": [
       {
         "line": [
-          "1901 TATE SPRINGS ROAD"
+          "291 McBride Lane"
         ],
-        "city": "LYNCHBURG",
+        "city": "GRETNA",
         "state": "VA",
-        "postalCode": "24501-1109"
-      },
-      {
-        "line": [
-          "3300 RIVERMONT AVENUE"
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24503-2030"
+        "postalCode": "24557-2773"
       },
       {
         "line": [
@@ -56,19 +48,11 @@
       },
       {
         "line": [
-          "291 McBride Lane"
-        ],
-        "city": "GRETNA",
-        "state": "VA",
-        "postalCode": "24557-2773"
-      },
-      {
-        "line": [
-          "2025 TATE SRINGS ROAD SUITE B1"
+          "3300 RIVERMONT AVENUE"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-1116"
+        "postalCode": "24503-2030"
       },
       {
         "line": [
@@ -77,6 +61,22 @@
         "city": "DANVILLE",
         "state": "VA",
         "postalCode": "24541-4630"
+      },
+      {
+        "line": [
+          "1901 TATE SPRINGS ROAD"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24501-1109"
+      },
+      {
+        "line": [
+          "2025 TATE SRINGS ROAD SUITE B1"
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24501-1116"
       }
     ],
     "extension": [

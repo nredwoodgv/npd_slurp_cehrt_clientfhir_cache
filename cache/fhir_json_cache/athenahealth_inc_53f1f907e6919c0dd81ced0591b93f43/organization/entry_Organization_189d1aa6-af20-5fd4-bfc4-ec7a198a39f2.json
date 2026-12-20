@@ -14,19 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1629538491"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962025148"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1275290694"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730412388"
+        "value": "1629538491"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,33 +26,49 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730412388"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1508489782"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962025148"
       }
     ],
     "address": [
       {
         "line": [
-          "3101 Highway 71 East Ste 107"
+          "249 Sportsplex Drive, Suite 200"
         ],
-        "city": "BASTROP",
+        "city": "Dripping Springs",
         "state": "TX",
-        "postalCode": "78602-5157"
+        "postalCode": "78620-2350"
       },
       {
         "line": [
-          "1301 W 38th St Ste 107"
+          "6811 Austin Center Blvd Ste 410"
         ],
         "city": "Austin",
         "state": "TX",
-        "postalCode": "78705-1010"
+        "postalCode": "78731-3157"
       },
       {
         "line": [
-          "1004 W 32nd St"
+          "9670 RR 12"
         ],
-        "city": "Lampasas",
+        "city": "Wimberley",
         "state": "TX",
-        "postalCode": "76550-1820"
+        "postalCode": "78676-5238"
+      },
+      {
+        "line": [
+          "1401 Medical Pkwy Bldg B, Ste 220"
+        ],
+        "city": "CEDAR PARK",
+        "state": "TX",
+        "postalCode": "78613-5013"
       },
       {
         "line": [
@@ -73,27 +81,27 @@
       },
       {
         "line": [
-          "6811 Austin Center Blvd Ste 410"
+          "3101 Highway 71 East Ste 107"
         ],
-        "city": "Austin",
+        "city": "BASTROP",
         "state": "TX",
-        "postalCode": "78731-3157"
+        "postalCode": "78602-5157"
       },
       {
         "line": [
-          "1401 Medical Pkwy Bldg B, Ste 220"
+          "1004 W 32nd St"
         ],
-        "city": "CEDAR PARK",
+        "city": "Lampasas",
         "state": "TX",
-        "postalCode": "78613-5013"
+        "postalCode": "76550-1820"
       },
       {
         "line": [
-          "11714 Wilson Parke Ave Ste 150"
+          "4112 Links Ln,  Ste 101"
         ],
-        "city": "AUSTIN",
+        "city": "ROUND ROCK",
         "state": "TX",
-        "postalCode": "78726-4061"
+        "postalCode": "78664-3902"
       },
       {
         "line": [
@@ -105,27 +113,19 @@
       },
       {
         "line": [
-          "249 Sportsplex Drive, Suite 200"
+          "11714 Wilson Parke Ave Ste 150"
         ],
-        "city": "Dripping Springs",
+        "city": "AUSTIN",
         "state": "TX",
-        "postalCode": "78620-2350"
+        "postalCode": "78726-4061"
       },
       {
         "line": [
-          "9670 RR 12"
+          "1301 W 38th St Ste 107"
         ],
-        "city": "Wimberley",
+        "city": "Austin",
         "state": "TX",
-        "postalCode": "78676-5238"
-      },
-      {
-        "line": [
-          "4112 Links Ln,  Ste 101"
-        ],
-        "city": "ROUND ROCK",
-        "state": "TX",
-        "postalCode": "78664-3902"
+        "postalCode": "78705-1010"
       }
     ],
     "extension": [

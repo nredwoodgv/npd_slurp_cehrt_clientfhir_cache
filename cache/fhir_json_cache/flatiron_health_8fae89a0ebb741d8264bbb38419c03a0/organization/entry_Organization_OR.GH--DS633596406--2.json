@@ -66,6 +66,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "000010000"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1457979601"
       },
       {
@@ -360,6 +364,17 @@
         "city": "Wheat Ridge",
         "state": "CO",
         "postalCode": "80033-6005",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "1232 Rose Lane"
+        ],
+        "city": "Denver",
+        "state": "CO",
+        "postalCode": "80202",
         "country": "USA"
       },
       {

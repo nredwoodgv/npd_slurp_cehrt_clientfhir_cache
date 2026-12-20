@@ -14,11 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093102816"
+        "value": "1366839185"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1316334139"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1093102816"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -27,21 +31,9 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1689051849"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366839185"
       }
     ],
     "address": [
-      {
-        "line": [
-          "3700 SOUTH MAIN STREET"
-        ],
-        "city": "BLACKSBURG",
-        "state": "VA",
-        "postalCode": "24060-7017"
-      },
       {
         "line": [
           "1 ARH LANE"
@@ -52,11 +44,11 @@
       },
       {
         "line": [
-          "2706 OGDEN ROAD"
+          "2400 LEE HIGHWAY"
         ],
-        "city": "ROANOKE",
+        "city": "PULASKI",
         "state": "VA",
-        "postalCode": "24018-0600"
+        "postalCode": "24301-2326"
       },
       {
         "line": [
@@ -68,11 +60,19 @@
       },
       {
         "line": [
-          "2400 LEE HIGHWAY"
+          "3700 SOUTH MAIN STREET"
         ],
-        "city": "PULASKI",
+        "city": "BLACKSBURG",
         "state": "VA",
-        "postalCode": "24301-2326"
+        "postalCode": "24060-7017"
+      },
+      {
+        "line": [
+          "2706 OGDEN ROAD"
+        ],
+        "city": "ROANOKE",
+        "state": "VA",
+        "postalCode": "24018-0600"
       }
     ],
     "extension": [

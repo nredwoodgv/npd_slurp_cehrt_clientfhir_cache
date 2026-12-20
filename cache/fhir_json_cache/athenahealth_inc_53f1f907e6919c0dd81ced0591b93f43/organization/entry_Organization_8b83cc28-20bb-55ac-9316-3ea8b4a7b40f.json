@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1265507537"
+        "value": "1942554514"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942554514"
+        "value": "1265507537"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -28,19 +28,11 @@
     "address": [
       {
         "line": [
-          "3400 MINISTRY PARKWAY"
+          "3301 CRANBERRY BLVD"
         ],
-        "city": "SCHOFIELD",
+        "city": "WESTON",
         "state": "WI",
-        "postalCode": "54476-5220"
-      },
-      {
-        "line": [
-          "1901 WESTWOOD CENTER BLVD"
-        ],
-        "city": "WAUSAU",
-        "state": "WI",
-        "postalCode": "54401-2892"
+        "postalCode": "54476-5216"
       },
       {
         "line": [
@@ -60,11 +52,19 @@
       },
       {
         "line": [
-          "3301 CRANBERRY BLVD"
+          "1901 WESTWOOD CENTER BLVD"
         ],
-        "city": "WESTON",
+        "city": "WAUSAU",
         "state": "WI",
-        "postalCode": "54476-5216"
+        "postalCode": "54401-2892"
+      },
+      {
+        "line": [
+          "3400 MINISTRY PARKWAY"
+        ],
+        "city": "SCHOFIELD",
+        "state": "WI",
+        "postalCode": "54476-5220"
       }
     ],
     "extension": [

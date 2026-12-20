@@ -14,30 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235452335"
+        "value": "1588985832"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588985832"
+        "value": "1235452335"
       }
     ],
     "address": [
-      {
-        "line": [
-          "319 East Palm Drive Suite B"
-        ],
-        "city": "PLACENTIA",
-        "state": "CA",
-        "postalCode": "92870-3238"
-      },
-      {
-        "line": [
-          "10683 Magnolia Avenue, Suite B"
-        ],
-        "city": "RIVERSIDE",
-        "state": "CA",
-        "postalCode": "92505-1893"
-      },
       {
         "line": [
           "655 Camino De Los Mares Suite 120"
@@ -48,19 +32,11 @@
       },
       {
         "line": [
-          "2121 Wilshire Boulevard, Suite 101"
+          "26691 Plaza Estival, Suite 201"
         ],
-        "city": "SANTA MONICA",
+        "city": "MISSION VIEJO",
         "state": "CA",
-        "postalCode": "90403-5742"
-      },
-      {
-        "line": [
-          "400 Carlton Avenue Suite 1"
-        ],
-        "city": "LOS GATOS",
-        "state": "CA",
-        "postalCode": "95032-2629"
+        "postalCode": "92691-6329"
       },
       {
         "line": [
@@ -72,6 +48,22 @@
       },
       {
         "line": [
+          "10683 Magnolia Avenue, Suite B"
+        ],
+        "city": "RIVERSIDE",
+        "state": "CA",
+        "postalCode": "92505-1893"
+      },
+      {
+        "line": [
+          "319 East Palm Drive Suite B"
+        ],
+        "city": "PLACENTIA",
+        "state": "CA",
+        "postalCode": "92870-3238"
+      },
+      {
+        "line": [
           "22821 Lake Forest Drive, Suite 115"
         ],
         "city": "LAKE FOREST",
@@ -80,11 +72,19 @@
       },
       {
         "line": [
-          "26691 Plaza Estival, Suite 201"
+          "400 Carlton Avenue Suite 1"
         ],
-        "city": "MISSION VIEJO",
+        "city": "LOS GATOS",
         "state": "CA",
-        "postalCode": "92691-6329"
+        "postalCode": "95032-2629"
+      },
+      {
+        "line": [
+          "2121 Wilshire Boulevard, Suite 101"
+        ],
+        "city": "SANTA MONICA",
+        "state": "CA",
+        "postalCode": "90403-5742"
       }
     ],
     "extension": [

@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013061886"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1720254261"
+        "value": "1053473199"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,10 +22,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053473199"
+        "value": "1720254261"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013061886"
       }
     ],
     "address": [
+      {
+        "line": [
+          "5215 LOUGHBORO RD NW"
+        ],
+        "city": "WASHINGTON",
+        "state": "DC",
+        "postalCode": "20016-2618"
+      },
       {
         "line": [
           "5550 FRIENDSHIP BLVD",
@@ -41,11 +49,12 @@
       },
       {
         "line": [
-          "5215 LOUGHBORO RD NW"
+          "5530 WISCONSIN AVE",
+          "STE 1620"
         ],
-        "city": "WASHINGTON",
-        "state": "DC",
-        "postalCode": "20016-2618"
+        "city": "CHEVY CHASE",
+        "state": "MD",
+        "postalCode": "20815-4322"
       },
       {
         "line": [
@@ -57,21 +66,11 @@
       },
       {
         "line": [
-          "5301 WISCONSIN AVE NW",
-          "STE 520"
+          "5301 WISCONSIN AVE NW STE 520"
         ],
         "city": "WASHINGTON",
         "state": "DC",
         "postalCode": "20015-2015"
-      },
-      {
-        "line": [
-          "5530 WISCONSIN AVE",
-          "STE 1620"
-        ],
-        "city": "CHEVY CHASE",
-        "state": "MD",
-        "postalCode": "20815-4322"
       }
     ],
     "extension": [

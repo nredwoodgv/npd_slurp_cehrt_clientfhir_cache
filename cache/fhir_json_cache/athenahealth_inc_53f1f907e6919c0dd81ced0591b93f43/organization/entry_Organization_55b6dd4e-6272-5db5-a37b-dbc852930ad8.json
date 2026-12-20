@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356630990"
+        "value": "1033943105"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033943105"
+        "value": "1356630990"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -28,11 +28,12 @@
     "address": [
       {
         "line": [
-          "1163 Johnson Ferry Road"
+          "2860 Ronald Reagan Blvd",
+          "Suite 300"
         ],
-        "city": "MARIETTA",
+        "city": "CUMMING",
         "state": "GA",
-        "postalCode": "30068-2764"
+        "postalCode": "30041-0001"
       },
       {
         "line": [
@@ -45,15 +46,6 @@
       },
       {
         "line": [
-          "2001 Peachtree Road NE",
-          "Suite 705"
-        ],
-        "city": "ATLANTA",
-        "state": "GA",
-        "postalCode": "30309-1476"
-      },
-      {
-        "line": [
           "1524 River Place",
           "Suite 200"
         ],
@@ -63,8 +55,16 @@
       },
       {
         "line": [
-          "1163 Johnson Ferry Road",
-          "Suite 200"
+          "1000 Northside Drive",
+          "Suite 1500"
+        ],
+        "city": "ATLANTA",
+        "state": "GA",
+        "postalCode": "30318-5472"
+      },
+      {
+        "line": [
+          "1163 Johnson Ferry Road"
         ],
         "city": "MARIETTA",
         "state": "GA",
@@ -90,6 +90,51 @@
       },
       {
         "line": [
+          "2001 Peachtree Rd",
+          "suite 705"
+        ],
+        "city": "ATLANTA",
+        "state": "GA",
+        "postalCode": "30309-1476"
+      },
+      {
+        "line": [
+          "2001 Peachtree Road NE",
+          "Suite 705"
+        ],
+        "city": "ATLANTA",
+        "state": "GA",
+        "postalCode": "30309-1476"
+      },
+      {
+        "line": [
+          "3870 Pleasant Hill Road",
+          "Suite 1"
+        ],
+        "city": "DULUTH",
+        "state": "GA",
+        "postalCode": "30096-4807"
+      },
+      {
+        "line": [
+          "3200 DOWNWOOD CIRCLE NW",
+          "SUITE 700"
+        ],
+        "city": "ATLANTA",
+        "state": "GA",
+        "postalCode": "30327-1610"
+      },
+      {
+        "line": [
+          "142 Prestige Lane",
+          "Suite 600"
+        ],
+        "city": "DAWSONVILLE",
+        "state": "GA",
+        "postalCode": "30534-6254"
+      },
+      {
+        "line": [
           "2860 Ronald Reagan Blvd",
           "Suite 200"
         ],
@@ -108,86 +153,6 @@
       },
       {
         "line": [
-          "550 Peachtree Street NE"
-        ],
-        "city": "ATLANTA",
-        "state": "GA",
-        "postalCode": "30308-2247"
-      },
-      {
-        "line": [
-          "142 Prestige Lane",
-          "Suite 600"
-        ],
-        "city": "DAWSONVILLE",
-        "state": "GA",
-        "postalCode": "30534-6254"
-      },
-      {
-        "line": [
-          "11800 Amber Park Drive Parkway 400",
-          "Building One, Suite 200"
-        ],
-        "city": "ALPHARETTA",
-        "state": "GA",
-        "postalCode": "30005-3707"
-      },
-      {
-        "line": [
-          "3200 DOWNWOOD CIRCLE NW",
-          "SUITE 700"
-        ],
-        "city": "ATLANTA",
-        "state": "GA",
-        "postalCode": "30327-1610"
-      },
-      {
-        "line": [
-          "2001 Peachtree Rd",
-          "suite 705"
-        ],
-        "city": "ATLANTA",
-        "state": "GA",
-        "postalCode": "30309-1476"
-      },
-      {
-        "line": [
-          "2860 Ronald Reagan Blvd",
-          "Suite 300"
-        ],
-        "city": "CUMMING",
-        "state": "GA",
-        "postalCode": "30041-0001"
-      },
-      {
-        "line": [
-          "142 Prestige Lane",
-          "Suite 600"
-        ],
-        "city": "DAWSONVILLE",
-        "state": "GA",
-        "postalCode": "30534-6253"
-      },
-      {
-        "line": [
-          "3870 Pleasant Hill Road",
-          "Suite 1"
-        ],
-        "city": "DULUTH",
-        "state": "GA",
-        "postalCode": "30096-4807"
-      },
-      {
-        "line": [
-          "1000 Northside Drive",
-          "Suite 1500"
-        ],
-        "city": "ATLANTA",
-        "state": "GA",
-        "postalCode": "30318-5472"
-      },
-      {
-        "line": [
           "5505 Peachtree Dunwoody Road",
           "Suite 600"
         ],
@@ -197,20 +162,11 @@
       },
       {
         "line": [
-          "3870 Pleasant Hill Road",
-          "Suite 100"
+          "550 Peachtree Street NE"
         ],
-        "city": "DULUTH",
+        "city": "ATLANTA",
         "state": "GA",
-        "postalCode": "30096-4807"
-      },
-      {
-        "line": [
-          "2860 RONALD REAGAN BLVD"
-        ],
-        "city": "CUMMING",
-        "state": "GA",
-        "postalCode": "30041-0001"
+        "postalCode": "30308-2247"
       },
       {
         "line": [
@@ -223,11 +179,55 @@
       },
       {
         "line": [
+          "142 Prestige Lane",
+          "Suite 600"
+        ],
+        "city": "DAWSONVILLE",
+        "state": "GA",
+        "postalCode": "30534-6253"
+      },
+      {
+        "line": [
+          "2860 RONALD REAGAN BLVD"
+        ],
+        "city": "CUMMING",
+        "state": "GA",
+        "postalCode": "30041-0001"
+      },
+      {
+        "line": [
           "142 PRESTIGE LN STE 600"
         ],
         "city": "DAWSONVILLE",
         "state": "GA",
         "postalCode": "30534-6254"
+      },
+      {
+        "line": [
+          "1163 Johnson Ferry Road",
+          "Suite 200"
+        ],
+        "city": "MARIETTA",
+        "state": "GA",
+        "postalCode": "30068-2764"
+      },
+      {
+        "line": [
+          "3870 Pleasant Hill Road",
+          "Suite 100"
+        ],
+        "city": "DULUTH",
+        "state": "GA",
+        "postalCode": "30096-4807"
+      },
+      {
+        "line": [
+          "11800 Amber Park Drive Parkway 400",
+          "Building One, Suite 200"
+        ],
+        "city": "ALPHARETTA",
+        "state": "GA",
+        "postalCode": "30005-3707"
       }
     ],
     "extension": [

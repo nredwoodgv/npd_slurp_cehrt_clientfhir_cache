@@ -14,31 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992752224"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1528782042"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396782363"
+        "value": "1992752224"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1780638478"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1396782363"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2419 W Cornerstone Ct",
-          "Suite A"
-        ],
-        "city": "Peoria",
-        "state": "IL",
-        "postalCode": "61614-2529"
-      },
       {
         "line": [
           "2419 W Cornerstone Ct"
@@ -49,11 +40,12 @@
       },
       {
         "line": [
-          "2419 W Cornerstone Ct"
+          "2419 W Cornerstone Ct",
+          "Suite A"
         ],
         "city": "Peoria",
         "state": "IL",
-        "postalCode": "61614-2532"
+        "postalCode": "61614-2529"
       },
       {
         "line": [
@@ -70,6 +62,14 @@
         "city": "Peoria",
         "state": "IL",
         "postalCode": "61614-2531"
+      },
+      {
+        "line": [
+          "2419 W Cornerstone Ct"
+        ],
+        "city": "Peoria",
+        "state": "IL",
+        "postalCode": "61614-2532"
       }
     ],
     "extension": [

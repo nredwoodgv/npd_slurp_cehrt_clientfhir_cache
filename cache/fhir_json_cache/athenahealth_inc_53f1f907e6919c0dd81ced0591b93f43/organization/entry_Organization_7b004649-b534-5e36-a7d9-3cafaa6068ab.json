@@ -14,55 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679366843"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710753066"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013700228"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205617370"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003688037"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023801230"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558133587"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1922870955"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831970904"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649051715"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235811787"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730972944"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164203238"
+        "value": "1710768882"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -70,15 +22,59 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1831970904"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1922870955"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1649051715"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1679366843"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1023801230"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730972944"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710753066"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1205617370"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1811778988"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710768882"
+        "value": "1013700228"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790679264"
+        "value": "1003688037"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235811787"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1558133587"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164203238"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -90,11 +86,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1154200970"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1124907951"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154200970"
+        "value": "1790679264"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -104,29 +104,21 @@
     "address": [
       {
         "line": [
+          "255 Low St",
+          "Ste 302"
+        ],
+        "city": "Newburyport",
+        "state": "MA",
+        "postalCode": "01950-3596"
+      },
+      {
+        "line": [
           "140 Wood Rd",
           "Ste 206"
         ],
         "city": "Braintree",
         "state": "MA",
         "postalCode": "02184-2508"
-      },
-      {
-        "line": [
-          "4 Mount Royal Ave",
-          "Ste 360"
-        ],
-        "city": "Marlborough",
-        "state": "MA",
-        "postalCode": "01752-1961"
-      },
-      {
-        "line": [
-          "80 GUEST ST"
-        ],
-        "city": "BRIGHTON",
-        "state": "MA",
-        "postalCode": "02135-2071"
       },
       {
         "line": [
@@ -139,12 +131,21 @@
       },
       {
         "line": [
-          "255 Low St",
-          "Ste 302"
+          "4 Mount Royal Ave",
+          "Ste 360"
         ],
-        "city": "Newburyport",
+        "city": "Marlborough",
         "state": "MA",
-        "postalCode": "01950-3596"
+        "postalCode": "01752-1961"
+      },
+      {
+        "line": [
+          "40 Shattuck Rd",
+          "Ste 250"
+        ],
+        "city": "Andover",
+        "state": "MA",
+        "postalCode": "01810-2492"
       },
       {
         "line": [
@@ -157,12 +158,11 @@
       },
       {
         "line": [
-          "40 Shattuck Rd",
-          "Ste 250"
+          "80 GUEST ST"
         ],
-        "city": "Andover",
+        "city": "BRIGHTON",
         "state": "MA",
-        "postalCode": "01810-2492"
+        "postalCode": "02135-2071"
       },
       {
         "line": [

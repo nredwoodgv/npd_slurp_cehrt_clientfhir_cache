@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538420104"
+        "value": "1417297847"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558797118"
+        "value": "1538420104"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,26 +26,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417297847"
+        "value": "1558797118"
       }
     ],
     "address": [
       {
         "line": [
-          "1441 Florida Ave"
+          "1441 FLORIDA AVE"
         ],
         "city": "MODESTO",
         "state": "CA",
-        "postalCode": "95350-4400"
+        "postalCode": "95350-4405"
       },
       {
         "line": [
-          "1801 Colorado Ave",
-          "Ste 140"
+          "1335 Coffee Road",
+          "Suite 201"
         ],
-        "city": "TURLOCK",
+        "city": "MODESTO",
         "state": "CA",
-        "postalCode": "95382-2711"
+        "postalCode": "95355-3192"
       },
       {
         "line": [
@@ -65,36 +65,29 @@
       },
       {
         "line": [
-          "1335 Coffee Road",
-          "Suite 201"
+          "609 East Orangeburg Avenue",
+          "Suite B"
         ],
         "city": "MODESTO",
         "state": "CA",
-        "postalCode": "95355-3192"
+        "postalCode": "95350-5512"
       },
       {
         "line": [
-          "730 17th Street"
+          "1205 East NORTH ST"
         ],
-        "city": "MODESTO",
+        "city": "MANTECA",
         "state": "CA",
-        "postalCode": "95354-1209"
+        "postalCode": "95336-4932"
       },
       {
         "line": [
-          "1441 FLORIDA AVE"
+          "2336 Sylvan Avenue",
+          "Suite B"
         ],
         "city": "MODESTO",
         "state": "CA",
-        "postalCode": "95350-4405"
-      },
-      {
-        "line": [
-          "1700 Coffee RD"
-        ],
-        "city": "MODESTO",
-        "state": "CA",
-        "postalCode": "95355-2803"
+        "postalCode": "95356-9211"
       },
       {
         "line": [
@@ -106,19 +99,12 @@
       },
       {
         "line": [
-          "334 Northgate Dr"
+          "880 East Tuolumne Road",
+          "Suite 101"
         ],
-        "city": "MANTECA",
+        "city": "TURLOCK",
         "state": "CA",
-        "postalCode": "95336-3139"
-      },
-      {
-        "line": [
-          "1205 E North ST"
-        ],
-        "city": "MANTECA",
-        "state": "CA",
-        "postalCode": "95336-4932"
+        "postalCode": "95382-1549"
       },
       {
         "line": [
@@ -139,55 +125,11 @@
       },
       {
         "line": [
-          "880 E TUOLUMNE RD",
-          "STE 202"
-        ],
-        "city": "TURLOCK",
-        "state": "CA",
-        "postalCode": "95382-1550"
-      },
-      {
-        "line": [
-          "1541 Florida Ave",
-          "Ste 101"
-        ],
-        "city": "MODESTO",
-        "state": "CA",
-        "postalCode": "95350-4438"
-      },
-      {
-        "line": [
-          "609 East Orangeburg Avenue",
-          "Suite B"
-        ],
-        "city": "MODESTO",
-        "state": "CA",
-        "postalCode": "95350-5512"
-      },
-      {
-        "line": [
-          "1205 East North Street"
+          "334 Northgate Dr"
         ],
         "city": "MANTECA",
         "state": "CA",
-        "postalCode": "95336-4932"
-      },
-      {
-        "line": [
-          "1300 Mable Ave",
-          "Suite 1"
-        ],
-        "city": "MODESTO",
-        "state": "CA",
-        "postalCode": "95355-1120"
-      },
-      {
-        "line": [
-          "2121 Colorado Ave Ste C"
-        ],
-        "city": "TURLOCK",
-        "state": "CA",
-        "postalCode": "95382-2012"
+        "postalCode": "95336-3139"
       },
       {
         "line": [
@@ -199,21 +141,28 @@
       },
       {
         "line": [
-          "2336 Sylvan Avenue",
-          "Suite B"
+          "880 E TUOLUMNE RD",
+          "STE 202"
         ],
-        "city": "MODESTO",
+        "city": "TURLOCK",
         "state": "CA",
-        "postalCode": "95356-9211"
+        "postalCode": "95382-1550"
       },
       {
         "line": [
-          "2160 W GRANT LINE RD",
-          "STE 120"
+          "1700 Coffee RD"
         ],
-        "city": "TRACY",
+        "city": "MODESTO",
         "state": "CA",
-        "postalCode": "95377-7331"
+        "postalCode": "95355-2803"
+      },
+      {
+        "line": [
+          "1205 East North Street"
+        ],
+        "city": "MANTECA",
+        "state": "CA",
+        "postalCode": "95336-4932"
       },
       {
         "line": [
@@ -234,11 +183,29 @@
       },
       {
         "line": [
-          "1205 East NORTH ST"
+          "1541 Florida Ave",
+          "Ste 101"
         ],
-        "city": "MANTECA",
+        "city": "MODESTO",
         "state": "CA",
-        "postalCode": "95336-4932"
+        "postalCode": "95350-4438"
+      },
+      {
+        "line": [
+          "2160 W GRANT LINE RD",
+          "STE 120"
+        ],
+        "city": "TRACY",
+        "state": "CA",
+        "postalCode": "95377-7331"
+      },
+      {
+        "line": [
+          "1441 Florida Ave"
+        ],
+        "city": "MODESTO",
+        "state": "CA",
+        "postalCode": "95350-4400"
       },
       {
         "line": [
@@ -251,12 +218,45 @@
       },
       {
         "line": [
-          "880 East Tuolumne Road",
-          "Suite 101"
+          "1300 Mable Ave",
+          "Suite 1"
+        ],
+        "city": "MODESTO",
+        "state": "CA",
+        "postalCode": "95355-1120"
+      },
+      {
+        "line": [
+          "2121 Colorado Ave Ste C"
         ],
         "city": "TURLOCK",
         "state": "CA",
-        "postalCode": "95382-1549"
+        "postalCode": "95382-2012"
+      },
+      {
+        "line": [
+          "1801 Colorado Ave",
+          "Ste 140"
+        ],
+        "city": "TURLOCK",
+        "state": "CA",
+        "postalCode": "95382-2711"
+      },
+      {
+        "line": [
+          "1205 E North ST"
+        ],
+        "city": "MANTECA",
+        "state": "CA",
+        "postalCode": "95336-4932"
+      },
+      {
+        "line": [
+          "730 17th Street"
+        ],
+        "city": "MODESTO",
+        "state": "CA",
+        "postalCode": "95354-1209"
       },
       {
         "line": [

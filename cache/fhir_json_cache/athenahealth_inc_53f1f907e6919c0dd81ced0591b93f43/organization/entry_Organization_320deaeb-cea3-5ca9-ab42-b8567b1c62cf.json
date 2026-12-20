@@ -22,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861418220"
+        "value": "1114344280"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,27 +30,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114344280"
+        "value": "1861418220"
       }
     ],
     "address": [
       {
         "line": [
-          "7671 Quarterfield Rd",
+          "7671 Quarterfield Rd.",
           "Suite 301"
         ],
         "city": "GLEN BURNIE",
         "state": "MD",
         "postalCode": "21061-4525"
-      },
-      {
-        "line": [
-          "810 Bestgate Rd",
-          "Suite 220"
-        ],
-        "city": "ANNAPOLIS",
-        "state": "MD",
-        "postalCode": "21401-3033"
       },
       {
         "line": [
@@ -63,47 +54,30 @@
       },
       {
         "line": [
+          "23000 Moakley Street",
+          "Suite 206"
+        ],
+        "city": "LEONARDTOWN",
+        "state": "MD",
+        "postalCode": "20650-2917"
+      },
+      {
+        "line": [
+          "7671 Quarterfield Rd",
+          "Suite 301"
+        ],
+        "city": "GLEN BURNIE",
+        "state": "MD",
+        "postalCode": "21061-4525"
+      },
+      {
+        "line": [
           "10905 Fort Washington Rd",
           "Suite 405"
         ],
         "city": "FORT WASHINGTON",
         "state": "MD",
         "postalCode": "20744-5807"
-      },
-      {
-        "line": [
-          "120 Sallitt Drive",
-          "Suite D"
-        ],
-        "city": "STEVENSVILLE",
-        "state": "MD",
-        "postalCode": "21666-2154"
-      },
-      {
-        "line": [
-          "8100 Sandpiper Circle",
-          "Suite 214"
-        ],
-        "city": "NOTTINGHAM",
-        "state": "MD",
-        "postalCode": "21236-4999"
-      },
-      {
-        "line": [
-          "6569 N Charles Street"
-        ],
-        "city": "TOWSON",
-        "state": "MD",
-        "postalCode": "21204-5806"
-      },
-      {
-        "line": [
-          "4660 Wilkens Ave",
-          "Suite 302"
-        ],
-        "city": "BALTIMORE",
-        "state": "MD",
-        "postalCode": "21229-4848"
       },
       {
         "line": [
@@ -116,38 +90,21 @@
       },
       {
         "line": [
-          "7671 Quarterfield Rd.",
-          "Suite 301"
+          "8100 Sandpiper Circle",
+          "Suite 214"
         ],
-        "city": "GLEN BURNIE",
+        "city": "NOTTINGHAM",
         "state": "MD",
-        "postalCode": "21061-4525"
+        "postalCode": "21236-4999"
       },
       {
         "line": [
-          "2960 Technology Place",
-          "Suite 103"
+          "120 Sallitt Drive",
+          "Suite D"
         ],
-        "city": "WALDORF",
+        "city": "STEVENSVILLE",
         "state": "MD",
-        "postalCode": "20601-4968"
-      },
-      {
-        "line": [
-          "1673 S State Street"
-        ],
-        "city": "DOVER",
-        "state": "DE",
-        "postalCode": "19901-5148"
-      },
-      {
-        "line": [
-          "23000 Moakley Street",
-          "Suite 206"
-        ],
-        "city": "LEONARDTOWN",
-        "state": "MD",
-        "postalCode": "20650-2917"
+        "postalCode": "21666-2154"
       },
       {
         "line": [
@@ -160,12 +117,12 @@
       },
       {
         "line": [
-          "826 Washington Rd",
-          "Ste 131"
+          "4660 Wilkens Ave",
+          "Suite 302"
         ],
-        "city": "WESTMINSTER",
+        "city": "BALTIMORE",
         "state": "MD",
-        "postalCode": "21157-5750"
+        "postalCode": "21229-4848"
       },
       {
         "line": [
@@ -177,20 +134,20 @@
       },
       {
         "line": [
-          "160 Sallitt Drive",
-          "Suite 100"
+          "1673 S State Street"
         ],
-        "city": "STEVENSVILLE",
-        "state": "MD",
-        "postalCode": "21666-2285"
+        "city": "DOVER",
+        "state": "DE",
+        "postalCode": "19901-5148"
       },
       {
         "line": [
-          "8367 Cherry Lane"
+          "826 Washington Rd",
+          "Ste 131"
         ],
-        "city": "LAUREL",
+        "city": "WESTMINSTER",
         "state": "MD",
-        "postalCode": "20707-4831"
+        "postalCode": "21157-5750"
       },
       {
         "line": [
@@ -212,12 +169,55 @@
       },
       {
         "line": [
+          "160 Sallitt Drive",
+          "Suite 100"
+        ],
+        "city": "STEVENSVILLE",
+        "state": "MD",
+        "postalCode": "21666-2285"
+      },
+      {
+        "line": [
           "7920 McDonogh Rd.",
           "Suite 201"
         ],
         "city": "OWINGS MILLS",
         "state": "MD",
         "postalCode": "21117-5350"
+      },
+      {
+        "line": [
+          "810 Bestgate Rd",
+          "Suite 220"
+        ],
+        "city": "ANNAPOLIS",
+        "state": "MD",
+        "postalCode": "21401-3033"
+      },
+      {
+        "line": [
+          "8367 Cherry Lane"
+        ],
+        "city": "LAUREL",
+        "state": "MD",
+        "postalCode": "20707-4831"
+      },
+      {
+        "line": [
+          "6569 N Charles Street"
+        ],
+        "city": "TOWSON",
+        "state": "MD",
+        "postalCode": "21204-5806"
+      },
+      {
+        "line": [
+          "2960 Technology Place",
+          "Suite 103"
+        ],
+        "city": "WALDORF",
+        "state": "MD",
+        "postalCode": "20601-4968"
       }
     ],
     "extension": [

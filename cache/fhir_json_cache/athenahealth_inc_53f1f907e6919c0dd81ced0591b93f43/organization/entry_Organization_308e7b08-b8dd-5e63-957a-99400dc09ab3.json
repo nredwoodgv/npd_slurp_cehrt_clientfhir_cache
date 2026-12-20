@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1740682921"
+        "value": "1184994162"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,17 +22,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184994162"
+        "value": "1740682921"
       }
     ],
     "address": [
       {
         "line": [
-          "2 Blackberry Lane"
+          "5957 Main Street"
         ],
-        "city": "BENNINGTON",
+        "city": "Manchester Center",
         "state": "VT",
-        "postalCode": "05201-2300"
+        "postalCode": "05255-8913"
       },
       {
         "line": [
@@ -41,6 +41,14 @@
         "city": "Bennington",
         "state": "VT",
         "postalCode": "05201-5009"
+      },
+      {
+        "line": [
+          "2 Blackberry Lane"
+        ],
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2300"
       },
       {
         "line": [
@@ -53,14 +61,6 @@
       },
       {
         "line": [
-          "140 Hospital Drive"
-        ],
-        "city": "Bennington",
-        "state": "VT",
-        "postalCode": "05201-5018"
-      },
-      {
-        "line": [
           "100 Hospital Drive"
         ],
         "city": "Bennington",
@@ -69,11 +69,11 @@
       },
       {
         "line": [
-          "5957 Main Street"
+          "140 Hospital Drive"
         ],
-        "city": "Manchester Center",
+        "city": "Bennington",
         "state": "VT",
-        "postalCode": "05255-8913"
+        "postalCode": "05201-5018"
       }
     ],
     "extension": [

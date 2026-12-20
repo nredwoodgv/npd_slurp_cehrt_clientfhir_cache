@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992925713"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336344852"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1518185396"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821216953"
+        "value": "1902988983"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1093932238"
+        "value": "1669672358"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,15 +30,23 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1992925713"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1821216953"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1427276203"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669672358"
+        "value": "1336344852"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902988983"
+        "value": "1093932238"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -59,6 +55,10 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1295823045"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1518185396"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -72,11 +72,11 @@
     "address": [
       {
         "line": [
-          "838 West Meeting Street, Suite F"
+          "1690 SKYLYN DR STE 350"
         ],
-        "city": "LANCASTER",
+        "city": "SPARTANBURG",
         "state": "SC",
-        "postalCode": "29720-6261"
+        "postalCode": "29307-1039"
       },
       {
         "line": [
@@ -88,11 +88,11 @@
       },
       {
         "line": [
-          "1530 N.  Limestone Street"
+          "838 West Meeting Street, Suite F"
         ],
-        "city": "GAFFNEY",
+        "city": "LANCASTER",
         "state": "SC",
-        "postalCode": "29340-4742"
+        "postalCode": "29720-6261"
       },
       {
         "line": [
@@ -104,31 +104,7 @@
       },
       {
         "line": [
-          "1552 N Limstone, Ste B"
-        ],
-        "city": "GAFFNEY",
-        "state": "SC",
-        "postalCode": "29340-4750"
-      },
-      {
-        "line": [
-          "1690 SKYLYN DR STE 350"
-        ],
-        "city": "SPARTANBURG",
-        "state": "SC",
-        "postalCode": "29307-1039"
-      },
-      {
-        "line": [
-          "1650 Skylyn Dr, Suite 120"
-        ],
-        "city": "SPARTANBURG",
-        "state": "SC",
-        "postalCode": "29307-1069"
-      },
-      {
-        "line": [
-          "1530 N. Limestone St"
+          "1530 N.  Limestone Street"
         ],
         "city": "GAFFNEY",
         "state": "SC",
@@ -144,11 +120,27 @@
       },
       {
         "line": [
-          "800 W Meeting Street"
+          "1650 Skylyn Dr, Suite 120"
         ],
-        "city": "LANCASTER",
+        "city": "SPARTANBURG",
         "state": "SC",
-        "postalCode": "29720-2202"
+        "postalCode": "29307-1069"
+      },
+      {
+        "line": [
+          "1552 N Limstone, Ste B"
+        ],
+        "city": "GAFFNEY",
+        "state": "SC",
+        "postalCode": "29340-4750"
+      },
+      {
+        "line": [
+          "1530 N. Limestone St"
+        ],
+        "city": "GAFFNEY",
+        "state": "SC",
+        "postalCode": "29340-4742"
       },
       {
         "line": [
@@ -157,6 +149,14 @@
         "city": "SPARTANBURG",
         "state": "SC",
         "postalCode": "29306-6257"
+      },
+      {
+        "line": [
+          "800 W Meeting Street"
+        ],
+        "city": "LANCASTER",
+        "state": "SC",
+        "postalCode": "29720-2202"
       }
     ],
     "extension": [

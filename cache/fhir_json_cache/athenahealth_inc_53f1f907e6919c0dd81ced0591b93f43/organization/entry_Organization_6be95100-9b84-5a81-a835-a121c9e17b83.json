@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1447970587"
+        "value": "1437770468"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437770468"
+        "value": "1447970587"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,14 +26,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "4540 E 7TH ST"
-        ],
-        "city": "LONG BEACH",
-        "state": "CA",
-        "postalCode": "90804-4327"
-      },
       {
         "line": [
           "16100 Sand Canyon Avenue",
@@ -45,20 +37,11 @@
       },
       {
         "line": [
-          "10000 LAKEWOOD BLVD"
+          "4540 E 7TH ST"
         ],
-        "city": "DOWNEY",
+        "city": "LONG BEACH",
         "state": "CA",
-        "postalCode": "90240-4020"
-      },
-      {
-        "line": [
-          "16100 Sand Canyon Ave",
-          "Suite 240"
-        ],
-        "city": "IRVINE",
-        "state": "CA",
-        "postalCode": "92618-3724"
+        "postalCode": "90804-4327"
       },
       {
         "line": [
@@ -76,6 +59,23 @@
         "city": "SAN JOSE",
         "state": "CA",
         "postalCode": "95124-4106"
+      },
+      {
+        "line": [
+          "10000 LAKEWOOD BLVD"
+        ],
+        "city": "DOWNEY",
+        "state": "CA",
+        "postalCode": "90240-4020"
+      },
+      {
+        "line": [
+          "16100 Sand Canyon Ave",
+          "Suite 240"
+        ],
+        "city": "IRVINE",
+        "state": "CA",
+        "postalCode": "92618-3724"
       }
     ],
     "extension": [

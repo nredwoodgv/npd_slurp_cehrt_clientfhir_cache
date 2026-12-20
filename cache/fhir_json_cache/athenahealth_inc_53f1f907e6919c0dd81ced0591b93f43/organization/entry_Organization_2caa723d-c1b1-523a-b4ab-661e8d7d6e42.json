@@ -14,14 +14,27 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1003124421"
+        "value": "1275840779"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1366750788"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1003124421"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1320 US Hwy 231 S",
+          "Suite 4"
+        ],
+        "city": "TROY",
+        "state": "AL",
+        "postalCode": "36081-3058"
+      },
       {
         "line": [
           "1320 HIGHWAY 231 S STE 1"

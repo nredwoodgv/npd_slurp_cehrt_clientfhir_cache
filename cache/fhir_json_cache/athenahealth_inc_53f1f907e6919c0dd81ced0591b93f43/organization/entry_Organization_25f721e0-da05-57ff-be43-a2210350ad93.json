@@ -14,11 +14,23 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1225034234"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174955256"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1639325046"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1164698809"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881850956"
+        "value": "1578725941"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,19 +42,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578725941"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1639325046"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225034234"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174955256"
+        "value": "1881850956"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,6 +50,15 @@
       }
     ],
     "address": [
+      {
+        "line": [
+          "380 Celebration Pl",
+          "2nd Floor"
+        ],
+        "city": "KISSIMMEE",
+        "state": "FL",
+        "postalCode": "34747-4606"
+      },
       {
         "line": [
           "900 Hope Way"
@@ -84,19 +93,19 @@
       },
       {
         "line": [
+          "1613 N Mills Ave"
+        ],
+        "city": "ORLANDO",
+        "state": "FL",
+        "postalCode": "32803-1849"
+      },
+      {
+        "line": [
           "12951 W LINEBAUGH AVENUE"
         ],
         "city": "TAMPA",
         "state": "FL",
         "postalCode": "33626-4460"
-      },
-      {
-        "line": [
-          "380 Celebration Pl 2nd Floor"
-        ],
-        "city": "KISSIMMEE",
-        "state": "FL",
-        "postalCode": "34747-4606"
       },
       {
         "line": [
@@ -106,14 +115,6 @@
         "city": "DAYTONA BEACH",
         "state": "FL",
         "postalCode": "32117-5169"
-      },
-      {
-        "line": [
-          "1613 N Mills Ave"
-        ],
-        "city": "ORLANDO",
-        "state": "FL",
-        "postalCode": "32803-1849"
       }
     ],
     "extension": [

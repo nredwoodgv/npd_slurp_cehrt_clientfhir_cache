@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598958431"
+        "value": "1831492651"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,18 +22,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1831492651"
+        "value": "1598958431"
       }
     ],
     "address": [
-      {
-        "line": [
-          "16088 San Pedro Avenue, Suite 115"
-        ],
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "postalCode": "78232-2251"
-      },
       {
         "line": [
           "2455 NE Loop 410, Suite 235"
@@ -44,12 +36,11 @@
       },
       {
         "line": [
-          "502 Madison Oak",
-          "Suite 320"
+          "16088 San Pedro Avenue, Suite 115"
         ],
         "city": "SAN ANTONIO",
         "state": "TX",
-        "postalCode": "78258-4084"
+        "postalCode": "78232-2251"
       },
       {
         "line": [
@@ -59,6 +50,15 @@
         "city": "SAN ANTONIO",
         "state": "TX",
         "postalCode": "78229-3905"
+      },
+      {
+        "line": [
+          "502 Madison Oak",
+          "Suite 320"
+        ],
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "postalCode": "78258-4084"
       }
     ],
     "extension": [

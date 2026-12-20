@@ -14,27 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1114235918"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215999511"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750302923"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053373951"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,11 +22,31 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053373951"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750302923"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1881656247"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124080320"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730484031"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649232984"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215999511"
       }
     ],
     "address": [
@@ -57,6 +57,14 @@
         "city": "SONORA",
         "state": "TX",
         "postalCode": "76950-8003"
+      },
+      {
+        "line": [
+          "2501 Sawgrass Dr"
+        ],
+        "city": "San Angelo",
+        "state": "TX",
+        "postalCode": "76904-7610"
       },
       {
         "line": [
@@ -73,14 +81,6 @@
         "city": "San Angelo",
         "state": "TX",
         "postalCode": "76901-4968"
-      },
-      {
-        "line": [
-          "2501 Sawgrass Dr"
-        ],
-        "city": "San Angelo",
-        "state": "TX",
-        "postalCode": "76904-7610"
       }
     ],
     "extension": [
