@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649232984"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962602300"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,19 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053373951"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1881656247"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750302923"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730484031"
+        "value": "1114235918"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -54,10 +30,42 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114235918"
+        "value": "1730484031"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1053373951"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962602300"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750302923"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1881656247"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669801585"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1215348487"
       }
     ],
     "address": [
+      {
+        "line": [
+          "109 Southpark Dr"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76801-5917"
+      },
       {
         "line": [
           "2501 Morris Sheppard Dr"
@@ -68,11 +76,27 @@
       },
       {
         "line": [
-          "109 Southpark Dr"
+          "1514 Indian Creek Rd"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
-        "postalCode": "76801-5917"
+        "postalCode": "76801-6536"
+      },
+      {
+        "line": [
+          "101 Miller"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76801-5949"
+      },
+      {
+        "line": [
+          "200 COUNTY ROAD 616"
+        ],
+        "city": "BROWNWOOD",
+        "state": "TX",
+        "postalCode": "76802-3294"
       },
       {
         "line": [
@@ -84,22 +108,6 @@
       },
       {
         "line": [
-          "200 CR 616"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76802-3294"
-      },
-      {
-        "line": [
-          "1405 W STOREY ST"
-        ],
-        "city": "SAN SABA",
-        "state": "TX",
-        "postalCode": "76877-6422"
-      },
-      {
-        "line": [
           "1105 FITZGERALD ST"
         ],
         "city": "BANGS",
@@ -108,11 +116,27 @@
       },
       {
         "line": [
-          "1514 INDIAN CREEK DR"
+          "1405 W Storey"
+        ],
+        "city": "SAN SABA",
+        "state": "TX",
+        "postalCode": "76877-6422"
+      },
+      {
+        "line": [
+          "109 S PARK DR"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
-        "postalCode": "76801-6536"
+        "postalCode": "76801-5917"
+      },
+      {
+        "line": [
+          "1405 W STOREY ST"
+        ],
+        "city": "SAN SABA",
+        "state": "TX",
+        "postalCode": "76877-6422"
       },
       {
         "line": [
@@ -132,15 +156,7 @@
       },
       {
         "line": [
-          "101 Miller"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76801-5949"
-      },
-      {
-        "line": [
-          "1514 Indian Creek Rd"
+          "1514 INDIAN CREEK DR"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
@@ -148,27 +164,11 @@
       },
       {
         "line": [
-          "1405 W Storey"
-        ],
-        "city": "SAN SABA",
-        "state": "TX",
-        "postalCode": "76877-6422"
-      },
-      {
-        "line": [
-          "200 COUNTY ROAD 616"
+          "200 CR 616"
         ],
         "city": "BROWNWOOD",
         "state": "TX",
         "postalCode": "76802-3294"
-      },
-      {
-        "line": [
-          "109 S PARK DR"
-        ],
-        "city": "BROWNWOOD",
-        "state": "TX",
-        "postalCode": "76801-5917"
       }
     ],
     "extension": [

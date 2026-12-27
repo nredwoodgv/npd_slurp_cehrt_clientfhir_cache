@@ -14,6 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1295397032"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871801688"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1104386655"
       },
       {
@@ -23,32 +31,17 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1861054744"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295397032"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871801688"
       }
     ],
     "address": [
       {
         "line": [
-          "121 Lincoln Street, 1st Floor"
+          "4421 Roosevelt Blvd",
+          "Suite A"
         ],
-        "city": "WORCESTER",
-        "state": "MA",
-        "postalCode": "01605-2429"
-      },
-      {
-        "line": [
-          "77 Hospital Drive, Suite 104"
-        ],
-        "city": "NORTH ADAMS",
-        "state": "MA",
-        "postalCode": "01247-2538"
+        "city": "MIDDLETOWN",
+        "state": "OH",
+        "postalCode": "45044-9023"
       },
       {
         "line": [
@@ -57,30 +50,6 @@
         "city": "WEST SPRINGFIELD",
         "state": "MA",
         "postalCode": "01089-3317"
-      },
-      {
-        "line": [
-          "42 Summer Street, Suite 201"
-        ],
-        "city": "PITTSFIELD",
-        "state": "MA",
-        "postalCode": "01201-4697"
-      },
-      {
-        "line": [
-          "725 North St"
-        ],
-        "city": "PITTSFIELD",
-        "state": "MA",
-        "postalCode": "01201-4109"
-      },
-      {
-        "line": [
-          "489 Bernardston Road"
-        ],
-        "city": "GREENFIELD",
-        "state": "MA",
-        "postalCode": "01301-1238"
       },
       {
         "line": [
@@ -93,12 +62,44 @@
       },
       {
         "line": [
-          "4421 Roosevelt Blvd",
-          "Suite A"
+          "77 Hospital Drive, Suite 104"
         ],
-        "city": "MIDDLETOWN",
-        "state": "OH",
-        "postalCode": "45044-9023"
+        "city": "NORTH ADAMS",
+        "state": "MA",
+        "postalCode": "01247-2538"
+      },
+      {
+        "line": [
+          "938 South Bradford Street"
+        ],
+        "city": "DOVER",
+        "state": "DE",
+        "postalCode": "19904-4139"
+      },
+      {
+        "line": [
+          "725 North St"
+        ],
+        "city": "PITTSFIELD",
+        "state": "MA",
+        "postalCode": "01201-4109"
+      },
+      {
+        "line": [
+          "42 Summer Street, Suite 201"
+        ],
+        "city": "PITTSFIELD",
+        "state": "MA",
+        "postalCode": "01201-4697"
+      },
+      {
+        "line": [
+          "4923 Ogletown Stanton Road",
+          "Suite 110"
+        ],
+        "city": "NEWARK",
+        "state": "DE",
+        "postalCode": "19713-2012"
       },
       {
         "line": [
@@ -111,20 +112,19 @@
       },
       {
         "line": [
-          "938 South Bradford Street"
+          "489 Bernardston Road"
         ],
-        "city": "DOVER",
-        "state": "DE",
-        "postalCode": "19904-4139"
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "01301-1238"
       },
       {
         "line": [
-          "4923 Ogletown Stanton Road",
-          "Suite 110"
+          "121 Lincoln Street, 1st Floor"
         ],
-        "city": "NEWARK",
-        "state": "DE",
-        "postalCode": "19713-2012"
+        "city": "WORCESTER",
+        "state": "MA",
+        "postalCode": "01605-2429"
       }
     ],
     "extension": [

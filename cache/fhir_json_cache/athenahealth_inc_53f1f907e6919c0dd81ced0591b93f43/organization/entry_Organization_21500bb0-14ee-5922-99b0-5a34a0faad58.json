@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1518752054"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1952196495"
       },
       {
@@ -26,23 +22,18 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598551350"
+        "value": "1811418445"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811418445"
+        "value": "1518752054"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1598551350"
       }
     ],
     "address": [
-      {
-        "line": [
-          "6101 BLUE LAGOON DRIVE",
-          "SUITE 200"
-        ],
-        "city": "MIAMI",
-        "state": "FL",
-        "postalCode": "33126-2051"
-      },
       {
         "line": [
           "6101 BLUE LAGOON DR STE 200",
@@ -51,6 +42,15 @@
         "city": "MIAMI",
         "state": "FL",
         "postalCode": "33126-3168"
+      },
+      {
+        "line": [
+          "6101 BLUE LAGOON DRIVE",
+          "SUITE 200"
+        ],
+        "city": "MIAMI",
+        "state": "FL",
+        "postalCode": "33126-2051"
       },
       {
         "line": [

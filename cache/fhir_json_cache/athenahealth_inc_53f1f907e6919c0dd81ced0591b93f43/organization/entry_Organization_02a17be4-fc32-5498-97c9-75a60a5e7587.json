@@ -22,14 +22,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013434067"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164698809"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396046637"
       },
       {
@@ -39,12 +31,28 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1578725941"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1164698809"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013434067"
       }
     ],
     "address": [
       {
         "line": [
-          "3100 E Fletcher Ave"
+          "7171 N Dale Mabry Highway"
+        ],
+        "city": "TAMPA",
+        "state": "FL",
+        "postalCode": "33614-2665"
+      },
+      {
+        "line": [
+          "3100 E FLETCHER AVENUE"
         ],
         "city": "TAMPA",
         "state": "FL",
@@ -52,7 +60,7 @@
       },
       {
         "line": [
-          "3100 E FLETCHER AVENUE"
+          "3100 E Fletcher Ave"
         ],
         "city": "TAMPA",
         "state": "FL",
@@ -65,14 +73,6 @@
         "city": "TAMPA",
         "state": "FL",
         "postalCode": "33613-4613"
-      },
-      {
-        "line": [
-          "7171 N Dale Mabry Highway"
-        ],
-        "city": "TAMPA",
-        "state": "FL",
-        "postalCode": "33614-2665"
       },
       {
         "line": [

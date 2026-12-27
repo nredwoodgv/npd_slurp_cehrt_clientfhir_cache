@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558344978"
+        "value": "1417987124"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417987124"
+        "value": "1558344978"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,14 +26,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "4201 Belfort Rd"
-        ],
-        "city": "JACKSONVILLE",
-        "state": "FL",
-        "postalCode": "32216-1431"
-      },
       {
         "line": [
           "4201 Belfort Rd"
@@ -46,7 +38,7 @@
         "line": [
           "4201 Belfort Road"
         ],
-        "city": "JACKSONVILLE",
+        "city": "Jacksonville",
         "state": "FL",
         "postalCode": "32216-1431"
       },
@@ -54,13 +46,21 @@
         "line": [
           "4201 BELFORT ROAD"
         ],
-        "city": "JACKSONVILLE",
+        "city": "JACKSONVILE",
         "state": "FL",
         "postalCode": "32216-1431"
       },
       {
         "line": [
           "4201 BELFORT RD"
+        ],
+        "city": "JACKSONVILLE",
+        "state": "FL",
+        "postalCode": "32216-1431"
+      },
+      {
+        "line": [
+          "4201 BELFORT ROAD"
         ],
         "city": "JACKSONVILLE",
         "state": "FL",
@@ -77,20 +77,11 @@
       },
       {
         "line": [
-          "4205 Belfort Road Ste 3004"
+          "4201 Belfort Rd"
         ],
         "city": "JACKSONVILLE",
         "state": "FL",
-        "postalCode": "32216-1474"
-      },
-      {
-        "line": [
-          "300 SAINT ELIZABETH WAY",
-          "STE 110"
-        ],
-        "city": "SAINT JOHNS",
-        "state": "FL",
-        "postalCode": "32259-1153"
+        "postalCode": "32216-1431"
       },
       {
         "line": [
@@ -99,6 +90,14 @@
         "city": "JACKSONVILLE",
         "state": "FL",
         "postalCode": "32216-1431"
+      },
+      {
+        "line": [
+          "4205 Belfort Road Ste 3004"
+        ],
+        "city": "JACKSONVILLE",
+        "state": "FL",
+        "postalCode": "32216-1474"
       },
       {
         "line": [
@@ -111,17 +110,9 @@
       },
       {
         "line": [
-          "4201 BELFORT ROAD"
-        ],
-        "city": "JACKSONVILE",
-        "state": "FL",
-        "postalCode": "32216-1431"
-      },
-      {
-        "line": [
           "4201 Belfort Road"
         ],
-        "city": "Jacksonville",
+        "city": "JACKSONVILLE",
         "state": "FL",
         "postalCode": "32216-1431"
       },
@@ -133,6 +124,15 @@
         "city": "JACKSONVILLE",
         "state": "FL",
         "postalCode": "32204-4765"
+      },
+      {
+        "line": [
+          "300 SAINT ELIZABETH WAY",
+          "STE 110"
+        ],
+        "city": "SAINT JOHNS",
+        "state": "FL",
+        "postalCode": "32259-1153"
       }
     ],
     "extension": [

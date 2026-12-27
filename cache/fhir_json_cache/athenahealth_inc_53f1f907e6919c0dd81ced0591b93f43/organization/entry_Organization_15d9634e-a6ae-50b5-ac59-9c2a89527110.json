@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205137536"
+        "value": "1871553073"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,18 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871553073"
+        "value": "1205137536"
       }
     ],
     "address": [
-      {
-        "line": [
-          "4301 Greathouse Springs Road"
-        ],
-        "city": "JOHNSON",
-        "state": "AR",
-        "postalCode": "72741-9998"
-      },
       {
         "line": [
           "4301 Greathouse Springs Rd"
@@ -56,6 +48,14 @@
       },
       {
         "line": [
+          "4301 Greathouse Springs"
+        ],
+        "city": "JOHNSON",
+        "state": "AR",
+        "postalCode": "72741-9998"
+      },
+      {
+        "line": [
           "4301 Greathouse Springs Rd"
         ],
         "city": "JOHNSON",
@@ -64,7 +64,7 @@
       },
       {
         "line": [
-          "4301 Greathouse Springs"
+          "4301 Greathouse Springs Road"
         ],
         "city": "JOHNSON",
         "state": "AR",

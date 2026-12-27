@@ -43,6 +43,10 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1871713495"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750663860"
       }
     ],
     "active": true,
@@ -87,6 +91,10 @@
       {
         "system": "phone",
         "value": "(860)714-9729"
+      },
+      {
+        "system": "phone",
+        "value": "(860)892-8012"
       }
     ],
     "address": [
@@ -288,18 +296,6 @@
         "use": "work",
         "type": "postal",
         "line": [
-          "330 Washington Street",
-          "Suite 220"
-        ],
-        "city": "Norwich",
-        "state": "CT",
-        "postalCode": "063606552",
-        "country": "USA"
-      },
-      {
-        "use": "work",
-        "type": "postal",
-        "line": [
           "330 Washington Street Ste 220"
         ],
         "city": "Norwich",
@@ -349,6 +345,29 @@
         "city": "Norwich",
         "state": "CT",
         "postalCode": "063602740",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "330 Washington Street",
+          "Suite 220"
+        ],
+        "city": "Norwich",
+        "state": "CT",
+        "postalCode": "063606552",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "620 Norwich New London Tpke"
+        ],
+        "city": "Uncasville",
+        "state": "CT",
+        "postalCode": "06382",
         "country": "USA"
       },
       {

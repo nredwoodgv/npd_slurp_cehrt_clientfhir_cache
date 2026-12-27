@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1912097700"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1144321951"
       },
       {
@@ -26,18 +22,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1912097700"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1881789964"
       }
     ],
     "address": [
-      {
-        "line": [
-          "7932 DETROIT BLVD"
-        ],
-        "city": "WEST BLOOMFIELD",
-        "state": "MI",
-        "postalCode": "48323-1026"
-      },
       {
         "line": [
           "1221 S BROADWAY"
@@ -53,6 +45,14 @@
         "city": "NORTHVILLE",
         "state": "MI",
         "postalCode": "48167-0167"
+      },
+      {
+        "line": [
+          "7932 DETROIT BLVD"
+        ],
+        "city": "WEST BLOOMFIELD",
+        "state": "MI",
+        "postalCode": "48323-1026"
       },
       {
         "line": [

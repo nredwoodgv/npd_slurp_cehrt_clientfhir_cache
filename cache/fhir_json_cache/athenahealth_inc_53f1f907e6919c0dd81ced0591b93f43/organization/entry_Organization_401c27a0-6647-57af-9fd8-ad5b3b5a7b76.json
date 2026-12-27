@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801682257"
+        "value": "1962215277"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1497401830"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,31 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962215277"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1497401830"
+        "value": "1801682257"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2500 ANTHEM VILLAGE DR",
-          "STE 100"
-        ],
-        "city": "HENDERSON",
-        "state": "NV",
-        "postalCode": "89052-5562"
-      },
-      {
-        "line": [
-          "101 E MAIN ST"
-        ],
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "postalCode": "40202-1349"
-      },
       {
         "line": [
           "14749 W MOUNTAIN VIEW BLVD",
@@ -58,21 +41,38 @@
       },
       {
         "line": [
-          "3815 S VAL VISTA DRIVE",
-          "STE 101"
-        ],
-        "city": "GILBERT",
-        "state": "AZ",
-        "postalCode": "85297-7309"
-      },
-      {
-        "line": [
           "12419 N TATUM BLVD",
           "#B114"
         ],
         "city": "PHOENIX",
         "state": "AZ",
         "postalCode": "85032-7708"
+      },
+      {
+        "line": [
+          "101 E MAIN ST"
+        ],
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "postalCode": "40202-1349"
+      },
+      {
+        "line": [
+          "2500 ANTHEM VILLAGE DR",
+          "STE 100"
+        ],
+        "city": "HENDERSON",
+        "state": "NV",
+        "postalCode": "89052-5562"
+      },
+      {
+        "line": [
+          "3815 S VAL VISTA DRIVE",
+          "STE 101"
+        ],
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85297-7309"
       }
     ],
     "extension": [

@@ -14,22 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346284684"
+        "value": "1689061426"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689061426"
+        "value": "1346284684"
       }
     ],
     "address": [
       {
         "line": [
-          "1375 S Lapeer Rd",
-          "Ste 210"
+          "107 Chicago St"
         ],
-        "city": "LAKE ORION",
+        "city": "BROOKLYN",
         "state": "MI",
-        "postalCode": "48360-1433"
+        "postalCode": "49230-9703"
+      },
+      {
+        "line": [
+          "5210 Highland Rd",
+          "Ste 201"
+        ],
+        "city": "WATERFORD",
+        "state": "MI",
+        "postalCode": "48327-1970"
       },
       {
         "line": [
@@ -50,20 +58,12 @@
       },
       {
         "line": [
-          "5210 Highland Rd",
-          "Ste 201"
+          "1375 S Lapeer Rd",
+          "Ste 210"
         ],
-        "city": "WATERFORD",
+        "city": "LAKE ORION",
         "state": "MI",
-        "postalCode": "48327-1970"
-      },
-      {
-        "line": [
-          "107 Chicago St"
-        ],
-        "city": "BROOKLYN",
-        "state": "MI",
-        "postalCode": "49230-9703"
+        "postalCode": "48360-1433"
       }
     ],
     "extension": [

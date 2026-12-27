@@ -14,66 +14,21 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861082117"
+        "value": "1487126124"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487126124"
+        "value": "1861082117"
       }
     ],
     "address": [
       {
         "line": [
-          "9777 S Yosemite Street",
-          "Suite 130"
+          "6920 W 38TH AVE"
         ],
-        "city": "LONE TREE",
+        "city": "WHEAT RIDGE",
         "state": "CO",
-        "postalCode": "80124-3191"
-      },
-      {
-        "line": [
-          "10371 S Parkglenn Way",
-          "Suite 180"
-        ],
-        "city": "PARKER",
-        "state": "CO",
-        "postalCode": "80138-3871"
-      },
-      {
-        "line": [
-          "12100 E Iliff Ave",
-          "STE 200"
-        ],
-        "city": "AURORA",
-        "state": "CO",
-        "postalCode": "80014-6316"
-      },
-      {
-        "line": [
-          "4352 Trail Boss Drive"
-        ],
-        "city": "CASTLE ROCK",
-        "state": "CO",
-        "postalCode": "80104-2814"
-      },
-      {
-        "line": [
-          "11700 W 2ND PL",
-          "STE 325"
-        ],
-        "city": "DENVER",
-        "state": "CO",
-        "postalCode": "80228-1755"
-      },
-      {
-        "line": [
-          "7465 E 1st Ave",
-          "Suite A"
-        ],
-        "city": "DENVER",
-        "state": "CO",
-        "postalCode": "80230-6877"
+        "postalCode": "80033-4966"
       },
       {
         "line": [
@@ -86,19 +41,20 @@
       },
       {
         "line": [
-          "372 INVERNESS DRIVE SOUTH"
-        ],
-        "city": "ENGLEWOOD",
-        "state": "CO",
-        "postalCode": "80112-8011"
-      },
-      {
-        "line": [
-          "962 Potomac Cir"
+          "12100 E Iliff Ave",
+          "STE 200"
         ],
         "city": "AURORA",
         "state": "CO",
-        "postalCode": "80011-6714"
+        "postalCode": "80014-6316"
+      },
+      {
+        "line": [
+          "11700 W 2ND PL STE 325"
+        ],
+        "city": "LAKEWOOD",
+        "state": "CO",
+        "postalCode": "80228-1755"
       },
       {
         "line": [
@@ -111,29 +67,21 @@
       },
       {
         "line": [
-          "3410 s galena st",
-          "Suite 100"
+          "7465 E 1st Ave",
+          "Suite A"
         ],
         "city": "DENVER",
         "state": "CO",
-        "postalCode": "80231-5089"
+        "postalCode": "80230-6877"
       },
       {
         "line": [
-          "9777 S Yosemite Stree",
+          "9777 S Yosemite Street",
           "Suite 130"
         ],
         "city": "LONE TREE",
         "state": "CO",
         "postalCode": "80124-3191"
-      },
-      {
-        "line": [
-          "11700 W 2ND PL STE 325"
-        ],
-        "city": "LAKEWOOD",
-        "state": "CO",
-        "postalCode": "80228-1755"
       },
       {
         "line": [
@@ -146,11 +94,63 @@
       },
       {
         "line": [
-          "6920 W 38TH AVE"
+          "10371 S Parkglenn Way",
+          "Suite 180"
         ],
-        "city": "WHEAT RIDGE",
+        "city": "PARKER",
         "state": "CO",
-        "postalCode": "80033-4966"
+        "postalCode": "80138-3871"
+      },
+      {
+        "line": [
+          "962 Potomac Cir"
+        ],
+        "city": "AURORA",
+        "state": "CO",
+        "postalCode": "80011-6714"
+      },
+      {
+        "line": [
+          "372 INVERNESS DRIVE SOUTH"
+        ],
+        "city": "ENGLEWOOD",
+        "state": "CO",
+        "postalCode": "80112-8011"
+      },
+      {
+        "line": [
+          "11700 W 2ND PL",
+          "STE 325"
+        ],
+        "city": "DENVER",
+        "state": "CO",
+        "postalCode": "80228-1755"
+      },
+      {
+        "line": [
+          "3410 s galena st",
+          "Suite 100"
+        ],
+        "city": "DENVER",
+        "state": "CO",
+        "postalCode": "80231-5089"
+      },
+      {
+        "line": [
+          "4352 Trail Boss Drive"
+        ],
+        "city": "CASTLE ROCK",
+        "state": "CO",
+        "postalCode": "80104-2814"
+      },
+      {
+        "line": [
+          "9777 S Yosemite Stree",
+          "Suite 130"
+        ],
+        "city": "LONE TREE",
+        "state": "CO",
+        "postalCode": "80124-3191"
       }
     ],
     "extension": [

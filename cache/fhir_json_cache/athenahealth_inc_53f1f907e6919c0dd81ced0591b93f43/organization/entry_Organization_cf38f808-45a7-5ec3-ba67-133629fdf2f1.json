@@ -14,17 +14,18 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1700105079"
+        "value": "1588157424"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588157424"
+        "value": "1700105079"
       }
     ],
     "address": [
       {
         "line": [
-          "5333 Mission Center Road, Suite 110"
+          "5333 MISSION CENTER RD",
+          "STE 110"
         ],
         "city": "SAN DIEGO",
         "state": "CA",
@@ -32,8 +33,7 @@
       },
       {
         "line": [
-          "5333 MISSION CENTER RD",
-          "STE 110"
+          "5333 Mission Center Road, Suite 110"
         ],
         "city": "SAN DIEGO",
         "state": "CA",

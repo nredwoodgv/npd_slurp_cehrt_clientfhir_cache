@@ -14,19 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1083014914"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962933416"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952340911"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1245769744"
+        "value": "1457863565"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,15 +22,31 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1760599906"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1538430533"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457863565"
+        "value": "1962933416"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1760599906"
+        "value": "1245769744"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1952340911"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1154584373"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1083014914"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -51,13 +55,17 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1447456173"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154584373"
       }
     ],
     "address": [
+      {
+        "line": [
+          "200 Jefferson Ave SE"
+        ],
+        "city": "GRAND RAPIDS",
+        "state": "MI",
+        "postalCode": "49503-4502"
+      },
       {
         "line": [
           "235 Wealthy St SE"
@@ -65,14 +73,6 @@
         "city": "GRAND RAPIDS",
         "state": "MI",
         "postalCode": "49503-5247"
-      },
-      {
-        "line": [
-          "5900 Byron Center Ave SW"
-        ],
-        "city": "WYOMING",
-        "state": "MI",
-        "postalCode": "49519-9606"
       },
       {
         "line": [
@@ -84,11 +84,11 @@
       },
       {
         "line": [
-          "200 Jefferson Ave SE"
+          "5900 Byron Center Ave SW"
         ],
-        "city": "GRAND RAPIDS",
+        "city": "WYOMING",
         "state": "MI",
-        "postalCode": "49503-4502"
+        "postalCode": "49519-9606"
       }
     ],
     "extension": [

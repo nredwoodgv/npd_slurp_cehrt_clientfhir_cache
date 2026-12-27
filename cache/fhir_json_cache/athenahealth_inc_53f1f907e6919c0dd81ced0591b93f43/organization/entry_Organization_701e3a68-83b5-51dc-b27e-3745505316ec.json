@@ -18,44 +18,35 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407095359"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1013341734"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487014361"
+        "value": "1407095359"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1871204511"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1487014361"
       }
     ],
     "address": [
       {
         "line": [
-          "619 South 8th Street",
-          "Suite 300"
+          "2401 Newnan Crossing Blvd East",
+          "Suite 120"
         ],
-        "city": "Griffin",
+        "city": "Newnan",
         "state": "GA",
-        "postalCode": "30224-4260"
-      },
-      {
-        "line": [
-          "1365 Rock Quarry Rd",
-          "Suite 301"
-        ],
-        "city": "Stockbridge",
-        "state": "GA",
-        "postalCode": "30281-5023"
+        "postalCode": "30265-2409"
       },
       {
         "line": [
           "2401 Newnan Crossing Blvd East",
-          "Suite 120"
+          "Suite 130"
         ],
         "city": "Newnan",
         "state": "GA",
@@ -81,12 +72,28 @@
       },
       {
         "line": [
-          "2401 Newnan Crossing Blvd East",
-          "Suite 130"
+          "755 Old Norcross Rd"
         ],
-        "city": "Newnan",
+        "city": "LAWRENCEVILLE",
         "state": "GA",
-        "postalCode": "30265-2409"
+        "postalCode": "30046-4317"
+      },
+      {
+        "line": [
+          "1365 Rock Quarry Rd",
+          "Suite 301"
+        ],
+        "city": "Stockbridge",
+        "state": "GA",
+        "postalCode": "30281-5023"
+      },
+      {
+        "line": [
+          "755 Old Norcross Rd"
+        ],
+        "city": "Lawrenceville",
+        "state": "GA",
+        "postalCode": "30046-4317"
       },
       {
         "line": [
@@ -99,19 +106,12 @@
       },
       {
         "line": [
-          "755 Old Norcross Rd"
+          "619 South 8th Street",
+          "Suite 300"
         ],
-        "city": "Lawrenceville",
+        "city": "Griffin",
         "state": "GA",
-        "postalCode": "30046-4317"
-      },
-      {
-        "line": [
-          "755 Old Norcross Rd"
-        ],
-        "city": "LAWRENCEVILLE",
-        "state": "GA",
-        "postalCode": "30046-4317"
+        "postalCode": "30224-4260"
       }
     ],
     "extension": [

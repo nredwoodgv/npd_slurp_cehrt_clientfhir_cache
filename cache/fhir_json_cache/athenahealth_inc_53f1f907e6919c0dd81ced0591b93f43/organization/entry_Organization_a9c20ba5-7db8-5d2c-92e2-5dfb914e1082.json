@@ -14,29 +14,37 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013031368"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1285931089"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1932402484"
+        "value": "1013031368"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649228966"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1932402484"
       }
     ],
     "address": [
       {
         "line": [
-          "1701 THOMSON DRIVE"
+          "291 MCBRIDE LANE"
+        ],
+        "city": "GRETNA",
+        "state": "VA",
+        "postalCode": "24557-2773"
+      },
+      {
+        "line": [
+          "1901 Tate Springs Road"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-9998"
+        "postalCode": "24501-1109"
       },
       {
         "line": [
@@ -45,14 +53,6 @@
         "city": "LYNCHBURG",
         "state": "VA",
         "postalCode": "24503-2030"
-      },
-      {
-        "line": [
-          "291 MCBRIDE LANE"
-        ],
-        "city": "GRETNA",
-        "state": "VA",
-        "postalCode": "24557-2773"
       },
       {
         "line": [
@@ -72,6 +72,14 @@
       },
       {
         "line": [
+          "2410 Atherholt Rd."
+        ],
+        "city": "LYNCHBURG",
+        "state": "VA",
+        "postalCode": "24501-2148"
+      },
+      {
+        "line": [
           "1901 LANGHORNE ROAD"
         ],
         "city": "LYNCHBURG",
@@ -80,19 +88,11 @@
       },
       {
         "line": [
-          "1901 Tate Springs Road"
+          "1701 THOMSON DRIVE"
         ],
         "city": "LYNCHBURG",
         "state": "VA",
-        "postalCode": "24501-1109"
-      },
-      {
-        "line": [
-          "2410 Atherholt Rd."
-        ],
-        "city": "LYNCHBURG",
-        "state": "VA",
-        "postalCode": "24501-2148"
+        "postalCode": "24501-9998"
       }
     ],
     "extension": [

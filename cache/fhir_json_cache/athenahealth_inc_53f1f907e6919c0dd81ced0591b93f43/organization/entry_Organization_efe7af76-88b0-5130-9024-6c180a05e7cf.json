@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366344483"
+        "value": "1407000813"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407000813"
+        "value": "1366344483"
       }
     ],
     "address": [
-      {
-        "line": [
-          "4021 W 63RD ST STE C"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60629-4642"
-      },
       {
         "line": [
           "1975 E COURT ST"
@@ -37,6 +29,14 @@
         "city": "KANKAKEE",
         "state": "IL",
         "postalCode": "60901-2781"
+      },
+      {
+        "line": [
+          "4021 W 63RD ST STE C"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60629-4642"
       }
     ],
     "extension": [

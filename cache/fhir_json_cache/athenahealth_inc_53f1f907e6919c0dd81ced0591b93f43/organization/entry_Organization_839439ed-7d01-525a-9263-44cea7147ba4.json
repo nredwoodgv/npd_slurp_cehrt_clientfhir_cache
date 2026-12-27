@@ -14,10 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104496819"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1902347438"
       },
       {
@@ -27,17 +23,13 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1073054458"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104496819"
       }
     ],
     "address": [
-      {
-        "line": [
-          "150 N SYKES CREEK PKWY STE 300"
-        ],
-        "city": "MERRITT ISLAND",
-        "state": "FL",
-        "postalCode": "32953-3488"
-      },
       {
         "line": [
           "7227 N Hwy Us 1",
@@ -46,6 +38,14 @@
         "city": "COCOA",
         "state": "FL",
         "postalCode": "32927-5034"
+      },
+      {
+        "line": [
+          "150 N SYKES CREEK PKWY STE 300"
+        ],
+        "city": "MERRITT ISLAND",
+        "state": "FL",
+        "postalCode": "32953-3488"
       },
       {
         "line": [

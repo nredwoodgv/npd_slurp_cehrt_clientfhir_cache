@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336179316"
+        "value": "1376310037"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,18 +22,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376310037"
+        "value": "1336179316"
       }
     ],
     "address": [
-      {
-        "line": [
-          "124 South Memorial Drive"
-        ],
-        "city": "PRATTVILLE",
-        "state": "AL",
-        "postalCode": "36067-3619"
-      },
       {
         "line": [
           "400 Taylor Road"
@@ -44,19 +36,19 @@
       },
       {
         "line": [
+          "2119 East South Blvd"
+        ],
+        "city": "MONTGOMERY",
+        "state": "AL",
+        "postalCode": "36116-2409"
+      },
+      {
+        "line": [
           "101 Hospital Circle"
         ],
         "city": "LUVERNE",
         "state": "AL",
         "postalCode": "36049-7344"
-      },
-      {
-        "line": [
-          "805 Friendship Road"
-        ],
-        "city": "TALLASSEE",
-        "state": "AL",
-        "postalCode": "36078-1225"
       },
       {
         "line": [
@@ -76,19 +68,27 @@
       },
       {
         "line": [
+          "805 Friendship Road"
+        ],
+        "city": "TALLASSEE",
+        "state": "AL",
+        "postalCode": "36078-1225"
+      },
+      {
+        "line": [
+          "124 South Memorial Drive"
+        ],
+        "city": "PRATTVILLE",
+        "state": "AL",
+        "postalCode": "36067-3619"
+      },
+      {
+        "line": [
           "4145 Carmichael Road"
         ],
         "city": "MONTGOMERY",
         "state": "AL",
         "postalCode": "36106-2803"
-      },
-      {
-        "line": [
-          "2119 East South Blvd"
-        ],
-        "city": "MONTGOMERY",
-        "state": "AL",
-        "postalCode": "36116-2409"
       }
     ],
     "extension": [

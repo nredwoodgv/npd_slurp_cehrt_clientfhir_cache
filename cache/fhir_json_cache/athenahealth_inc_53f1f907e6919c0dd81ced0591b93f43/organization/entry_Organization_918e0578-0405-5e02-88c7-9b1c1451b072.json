@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659307791"
+        "value": "1790915395"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1992722482"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,18 +30,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992722482"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1790711158"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1790915395"
+        "value": "1659307791"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1880 Fairgrounds Rd"
+        ],
+        "city": "GREENVILLE",
+        "state": "MS",
+        "postalCode": "38703-7804"
+      },
       {
         "line": [
           "COOL SPRINGS"
@@ -48,19 +56,19 @@
       },
       {
         "line": [
-          "2200 HIGHWAY 61 N STE 1400"
-        ],
-        "city": "VICKSBURG",
-        "state": "MS",
-        "postalCode": "39183-8246"
-      },
-      {
-        "line": [
           "350 CROSSGATES BLVD"
         ],
         "city": "BRANDON",
         "state": "MS",
         "postalCode": "39042-2601"
+      },
+      {
+        "line": [
+          "47 S FOURTH ST"
+        ],
+        "city": "ROLLING FORK",
+        "state": "MS",
+        "postalCode": "39159-5146"
       },
       {
         "line": [
@@ -88,11 +96,11 @@
       },
       {
         "line": [
-          "1880 Fairgrounds Rd"
+          "2200 HIGHWAY 61 N STE 1400"
         ],
-        "city": "GREENVILLE",
+        "city": "VICKSBURG",
         "state": "MS",
-        "postalCode": "38703-7804"
+        "postalCode": "39183-8246"
       },
       {
         "line": [
@@ -101,14 +109,6 @@
         "city": "SPRING HILL",
         "state": "TN",
         "postalCode": "37174-4531"
-      },
-      {
-        "line": [
-          "47 S FOURTH ST"
-        ],
-        "city": "ROLLING FORK",
-        "state": "MS",
-        "postalCode": "39159-5146"
       }
     ],
     "extension": [

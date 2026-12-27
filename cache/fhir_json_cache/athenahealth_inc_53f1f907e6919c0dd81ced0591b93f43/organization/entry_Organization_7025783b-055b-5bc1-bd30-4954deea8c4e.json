@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487930632"
+        "value": "1184994162"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184994162"
+        "value": "1487930632"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,46 +26,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1063229458"
+        "value": "1699143800"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699143800"
+        "value": "1063229458"
       }
     ],
     "address": [
-      {
-        "line": [
-          "100 Hospital Drive"
-        ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-5004"
-      },
-      {
-        "line": [
-          "100 HOSPITAL DR"
-        ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-5004"
-      },
-      {
-        "line": [
-          "2215 BURDETT AVE"
-        ],
-        "city": "TROY",
-        "state": "NY",
-        "postalCode": "12180-2466"
-      },
-      {
-        "line": [
-          "332 Dewey Street"
-        ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-2225"
-      },
       {
         "line": [
           "140 HOSPITAL DR"
@@ -73,30 +41,6 @@
         "city": "BENNINGTON",
         "state": "VT",
         "postalCode": "05201-5009"
-      },
-      {
-        "line": [
-          "315 S MANNING BLVD"
-        ],
-        "city": "ALBANY",
-        "state": "NY",
-        "postalCode": "12208-1707"
-      },
-      {
-        "line": [
-          "160 Hospital Dr"
-        ],
-        "city": "BENNINGTON",
-        "state": "VT",
-        "postalCode": "05201-2279"
-      },
-      {
-        "line": [
-          "43 NEW SCOTLAND AVE"
-        ],
-        "city": "ALBANY",
-        "state": "NY",
-        "postalCode": "12208-3412"
       },
       {
         "line": [
@@ -108,11 +52,35 @@
       },
       {
         "line": [
-          "2595 Depot Street"
+          "100 Hospital Drive"
         ],
-        "city": "MANCHESTER CENTER",
+        "city": "BENNINGTON",
         "state": "VT",
-        "postalCode": "05255-3401"
+        "postalCode": "05201-5004"
+      },
+      {
+        "line": [
+          "43 NEW SCOTLAND AVE"
+        ],
+        "city": "ALBANY",
+        "state": "NY",
+        "postalCode": "12208-3412"
+      },
+      {
+        "line": [
+          "315 S MANNING BLVD"
+        ],
+        "city": "ALBANY",
+        "state": "NY",
+        "postalCode": "12208-1707"
+      },
+      {
+        "line": [
+          "2215 BURDETT AVE"
+        ],
+        "city": "TROY",
+        "state": "NY",
+        "postalCode": "12180-2466"
       },
       {
         "line": [
@@ -121,6 +89,38 @@
         "city": "MANCHESTER CENTER",
         "state": "VT",
         "postalCode": "05255-9253"
+      },
+      {
+        "line": [
+          "332 Dewey Street"
+        ],
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2225"
+      },
+      {
+        "line": [
+          "160 Hospital Dr"
+        ],
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-2279"
+      },
+      {
+        "line": [
+          "100 HOSPITAL DR"
+        ],
+        "city": "BENNINGTON",
+        "state": "VT",
+        "postalCode": "05201-5004"
+      },
+      {
+        "line": [
+          "2595 Depot Street"
+        ],
+        "city": "MANCHESTER CENTER",
+        "state": "VT",
+        "postalCode": "05255-3401"
       }
     ],
     "extension": [

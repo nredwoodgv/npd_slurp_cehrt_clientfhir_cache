@@ -14,38 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407439870"
+        "value": "1114631769"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114631769"
+        "value": "1407439870"
       }
     ],
     "address": [
-      {
-        "line": [
-          "280 DUNNS MILL RD"
-        ],
-        "city": "BORDENTOWN",
-        "state": "NJ",
-        "postalCode": "08505-4748"
-      },
-      {
-        "line": [
-          "800 DENOW RD # E2"
-        ],
-        "city": "PENNINGTON",
-        "state": "NJ",
-        "postalCode": "08534-5246"
-      },
-      {
-        "line": [
-          "609 WASHINGTON ST"
-        ],
-        "city": "HOBOKEN",
-        "state": "NJ",
-        "postalCode": "07030-4907"
-      },
       {
         "line": [
           "2019 WELSH RD"
@@ -53,55 +29,6 @@
         "city": "DRESHER",
         "state": "PA",
         "postalCode": "19025-5502"
-      },
-      {
-        "line": [
-          "85 OLD STAGE RD"
-        ],
-        "city": "SPOTSWOOD",
-        "state": "NJ",
-        "postalCode": "08884-1231"
-      },
-      {
-        "line": [
-          "363 W BROWNING RD"
-        ],
-        "city": "BELLMAWR",
-        "state": "NJ",
-        "postalCode": "08031-1982"
-      },
-      {
-        "line": [
-          "800 DENOW RD",
-          "Suite E2"
-        ],
-        "city": "PENNINGTON",
-        "state": "NJ",
-        "postalCode": "08534-5292"
-      },
-      {
-        "line": [
-          "7150 HAMILTON BLVD"
-        ],
-        "city": "TREXLERTOWN",
-        "state": "PA",
-        "postalCode": "18087-9725"
-      },
-      {
-        "line": [
-          "1803 MOUNT HOLLY RD"
-        ],
-        "city": "BURLINGTON",
-        "state": "NJ",
-        "postalCode": "08016-4701"
-      },
-      {
-        "line": [
-          "147 PIERCE ST"
-        ],
-        "city": "SOMERSET",
-        "state": "NJ",
-        "postalCode": "08873-4176"
       },
       {
         "line": [
@@ -113,19 +40,35 @@
       },
       {
         "line": [
-          "313 STATE ST UNIT 101"
+          "7150 HAMILTON BLVD"
         ],
-        "city": "PERTH AMBOY",
-        "state": "NJ",
-        "postalCode": "08861-4175"
+        "city": "TREXLERTOWN",
+        "state": "PA",
+        "postalCode": "18087-9725"
       },
       {
         "line": [
-          "1803 Mount Holly Road"
+          "363 W BROWNING RD"
         ],
-        "city": "BURLINGTON",
+        "city": "BELLMAWR",
         "state": "NJ",
-        "postalCode": "08016-4702"
+        "postalCode": "08031-1982"
+      },
+      {
+        "line": [
+          "41 UNIVERSITY DR STE 400"
+        ],
+        "city": "NEWTOWN",
+        "state": "PA",
+        "postalCode": "18940-1873"
+      },
+      {
+        "line": [
+          "609 WASHINGTON ST"
+        ],
+        "city": "HOBOKEN",
+        "state": "NJ",
+        "postalCode": "07030-4907"
       },
       {
         "line": [
@@ -137,11 +80,19 @@
       },
       {
         "line": [
-          "149 Pierce Street"
+          "1803 Mount Holly Road"
         ],
-        "city": "SOMERSET",
+        "city": "BURLINGTON",
         "state": "NJ",
-        "postalCode": "08873-1389"
+        "postalCode": "08016-4702"
+      },
+      {
+        "line": [
+          "313 STATE ST UNIT 101"
+        ],
+        "city": "PERTH AMBOY",
+        "state": "NJ",
+        "postalCode": "08861-4175"
       },
       {
         "line": [
@@ -154,11 +105,60 @@
       },
       {
         "line": [
-          "41 UNIVERSITY DR STE 400"
+          "280 DUNNS MILL RD"
         ],
-        "city": "NEWTOWN",
-        "state": "PA",
-        "postalCode": "18940-1873"
+        "city": "BORDENTOWN",
+        "state": "NJ",
+        "postalCode": "08505-4748"
+      },
+      {
+        "line": [
+          "1803 MOUNT HOLLY RD"
+        ],
+        "city": "BURLINGTON",
+        "state": "NJ",
+        "postalCode": "08016-4701"
+      },
+      {
+        "line": [
+          "800 DENOW RD # E2"
+        ],
+        "city": "PENNINGTON",
+        "state": "NJ",
+        "postalCode": "08534-5246"
+      },
+      {
+        "line": [
+          "149 Pierce Street"
+        ],
+        "city": "SOMERSET",
+        "state": "NJ",
+        "postalCode": "08873-1389"
+      },
+      {
+        "line": [
+          "85 OLD STAGE RD"
+        ],
+        "city": "SPOTSWOOD",
+        "state": "NJ",
+        "postalCode": "08884-1231"
+      },
+      {
+        "line": [
+          "147 PIERCE ST"
+        ],
+        "city": "SOMERSET",
+        "state": "NJ",
+        "postalCode": "08873-4176"
+      },
+      {
+        "line": [
+          "800 DENOW RD",
+          "Suite E2"
+        ],
+        "city": "PENNINGTON",
+        "state": "NJ",
+        "postalCode": "08534-5292"
       }
     ],
     "extension": [

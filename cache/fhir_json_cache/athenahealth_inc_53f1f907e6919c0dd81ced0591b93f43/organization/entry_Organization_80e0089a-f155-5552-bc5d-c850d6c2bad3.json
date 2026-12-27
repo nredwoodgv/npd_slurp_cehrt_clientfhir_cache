@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386911006"
+        "value": "1548567498"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548567498"
+        "value": "1386911006"
       }
     ],
     "address": [
@@ -32,19 +32,11 @@
       },
       {
         "line": [
-          "1720 East Cesar E Chavez Avenue"
+          "438 W LAS LUNAS DR"
         ],
-        "city": "LOS ANGELES",
+        "city": "SAN GABRIEL",
         "state": "CA",
-        "postalCode": "90033-2414"
-      },
-      {
-        "line": [
-          "488 E Santa Clara St Unit 102"
-        ],
-        "city": "ARCADIA",
-        "state": "CA",
-        "postalCode": "91006-7230"
+        "postalCode": "91776-1216"
       },
       {
         "line": [
@@ -56,11 +48,19 @@
       },
       {
         "line": [
-          "438 W LAS LUNAS DR"
+          "488 E Santa Clara St Unit 102"
         ],
-        "city": "SAN GABRIEL",
+        "city": "ARCADIA",
         "state": "CA",
-        "postalCode": "91776-1216"
+        "postalCode": "91006-7230"
+      },
+      {
+        "line": [
+          "1720 East Cesar E Chavez Avenue"
+        ],
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postalCode": "90033-2414"
       }
     ],
     "extension": [

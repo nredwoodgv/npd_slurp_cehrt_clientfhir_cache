@@ -14,22 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326383092"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1780929455"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770828444"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861737538"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1144779315"
       },
       {
@@ -38,17 +22,33 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861737538"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1770828444"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326383092"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1750740338"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1780929455"
       }
     ],
     "address": [
       {
         "line": [
-          "900 17TH STREET"
+          "619 Speck St."
         ],
-        "city": "WOODWARD",
+        "city": "VICI",
         "state": "OK",
-        "postalCode": "73801-2448"
+        "postalCode": "73859-5287"
       },
       {
         "line": [
@@ -60,11 +60,43 @@
       },
       {
         "line": [
-          "429 E. Downs"
+          "301 GARRETT STREET"
+        ],
+        "city": "ELK CITY",
+        "state": "OK",
+        "postalCode": "73644-3113"
+      },
+      {
+        "line": [
+          "2301 Bell Ave"
+        ],
+        "city": "ELK CITY",
+        "state": "OK",
+        "postalCode": "73644-2254"
+      },
+      {
+        "line": [
+          "900 17TH STREET"
         ],
         "city": "WOODWARD",
         "state": "OK",
-        "postalCode": "73801-6107"
+        "postalCode": "73801-2408"
+      },
+      {
+        "line": [
+          "900 17TH STREET"
+        ],
+        "city": "WOODWARD",
+        "state": "OK",
+        "postalCode": "73801-2448"
+      },
+      {
+        "line": [
+          "900 17TH STREET"
+        ],
+        "city": "WOODWARD",
+        "state": "OK",
+        "postalCode": "73801-2912"
       },
       {
         "line": [
@@ -76,11 +108,19 @@
       },
       {
         "line": [
-          "900 17TH STREET"
+          "429 E DOWNS AVE"
         ],
         "city": "WOODWARD",
         "state": "OK",
-        "postalCode": "73801-2408"
+        "postalCode": "73801-6107"
+      },
+      {
+        "line": [
+          "623 AVE C"
+        ],
+        "city": "BEAVER",
+        "state": "OK",
+        "postalCode": "73932-3126"
       },
       {
         "line": [
@@ -100,51 +140,11 @@
       },
       {
         "line": [
-          "619 Speck St."
-        ],
-        "city": "VICI",
-        "state": "OK",
-        "postalCode": "73859-5287"
-      },
-      {
-        "line": [
-          "301 GARRETT STREET"
-        ],
-        "city": "ELK CITY",
-        "state": "OK",
-        "postalCode": "73644-3113"
-      },
-      {
-        "line": [
           "301 N GARRETT ST"
         ],
         "city": "ELK CITY",
         "state": "OK",
         "postalCode": "73644-3113"
-      },
-      {
-        "line": [
-          "900 17TH STREET"
-        ],
-        "city": "WOODWARD",
-        "state": "OK",
-        "postalCode": "73801-2912"
-      },
-      {
-        "line": [
-          "2301 Bell Ave"
-        ],
-        "city": "ELK CITY",
-        "state": "OK",
-        "postalCode": "73644-2254"
-      },
-      {
-        "line": [
-          "623 AVE C"
-        ],
-        "city": "BEAVER",
-        "state": "OK",
-        "postalCode": "73932-3126"
       },
       {
         "line": [
@@ -156,7 +156,7 @@
       },
       {
         "line": [
-          "429 E DOWNS AVE"
+          "429 E. Downs"
         ],
         "city": "WOODWARD",
         "state": "OK",

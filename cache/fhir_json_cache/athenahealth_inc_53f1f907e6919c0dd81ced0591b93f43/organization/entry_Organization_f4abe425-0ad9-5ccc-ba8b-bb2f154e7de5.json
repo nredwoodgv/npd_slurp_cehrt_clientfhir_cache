@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730241852"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1780249078"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1598230880"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730241852"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,20 +32,20 @@
     "address": [
       {
         "line": [
+          "600 S Bonham"
+        ],
+        "city": "MEXIA",
+        "state": "TX",
+        "postalCode": "76667-3603"
+      },
+      {
+        "line": [
           "514 S Bonham St",
           "Suite G"
         ],
         "city": "MEXIA",
         "state": "TX",
         "postalCode": "76667-3600"
-      },
-      {
-        "line": [
-          "600 S Bonham"
-        ],
-        "city": "MEXIA",
-        "state": "TX",
-        "postalCode": "76667-3603"
       }
     ],
     "extension": [

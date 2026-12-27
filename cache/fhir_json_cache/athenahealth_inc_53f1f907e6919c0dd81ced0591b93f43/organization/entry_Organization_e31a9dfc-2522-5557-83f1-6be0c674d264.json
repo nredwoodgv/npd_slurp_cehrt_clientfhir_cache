@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477571891"
+        "value": "1447329990"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1447329990"
+        "value": "1477571891"
       }
     ],
     "address": [
-      {
-        "line": [
-          "880 MADISON AVE"
-        ],
-        "city": "MEMPHIS",
-        "state": "TN",
-        "postalCode": "38103-3409"
-      },
       {
         "line": [
           "7601 SOUTHCREST PKWY"
@@ -37,22 +29,6 @@
         "city": "SOUTHAVEN",
         "state": "MS",
         "postalCode": "38671-4739"
-      },
-      {
-        "line": [
-          "6325 HUMPHREYS BLVD"
-        ],
-        "city": "MEMPHIS",
-        "state": "TN",
-        "postalCode": "38120-2300"
-      },
-      {
-        "line": [
-          "1211 UNION AVE"
-        ],
-        "city": "MEMPHIS",
-        "state": "TN",
-        "postalCode": "38104-6638"
       },
       {
         "line": [
@@ -81,11 +57,27 @@
       },
       {
         "line": [
-          "9950 CROOKED CREEK RD"
+          "6325 HUMPHREYS BLVD"
         ],
-        "city": "COLLIERVILLE",
+        "city": "MEMPHIS",
         "state": "TN",
-        "postalCode": "38017-0881"
+        "postalCode": "38120-2300"
+      },
+      {
+        "line": [
+          "1211 UNION AVE"
+        ],
+        "city": "MEMPHIS",
+        "state": "TN",
+        "postalCode": "38104-6638"
+      },
+      {
+        "line": [
+          "880 MADISON AVE"
+        ],
+        "city": "MEMPHIS",
+        "state": "TN",
+        "postalCode": "38103-3409"
       },
       {
         "line": [
@@ -94,6 +86,14 @@
         "city": "MEMPHIS",
         "state": "TN",
         "postalCode": "38119-5200"
+      },
+      {
+        "line": [
+          "9950 CROOKED CREEK RD"
+        ],
+        "city": "COLLIERVILLE",
+        "state": "TN",
+        "postalCode": "38017-0881"
       }
     ],
     "extension": [

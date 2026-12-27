@@ -42,6 +42,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "000000000000"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "6549876310"
       },
       {
@@ -247,6 +251,17 @@
         "city": "CandyLand",
         "state": "ok",
         "postalCode": "11111",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "shsiifjifjo"
+        ],
+        "city": "fjkjkljk",
+        "state": "ny",
+        "postalCode": "111111",
         "country": "USA"
       },
       {

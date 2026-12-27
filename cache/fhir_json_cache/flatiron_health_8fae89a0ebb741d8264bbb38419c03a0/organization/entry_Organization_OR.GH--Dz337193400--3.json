@@ -34,6 +34,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1356305841"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1164495255"
       },
       {
@@ -86,7 +90,7 @@
       },
       {
         "system": "phone",
-        "value": "(828)324-9550"
+        "value": "(828)326-9550"
       },
       {
         "system": "phone",
@@ -103,6 +107,10 @@
       {
         "system": "phone",
         "value": "(555)867-5309"
+      },
+      {
+        "system": "phone",
+        "value": "(828)324-9550"
       },
       {
         "system": "phone",
@@ -223,6 +231,17 @@
         "type": "postal",
         "line": [
           "2406 Century PE , SE"
+        ],
+        "city": "Hickory",
+        "state": "NC",
+        "postalCode": "28602",
+        "country": "USA"
+      },
+      {
+        "use": "work",
+        "type": "postal",
+        "line": [
+          "810 Fairgrove Church Road SE"
         ],
         "city": "Hickory",
         "state": "NC",

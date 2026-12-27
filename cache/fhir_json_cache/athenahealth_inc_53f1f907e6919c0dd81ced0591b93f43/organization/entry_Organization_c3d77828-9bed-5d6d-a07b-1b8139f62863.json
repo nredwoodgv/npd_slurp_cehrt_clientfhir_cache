@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1689051849"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1366839185"
       },
       {
@@ -27,13 +31,17 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1427569524"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689051849"
       }
     ],
     "address": [
+      {
+        "line": [
+          "1900 ELECTRIC ROAD"
+        ],
+        "city": "SALEM",
+        "state": "VA",
+        "postalCode": "24153-7474"
+      },
       {
         "line": [
           "1 ARH LANE"
@@ -44,19 +52,11 @@
       },
       {
         "line": [
-          "2400 LEE HIGHWAY"
+          "2706 OGDEN ROAD"
         ],
-        "city": "PULASKI",
+        "city": "ROANOKE",
         "state": "VA",
-        "postalCode": "24301-2326"
-      },
-      {
-        "line": [
-          "1900 ELECTRIC ROAD"
-        ],
-        "city": "SALEM",
-        "state": "VA",
-        "postalCode": "24153-7474"
+        "postalCode": "24018-0600"
       },
       {
         "line": [
@@ -68,11 +68,11 @@
       },
       {
         "line": [
-          "2706 OGDEN ROAD"
+          "2400 LEE HIGHWAY"
         ],
-        "city": "ROANOKE",
+        "city": "PULASKI",
         "state": "VA",
-        "postalCode": "24018-0600"
+        "postalCode": "24301-2326"
       }
     ],
     "extension": [

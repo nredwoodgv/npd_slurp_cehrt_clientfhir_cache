@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316253875"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588226328"
+        "value": "1548739170"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,27 +22,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073175956"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1396201000"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1548739170"
+        "value": "1073175956"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1316253875"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588226328"
       }
     ],
     "address": [
-      {
-        "line": [
-          "41 Acme Road",
-          "Suite 3"
-        ],
-        "city": "BREWER",
-        "state": "ME",
-        "postalCode": "04412-1543"
-      },
       {
         "line": [
           "12 Dallaire Ave"
@@ -54,23 +45,6 @@
         "city": "CHICOPEE",
         "state": "MA",
         "postalCode": "01020-1237"
-      },
-      {
-        "line": [
-          "4923 Ogletown Stanton Road",
-          "Suite 110"
-        ],
-        "city": "NEWARK",
-        "state": "DE",
-        "postalCode": "19713-2012"
-      },
-      {
-        "line": [
-          "147 RIVERSIDE DR STE 1"
-        ],
-        "city": "AUGUSTA",
-        "state": "ME",
-        "postalCode": "04330-4100"
       },
       {
         "line": [
@@ -83,20 +57,37 @@
       },
       {
         "line": [
-          "51 HIGH ST STE 1"
+          "489 Bernardston Road",
+          "Suite 108"
         ],
-        "city": "DEXTER",
-        "state": "ME",
-        "postalCode": "04930-1326"
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "01301-1238"
       },
       {
         "line": [
-          "4421 Roosevelt Blvd",
-          "Suite A"
+          "26B Enfield Rd",
+          "STE 1 & 2"
         ],
-        "city": "MIDDLETOWN",
-        "state": "OH",
-        "postalCode": "45044-9023"
+        "city": "LINCOLN",
+        "state": "ME",
+        "postalCode": "04457-1190"
+      },
+      {
+        "line": [
+          "725 North St"
+        ],
+        "city": "PITTSFIELD",
+        "state": "MA",
+        "postalCode": "01201-4109"
+      },
+      {
+        "line": [
+          "938 South Bradford Street"
+        ],
+        "city": "DOVER",
+        "state": "DE",
+        "postalCode": "19901-4139"
       },
       {
         "line": [
@@ -116,11 +107,20 @@
       },
       {
         "line": [
-          "725 North St"
+          "147 RIVERSIDE DR STE 1"
         ],
-        "city": "PITTSFIELD",
-        "state": "MA",
-        "postalCode": "01201-4109"
+        "city": "AUGUSTA",
+        "state": "ME",
+        "postalCode": "04330-4100"
+      },
+      {
+        "line": [
+          "4923 Ogletown Stanton Road",
+          "Suite 110"
+        ],
+        "city": "NEWARK",
+        "state": "DE",
+        "postalCode": "19713-2012"
       },
       {
         "line": [
@@ -132,29 +132,29 @@
       },
       {
         "line": [
-          "938 South Bradford Street"
+          "41 Acme Road",
+          "Suite 3"
         ],
-        "city": "DOVER",
-        "state": "DE",
-        "postalCode": "19901-4139"
-      },
-      {
-        "line": [
-          "489 Bernardston Road",
-          "Suite 108"
-        ],
-        "city": "GREENFIELD",
-        "state": "MA",
-        "postalCode": "01301-1238"
-      },
-      {
-        "line": [
-          "26B Enfield Rd",
-          "STE 1 & 2"
-        ],
-        "city": "LINCOLN",
+        "city": "BREWER",
         "state": "ME",
-        "postalCode": "04457-1190"
+        "postalCode": "04412-1543"
+      },
+      {
+        "line": [
+          "4421 Roosevelt Blvd",
+          "Suite A"
+        ],
+        "city": "MIDDLETOWN",
+        "state": "OH",
+        "postalCode": "45044-9023"
+      },
+      {
+        "line": [
+          "51 HIGH ST STE 1"
+        ],
+        "city": "DEXTER",
+        "state": "ME",
+        "postalCode": "04930-1326"
       }
     ],
     "extension": [

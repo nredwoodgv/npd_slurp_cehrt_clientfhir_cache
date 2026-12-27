@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1932925062"
+        "value": "1609281641"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1609281641"
+        "value": "1932925062"
       }
     ],
     "address": [
+      {
+        "line": [
+          "45 Plateau Street"
+        ],
+        "city": "BRYSON CITY",
+        "state": "NC",
+        "postalCode": "28713-7752"
+      },
       {
         "line": [
           "68 Hospital Road"
@@ -37,14 +45,6 @@
         "city": "Clyde",
         "state": "NC",
         "postalCode": "28721-7430"
-      },
-      {
-        "line": [
-          "45 Plateau Street"
-        ],
-        "city": "BRYSON CITY",
-        "state": "NC",
-        "postalCode": "28713-7752"
       }
     ],
     "extension": [

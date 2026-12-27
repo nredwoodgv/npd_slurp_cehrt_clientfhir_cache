@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164934295"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437661576"
+        "value": "1336665991"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,17 +22,29 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336665991"
+        "value": "1164934295"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437661576"
       }
     ],
     "address": [
       {
         "line": [
-          "BLOCK"
+          "900 I Street"
         ],
-        "city": "SOUTH BEND",
+        "city": "LA PORTE",
         "state": "IN",
-        "postalCode": "46601-1033"
+        "postalCode": "46350-5533"
+      },
+      {
+        "line": [
+          "SCHEDULE TEMPLATE"
+        ],
+        "city": "PLYMOUTH",
+        "state": "IN",
+        "postalCode": "46563-9366"
       },
       {
         "line": [
@@ -48,20 +56,44 @@
       },
       {
         "line": [
+          "1915 Lake Ave"
+        ],
+        "city": "PLYMOUTH",
+        "state": "IN",
+        "postalCode": "46563-9366"
+      },
+      {
+        "line": [
+          "53880 Carmichael Drive"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46635-1567"
+      },
+      {
+        "line": [
+          "SCHEDULE TEMPLATE"
+        ],
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "postalCode": "46601-1033"
+      },
+      {
+        "line": [
+          "5230 BECK DR STE 6"
+        ],
+        "city": "ELKHART",
+        "state": "IN",
+        "postalCode": "46516-9059"
+      },
+      {
+        "line": [
           "611 E. Douglas Rd",
           "Suite 128"
         ],
         "city": "MISHAWAKA",
         "state": "IN",
         "postalCode": "46545-1464"
-      },
-      {
-        "line": [
-          "1915 Lake Ave"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-9366"
       },
       {
         "line": [
@@ -75,49 +107,17 @@
         "line": [
           "SCHEDULE TEMPLATE"
         ],
-        "city": "SOUTH BEND",
-        "state": "IN",
-        "postalCode": "46601-1033"
-      },
-      {
-        "line": [
-          "900 I Street"
-        ],
-        "city": "LA PORTE",
-        "state": "IN",
-        "postalCode": "46350-5533"
-      },
-      {
-        "line": [
-          "SCHEDULE TEMPLATE"
-        ],
         "city": "MISHAWAKA",
         "state": "IN",
         "postalCode": "46545-1469"
       },
       {
         "line": [
-          "53880 Carmichael Drive"
+          "BLOCK"
         ],
         "city": "SOUTH BEND",
         "state": "IN",
-        "postalCode": "46635-1567"
-      },
-      {
-        "line": [
-          "5230 BECK DR STE 6"
-        ],
-        "city": "ELKHART",
-        "state": "IN",
-        "postalCode": "46516-9059"
-      },
-      {
-        "line": [
-          "SCHEDULE TEMPLATE"
-        ],
-        "city": "PLYMOUTH",
-        "state": "IN",
-        "postalCode": "46563-9366"
+        "postalCode": "46601-1033"
       }
     ],
     "extension": [

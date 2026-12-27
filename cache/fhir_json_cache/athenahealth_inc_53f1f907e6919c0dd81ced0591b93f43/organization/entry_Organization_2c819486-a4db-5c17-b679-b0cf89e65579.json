@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154744597"
+        "value": "1841748688"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1841748688"
+        "value": "1154744597"
       }
     ],
     "address": [
@@ -33,6 +33,14 @@
         "city": "HARTFORD",
         "state": "MI",
         "postalCode": "49057-1199"
+      },
+      {
+        "line": [
+          "2 E Main St"
+        ],
+        "city": "HARTFORD",
+        "state": "MI",
+        "postalCode": "49057-1120"
       },
       {
         "line": [
@@ -52,11 +60,11 @@
       },
       {
         "line": [
-          "2 E Main St"
+          "1441 Westnedge Ave"
         ],
-        "city": "HARTFORD",
+        "city": "KALAMAZOO",
         "state": "MI",
-        "postalCode": "49057-1120"
+        "postalCode": "49008-1370"
       },
       {
         "line": [
@@ -65,14 +73,6 @@
         "city": "HARTFORD",
         "state": "MI",
         "postalCode": "49057-1199"
-      },
-      {
-        "line": [
-          "1441 Westnedge Ave"
-        ],
-        "city": "KALAMAZOO",
-        "state": "MI",
-        "postalCode": "49008-1370"
       }
     ],
     "extension": [

@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235486226"
+        "value": "1801210133"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,19 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669258448"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1205613726"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1407385958"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801210133"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,10 +30,38 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1235486226"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669258448"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1609683937"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1407385958"
       }
     ],
     "address": [
+      {
+        "line": [
+          "3140 Florida Street"
+        ],
+        "city": "BATON ROUGE",
+        "state": "LA",
+        "postalCode": "70806-3757"
+      },
+      {
+        "line": [
+          "904 Catalpa Street"
+        ],
+        "city": "DONALDSONVILLE",
+        "state": "LA",
+        "postalCode": "70346-2946"
+      },
       {
         "line": [
           "4852 Highway 19, Suite A"
@@ -61,14 +77,6 @@
         "city": "PLAQUEMINE",
         "state": "LA",
         "postalCode": "70764-6553"
-      },
-      {
-        "line": [
-          "170 Swan Street Room 152"
-        ],
-        "city": "BATON ROUGE",
-        "state": "LA",
-        "postalCode": "70813-0001"
       },
       {
         "line": [
@@ -97,6 +105,14 @@
       },
       {
         "line": [
+          "904 CATALPA ST"
+        ],
+        "city": "DONALDSONVILLE",
+        "state": "LA",
+        "postalCode": "70346-2946"
+      },
+      {
+        "line": [
           "59340 River West Dr.",
           "Ste. A B"
         ],
@@ -114,14 +130,6 @@
       },
       {
         "line": [
-          "3140 Florida Street"
-        ],
-        "city": "BATON ROUGE",
-        "state": "LA",
-        "postalCode": "70806-3757"
-      },
-      {
-        "line": [
           "4852 Highway 19",
           "Ste A"
         ],
@@ -131,19 +139,11 @@
       },
       {
         "line": [
-          "904 CATALPA ST"
+          "170 Swan Street Room 152"
         ],
-        "city": "DONALDSONVILLE",
+        "city": "BATON ROUGE",
         "state": "LA",
-        "postalCode": "70346-2946"
-      },
-      {
-        "line": [
-          "904 Catalpa Street"
-        ],
-        "city": "DONALDSONVILLE",
-        "state": "LA",
-        "postalCode": "70346-2946"
+        "postalCode": "70813-0001"
       }
     ],
     "extension": [

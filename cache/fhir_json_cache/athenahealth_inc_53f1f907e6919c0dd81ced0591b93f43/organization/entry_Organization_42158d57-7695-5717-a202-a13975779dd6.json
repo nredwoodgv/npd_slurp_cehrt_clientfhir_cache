@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013264183"
+        "value": "1477809622"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801143029"
+        "value": "1013264183"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,18 +26,10 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477809622"
+        "value": "1801143029"
       }
     ],
     "address": [
-      {
-        "line": [
-          "120 E Howard Avenue"
-        ],
-        "city": "DRIGGS",
-        "state": "ID",
-        "postalCode": "83422-5122"
-      },
       {
         "line": [
           "120 E HOWARD ST"
@@ -48,7 +40,15 @@
       },
       {
         "line": [
-          "120 E Howard Avenue"
+          "125 East Howard Ave"
+        ],
+        "city": "DRIGGS",
+        "state": "ID",
+        "postalCode": "83422-5137"
+      },
+      {
+        "line": [
+          "120 E HOWARD AVENUE"
         ],
         "city": "DRIGGS",
         "state": "ID",
@@ -56,7 +56,7 @@
       },
       {
         "line": [
-          "120 E HOWARD AVENUE"
+          "120 E Howard Avenue"
         ],
         "city": "DRIGGS",
         "state": "ID",
@@ -72,19 +72,19 @@
       },
       {
         "line": [
+          "120 E Howard Avenue"
+        ],
+        "city": "DRIGGS",
+        "state": "ID",
+        "postalCode": "83422-5122"
+      },
+      {
+        "line": [
           "852 Valley Centre Drive"
         ],
         "city": "DRIGGS",
         "state": "ID",
         "postalCode": "83422-5138"
-      },
-      {
-        "line": [
-          "125 East Howard Ave"
-        ],
-        "city": "DRIGGS",
-        "state": "ID",
-        "postalCode": "83422-5137"
       }
     ],
     "extension": [

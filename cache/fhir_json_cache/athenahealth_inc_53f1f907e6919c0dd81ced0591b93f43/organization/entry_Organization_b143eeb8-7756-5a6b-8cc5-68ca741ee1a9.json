@@ -14,31 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2150 N. Josey Ln",
-          "Ste 202"
-        ],
-        "city": "CARROLLTON",
-        "state": "TX",
-        "postalCode": "75006-2912"
-      },
-      {
-        "line": [
-          "1401 E Trinity Mills Rd"
-        ],
-        "city": "CARROLLTON",
-        "state": "TX",
-        "postalCode": "75006-1442"
-      },
       {
         "line": [
           "4343 N Josey Lane"
@@ -49,11 +32,11 @@
       },
       {
         "line": [
-          "6200 W Parker Rd"
+          "1401 E Trinity Mills Rd"
         ],
-        "city": "PLANO",
+        "city": "CARROLLTON",
         "state": "TX",
-        "postalCode": "75093-8185"
+        "postalCode": "75006-1442"
       },
       {
         "line": [
@@ -66,28 +49,28 @@
       },
       {
         "line": [
-          "7 Medical Parkway"
+          "2150 N. Josey Ln",
+          "Ste 202"
         ],
-        "city": "DALLAS",
+        "city": "CARROLLTON",
         "state": "TX",
-        "postalCode": "75234-7823"
+        "postalCode": "75006-2912"
       },
       {
         "line": [
-          "6149 WINDHAVEN PKWY",
-          "Ste 130"
+          "6200 W Parker Rd"
         ],
         "city": "PLANO",
         "state": "TX",
-        "postalCode": "75093-8274"
+        "postalCode": "75093-8185"
       },
       {
         "line": [
-          "4005 W 15th ST"
+          "17101 N Dallas Parkway"
         ],
-        "city": "PLANO",
+        "city": "ADDISON",
         "state": "TX",
-        "postalCode": "75093-5818"
+        "postalCode": "75001-7103"
       },
       {
         "line": [
@@ -100,19 +83,36 @@
       },
       {
         "line": [
-          "17101 N Dallas Parkway"
-        ],
-        "city": "ADDISON",
-        "state": "TX",
-        "postalCode": "75001-7103"
-      },
-      {
-        "line": [
           "6800 Preston Rd"
         ],
         "city": "PLANO",
         "state": "TX",
         "postalCode": "75024-2505"
+      },
+      {
+        "line": [
+          "4005 W 15th ST"
+        ],
+        "city": "PLANO",
+        "state": "TX",
+        "postalCode": "75093-5818"
+      },
+      {
+        "line": [
+          "6149 WINDHAVEN PKWY",
+          "Ste 130"
+        ],
+        "city": "PLANO",
+        "state": "TX",
+        "postalCode": "75093-8274"
+      },
+      {
+        "line": [
+          "7 Medical Parkway"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75234-7823"
       }
     ],
     "extension": [

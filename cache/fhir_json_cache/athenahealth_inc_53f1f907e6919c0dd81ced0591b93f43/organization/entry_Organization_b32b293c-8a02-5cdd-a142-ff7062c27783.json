@@ -14,26 +14,25 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578126306"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1942762315"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1437522067"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1578126306"
       }
     ],
     "address": [
       {
         "line": [
-          "8850 Stanford Blvd",
-          "Suite 3300"
+          "911 Gadsden Street"
         ],
         "city": "COLUMBIA",
-        "state": "MD",
-        "postalCode": "21045-9999"
+        "state": "SC",
+        "postalCode": "29201-9999"
       },
       {
         "line": [
@@ -54,11 +53,12 @@
       },
       {
         "line": [
-          "911 Gadsden Street"
+          "8850 Stanford Blvd",
+          "Suite 3300"
         ],
         "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29201-9999"
+        "state": "MD",
+        "postalCode": "21045-9999"
       }
     ],
     "extension": [

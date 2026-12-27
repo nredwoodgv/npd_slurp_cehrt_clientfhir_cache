@@ -26,15 +26,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1184083156"
+        "value": "1811380496"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1033621362"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1639484504"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1811380496"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,13 +46,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033621362"
+        "value": "1184083156"
       }
     ],
     "address": [
       {
         "line": [
-          "945 W HOSPITAL DR STE 4"
+          "945 W Hospital Drive",
+          "Suite 4"
         ],
         "city": "PRICE",
         "state": "UT",
@@ -60,8 +61,7 @@
       },
       {
         "line": [
-          "945 W Hospital Drive",
-          "Suite 4"
+          "945 W HOSPITAL DR STE 4"
         ],
         "city": "PRICE",
         "state": "UT",

@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891755351"
+        "value": "1043501448"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043501448"
+        "value": "1891755351"
       }
     ],
     "address": [
+      {
+        "line": [
+          "836 W. WELLINGTON"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60657-5147"
+      },
       {
         "line": [
           "1 ERIE COURT",
@@ -30,14 +38,6 @@
         "city": "OAK PARK",
         "state": "IL",
         "postalCode": "60302-2510"
-      },
-      {
-        "line": [
-          "836 W. WELLINGTON"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60657-5147"
       },
       {
         "line": [

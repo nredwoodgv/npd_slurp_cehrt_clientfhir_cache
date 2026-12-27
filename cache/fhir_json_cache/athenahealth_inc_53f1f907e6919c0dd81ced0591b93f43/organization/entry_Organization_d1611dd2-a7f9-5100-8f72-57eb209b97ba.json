@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1073615456"
+        "value": "1457617235"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,33 +22,41 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457617235"
+        "value": "1073615456"
       }
     ],
     "address": [
       {
         "line": [
-          "4131 Clime Road"
+          "1675 S High Street"
         ],
         "city": "Columbus",
         "state": "OH",
-        "postalCode": "43228-3537"
+        "postalCode": "43207-1863"
       },
       {
         "line": [
-          "342 North Hague Ave"
+          "57 South Grubb Street"
         ],
-        "city": "COLUMBUS",
+        "city": "Columbus",
         "state": "OH",
-        "postalCode": "43204-3403"
+        "postalCode": "43215-2747"
       },
       {
         "line": [
-          "38 W Greenwood Ave"
+          "888 Parsons Ave"
         ],
-        "city": "COLUMBUS",
+        "city": "Columbus",
         "state": "OH",
-        "postalCode": "43201-3225"
+        "postalCode": "43206-2344"
+      },
+      {
+        "line": [
+          "3960 Brookham Dr"
+        ],
+        "city": "Grove City",
+        "state": "OH",
+        "postalCode": "43123-9741"
       },
       {
         "line": [
@@ -68,11 +76,11 @@
       },
       {
         "line": [
-          "888 Parsons Ave"
+          "777 West State Street"
         ],
-        "city": "Columbus",
+        "city": "COLUMBUS",
         "state": "OH",
-        "postalCode": "43206-2344"
+        "postalCode": "43222-1508"
       },
       {
         "line": [
@@ -84,38 +92,6 @@
       },
       {
         "line": [
-          "777 West State Street"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43222-1508"
-      },
-      {
-        "line": [
-          "1675 S High Street"
-        ],
-        "city": "Columbus",
-        "state": "OH",
-        "postalCode": "43207-1863"
-      },
-      {
-        "line": [
-          "842 Sullivant Ave"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43223-1546"
-      },
-      {
-        "line": [
-          "3960 Brookham Dr"
-        ],
-        "city": "Grove City",
-        "state": "OH",
-        "postalCode": "43123-9741"
-      },
-      {
-        "line": [
           "1621 North 4th Street"
         ],
         "city": "Columbus",
@@ -124,11 +100,35 @@
       },
       {
         "line": [
-          "57 South Grubb Street"
+          "38 W Greenwood Ave"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43201-3225"
+      },
+      {
+        "line": [
+          "4131 Clime Road"
         ],
         "city": "Columbus",
         "state": "OH",
-        "postalCode": "43215-2747"
+        "postalCode": "43228-3537"
+      },
+      {
+        "line": [
+          "342 North Hague Ave"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43204-3403"
+      },
+      {
+        "line": [
+          "842 Sullivant Ave"
+        ],
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43223-1546"
       }
     ],
     "extension": [

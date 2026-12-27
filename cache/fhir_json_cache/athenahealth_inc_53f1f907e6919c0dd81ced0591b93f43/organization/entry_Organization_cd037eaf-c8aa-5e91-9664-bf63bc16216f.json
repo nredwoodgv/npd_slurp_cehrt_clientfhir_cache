@@ -18,11 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528727526"
+        "value": "1730765496"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730765496"
+        "value": "1528727526"
       }
     ],
     "address": [
@@ -36,11 +36,11 @@
       },
       {
         "line": [
-          "172 KINSLEY ST"
+          "70 EAST ST"
         ],
-        "city": "NASHUA",
-        "state": "NH",
-        "postalCode": "03060-3648"
+        "city": "METHUEN",
+        "state": "MA",
+        "postalCode": "01844-4597"
       },
       {
         "line": [
@@ -53,11 +53,11 @@
       },
       {
         "line": [
-          "25 HIGHLAND AVE"
+          "172 KINSLEY ST"
         ],
-        "city": "NEWBURYPORT",
-        "state": "MA",
-        "postalCode": "01950-3867"
+        "city": "NASHUA",
+        "state": "NH",
+        "postalCode": "03060-3648"
       },
       {
         "line": [
@@ -69,19 +69,11 @@
       },
       {
         "line": [
-          "1 General ST"
+          "1 GENERAL ST"
         ],
         "city": "LAWRENCE",
         "state": "MA",
         "postalCode": "01841-2961"
-      },
-      {
-        "line": [
-          "565 TURNPIKE ST"
-        ],
-        "city": "NORTH ANDOVER",
-        "state": "MA",
-        "postalCode": "01845-5922"
       },
       {
         "line": [
@@ -94,30 +86,6 @@
       },
       {
         "line": [
-          "174 KINSLEY ST"
-        ],
-        "city": "NASHUA",
-        "state": "NH",
-        "postalCode": "03060-3648"
-      },
-      {
-        "line": [
-          "70 EAST ST"
-        ],
-        "city": "METHUEN",
-        "state": "MA",
-        "postalCode": "01844-4597"
-      },
-      {
-        "line": [
-          "1 GENERAL ST"
-        ],
-        "city": "LAWRENCE",
-        "state": "MA",
-        "postalCode": "01841-2961"
-      },
-      {
-        "line": [
           "1 WALLACE BASHAW JUNIOR WAY"
         ],
         "city": "NEWBURYPORT",
@@ -126,20 +94,27 @@
       },
       {
         "line": [
-          "1 Wallace Bashaw Jr Way",
-          "Ste 2300"
+          "565 TURNPIKE ST STE 85"
         ],
-        "city": "NEWBURYPORT",
+        "city": "NORTH ANDOVER",
         "state": "MA",
-        "postalCode": "01950-3876"
+        "postalCode": "01845-5936"
       },
       {
         "line": [
-          "145 WARD HILL AVE"
+          "145 Ward Hill Ave"
         ],
         "city": "HAVERHILL",
         "state": "MA",
-        "postalCode": "01835-0197"
+        "postalCode": "01835-6928"
+      },
+      {
+        "line": [
+          "565 TURNPIKE ST"
+        ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "01845-5922"
       },
       {
         "line": [
@@ -152,19 +127,28 @@
       },
       {
         "line": [
-          "145 Ward Hill Ave"
+          "25 HIGHLAND AVE"
         ],
-        "city": "HAVERHILL",
+        "city": "NEWBURYPORT",
         "state": "MA",
-        "postalCode": "01835-6928"
+        "postalCode": "01950-3867"
       },
       {
         "line": [
-          "565 TURNPIKE ST STE 85"
+          "1 General ST"
         ],
-        "city": "NORTH ANDOVER",
+        "city": "LAWRENCE",
         "state": "MA",
-        "postalCode": "01845-5936"
+        "postalCode": "01841-2961"
+      },
+      {
+        "line": [
+          "1 Wallace Bashaw Jr Way",
+          "Ste 2300"
+        ],
+        "city": "NEWBURYPORT",
+        "state": "MA",
+        "postalCode": "01950-3876"
       },
       {
         "line": [
@@ -173,6 +157,22 @@
         "city": "NASHUA",
         "state": "NH",
         "postalCode": "03060-3634"
+      },
+      {
+        "line": [
+          "174 KINSLEY ST"
+        ],
+        "city": "NASHUA",
+        "state": "NH",
+        "postalCode": "03060-3648"
+      },
+      {
+        "line": [
+          "145 WARD HILL AVE"
+        ],
+        "city": "HAVERHILL",
+        "state": "MA",
+        "postalCode": "01835-0197"
       }
     ],
     "extension": [

@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1699765107"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1942860176"
+        "value": "1346244688"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,21 +22,41 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1942860176"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1205845369"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1346244688"
+        "value": "1699765107"
       }
     ],
     "address": [
       {
         "line": [
-          "4948 NE STALLINGS DR"
+          "3414 Golden Road"
+        ],
+        "city": "TYLER",
+        "state": "TX",
+        "postalCode": "75701-8336"
+      },
+      {
+        "line": [
+          "4800 NE STALLINGS DR # 110"
         ],
         "city": "NACOGDOCHES",
         "state": "TX",
-        "postalCode": "75965-1212"
+        "postalCode": "75965-1250"
+      },
+      {
+        "line": [
+          "2001 NORTH JEFFERSON AVENUE"
+        ],
+        "city": "MOUNT PLEASANT",
+        "state": "TX",
+        "postalCode": "75455-2338"
       },
       {
         "line": [
@@ -57,78 +73,6 @@
         "city": "NACOGDOCHES",
         "state": "TX",
         "postalCode": "75965-1212"
-      },
-      {
-        "line": [
-          "4800 NE STALLINGS DR # 110"
-        ],
-        "city": "NACOGDOCHES",
-        "state": "TX",
-        "postalCode": "75965-1250"
-      },
-      {
-        "line": [
-          "8200 Walnut Hill"
-        ],
-        "city": "DALLAS",
-        "state": "TX",
-        "postalCode": "75231-4402"
-      },
-      {
-        "line": [
-          "4800 NE STALLINGS DR # 110"
-        ],
-        "city": "NACOGDOCHES",
-        "state": "TX",
-        "postalCode": "75965-1212"
-      },
-      {
-        "line": [
-          "2001 NORTH JEFFERSON AVENUE"
-        ],
-        "city": "MOUNT PLEASANT",
-        "state": "TX",
-        "postalCode": "75455-2338"
-      },
-      {
-        "line": [
-          "6210 S BROADWAY AVE"
-        ],
-        "city": "TYLER",
-        "state": "TX",
-        "postalCode": "75701-4413"
-      },
-      {
-        "line": [
-          "1000 S BECKHAM AVE"
-        ],
-        "city": "TYLER",
-        "state": "TX",
-        "postalCode": "75701-1908"
-      },
-      {
-        "line": [
-          "3414 GOLDEN ROAD"
-        ],
-        "city": "TYLER",
-        "state": "TX",
-        "postalCode": "75701-8336"
-      },
-      {
-        "line": [
-          "3414 Golden Road"
-        ],
-        "city": "TYLER",
-        "state": "TX",
-        "postalCode": "75701-8336"
-      },
-      {
-        "line": [
-          "5505 NEW COPELAND ROAD"
-        ],
-        "city": "TYLER",
-        "state": "TX",
-        "postalCode": "75703-3955"
       },
       {
         "line": [
@@ -156,11 +100,51 @@
       },
       {
         "line": [
-          "712 HAYTER STREET"
+          "4948 NE STALLINGS DR"
         ],
         "city": "NACOGDOCHES",
         "state": "TX",
-        "postalCode": "75962-0001"
+        "postalCode": "75965-1212"
+      },
+      {
+        "line": [
+          "3414 GOLDEN ROAD"
+        ],
+        "city": "TYLER",
+        "state": "TX",
+        "postalCode": "75701-8336"
+      },
+      {
+        "line": [
+          "5505 NEW COPELAND ROAD"
+        ],
+        "city": "TYLER",
+        "state": "TX",
+        "postalCode": "75703-3955"
+      },
+      {
+        "line": [
+          "6210 S BROADWAY AVE"
+        ],
+        "city": "TYLER",
+        "state": "TX",
+        "postalCode": "75701-4413"
+      },
+      {
+        "line": [
+          "8200 Walnut Hill"
+        ],
+        "city": "DALLAS",
+        "state": "TX",
+        "postalCode": "75231-4402"
+      },
+      {
+        "line": [
+          "1000 S BECKHAM AVE"
+        ],
+        "city": "TYLER",
+        "state": "TX",
+        "postalCode": "75701-1908"
       },
       {
         "line": [
@@ -169,6 +153,22 @@
         "city": "NACOGDOCHES",
         "state": "TX",
         "postalCode": "75961-1212"
+      },
+      {
+        "line": [
+          "4800 NE STALLINGS DR # 110"
+        ],
+        "city": "NACOGDOCHES",
+        "state": "TX",
+        "postalCode": "75965-1212"
+      },
+      {
+        "line": [
+          "712 HAYTER STREET"
+        ],
+        "city": "NACOGDOCHES",
+        "state": "TX",
+        "postalCode": "75962-0001"
       }
     ],
     "extension": [

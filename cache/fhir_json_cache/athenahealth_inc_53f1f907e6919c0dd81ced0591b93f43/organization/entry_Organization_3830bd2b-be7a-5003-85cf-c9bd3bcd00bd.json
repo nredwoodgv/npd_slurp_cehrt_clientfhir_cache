@@ -18,37 +18,21 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295443000"
+        "value": "1235659103"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1235659103"
+        "value": "1295443000"
       }
     ],
     "address": [
       {
         "line": [
-          "120 GATEWAY CORPORATE BLVD"
+          "100 CALLEN BLVD"
         ],
-        "city": "COLUMBIA",
+        "city": "SUMMERVILLE",
         "state": "SC",
-        "postalCode": "29203-9611"
-      },
-      {
-        "line": [
-          "2435 FOREST DRIVE"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29204-2026"
-      },
-      {
-        "line": [
-          "3500 HIGHWAY 17 NORTH"
-        ],
-        "city": "MOUNT PLEASANT",
-        "state": "SC",
-        "postalCode": "29466-9123"
+        "postalCode": "29486-2807"
       },
       {
         "line": [
@@ -60,11 +44,27 @@
       },
       {
         "line": [
-          "2095 HENRY TECKLENBURG DRIVE"
+          "2435 FOREST DRIVE"
         ],
-        "city": "CHARLESTON",
+        "city": "COLUMBIA",
         "state": "SC",
-        "postalCode": "29414-5733"
+        "postalCode": "29204-2026"
+      },
+      {
+        "line": [
+          "120 GATEWAY CORPORATE BLVD"
+        ],
+        "city": "COLUMBIA",
+        "state": "SC",
+        "postalCode": "29203-9611"
+      },
+      {
+        "line": [
+          "7832 RIVERS AVE"
+        ],
+        "city": "NORTH CHARLESTON",
+        "state": "SC",
+        "postalCode": "29406-4016"
       },
       {
         "line": [
@@ -73,6 +73,14 @@
         "city": "CHARLESTON",
         "state": "SC",
         "postalCode": "29406-4016"
+      },
+      {
+        "line": [
+          "2095 HENRY TECKLENBURG DRIVE"
+        ],
+        "city": "CHARLESTON",
+        "state": "SC",
+        "postalCode": "29414-5733"
       },
       {
         "line": [
@@ -84,19 +92,11 @@
       },
       {
         "line": [
-          "100 CALLEN BLVD"
+          "3500 HIGHWAY 17 NORTH"
         ],
-        "city": "SUMMERVILLE",
+        "city": "MOUNT PLEASANT",
         "state": "SC",
-        "postalCode": "29486-2807"
-      },
-      {
-        "line": [
-          "7832 RIVERS AVE"
-        ],
-        "city": "NORTH CHARLESTON",
-        "state": "SC",
-        "postalCode": "29406-4016"
+        "postalCode": "29466-9123"
       }
     ],
     "extension": [

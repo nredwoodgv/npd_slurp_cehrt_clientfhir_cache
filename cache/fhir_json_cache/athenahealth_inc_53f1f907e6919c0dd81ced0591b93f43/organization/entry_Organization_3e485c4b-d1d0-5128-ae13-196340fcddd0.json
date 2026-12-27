@@ -14,7 +14,23 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1851317911"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1154686665"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1093459844"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588917660"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174586283"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -23,37 +39,28 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1083967178"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174586283"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1154686665"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588917660"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1851317911"
       }
     ],
     "address": [
       {
         "line": [
-          "P O BOX 803",
-          "307 Foster Street"
+          "522 Main Street"
         ],
-        "city": "RAYVILLE",
+        "city": "DELHI",
         "state": "LA",
-        "postalCode": "71269-0874"
+        "postalCode": "71233-2538"
       },
       {
         "line": [
           "109 Elm Street"
+        ],
+        "city": "DELHI",
+        "state": "LA",
+        "postalCode": "71232-2844"
+      },
+      {
+        "line": [
+          "501 Broadway St"
         ],
         "city": "DELHI",
         "state": "LA",
@@ -69,35 +76,20 @@
       },
       {
         "line": [
-          "522 Main Street"
+          "P O BOX 803",
+          "307 Foster Street"
         ],
-        "city": "DELHI",
+        "city": "RAYVILLE",
         "state": "LA",
-        "postalCode": "71233-2538"
+        "postalCode": "71269-0874"
       },
       {
         "line": [
-          "501 Broadway"
+          "119 Broadway Street"
         ],
         "city": "DELHI",
         "state": "LA",
-        "postalCode": "71232-3001"
-      },
-      {
-        "line": [
-          "501 Broadway St"
-        ],
-        "city": "DELHI",
-        "state": "LA",
-        "postalCode": "71232-2844"
-      },
-      {
-        "line": [
-          "32 Crothers Drive"
-        ],
-        "city": "TALLULAH",
-        "state": "LA",
-        "postalCode": "71282-5510"
+        "postalCode": "71233-2903"
       },
       {
         "line": [
@@ -109,11 +101,19 @@
       },
       {
         "line": [
-          "119 Broadway Street"
+          "501 Broadway"
         ],
         "city": "DELHI",
         "state": "LA",
-        "postalCode": "71233-2903"
+        "postalCode": "71232-3001"
+      },
+      {
+        "line": [
+          "32 Crothers Drive"
+        ],
+        "city": "TALLULAH",
+        "state": "LA",
+        "postalCode": "71282-5510"
       }
     ],
     "extension": [

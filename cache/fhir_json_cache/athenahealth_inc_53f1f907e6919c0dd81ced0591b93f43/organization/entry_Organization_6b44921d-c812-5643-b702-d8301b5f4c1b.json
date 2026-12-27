@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578725941"
+        "value": "1396046637"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,11 +26,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013434067"
+        "value": "1578725941"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1396046637"
+        "value": "1013434067"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -45,6 +45,14 @@
         "city": "WAUCHULA",
         "state": "FL",
         "postalCode": "33873-3158"
+      },
+      {
+        "line": [
+          "533 W Carlton Street"
+        ],
+        "city": "WAUCHULA",
+        "state": "FL",
+        "postalCode": "33873-3407"
       },
       {
         "line": [
@@ -65,14 +73,6 @@
       {
         "line": [
           "533 WEST CARLTON ST"
-        ],
-        "city": "WAUCHULA",
-        "state": "FL",
-        "postalCode": "33873-3407"
-      },
-      {
-        "line": [
-          "533 W Carlton Street"
         ],
         "city": "WAUCHULA",
         "state": "FL",

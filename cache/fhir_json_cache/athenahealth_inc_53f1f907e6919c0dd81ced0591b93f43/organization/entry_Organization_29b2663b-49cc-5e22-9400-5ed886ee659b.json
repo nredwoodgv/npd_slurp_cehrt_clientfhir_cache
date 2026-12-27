@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679902191"
+        "value": "1225461684"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1225461684"
+        "value": "1679902191"
       }
     ],
     "address": [
@@ -29,14 +29,6 @@
         "city": "LANSE",
         "state": "MI",
         "postalCode": "49946-8024"
-      },
-      {
-        "line": [
-          "751 S 7TH ST"
-        ],
-        "city": "ONTONAGON",
-        "state": "MI",
-        "postalCode": "49953-1450"
       },
       {
         "line": [
@@ -54,6 +46,14 @@
         "city": "CALUMET",
         "state": "MI",
         "postalCode": "49913-1967"
+      },
+      {
+        "line": [
+          "751 S 7TH ST"
+        ],
+        "city": "ONTONAGON",
+        "state": "MI",
+        "postalCode": "49953-1450"
       }
     ],
     "extension": [

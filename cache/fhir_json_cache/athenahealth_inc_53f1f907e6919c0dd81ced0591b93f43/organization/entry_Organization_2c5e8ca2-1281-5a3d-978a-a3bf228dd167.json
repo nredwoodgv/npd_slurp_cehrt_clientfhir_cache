@@ -14,19 +14,19 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1295223279"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1427604198"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871034462"
+        "value": "1295223279"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1669876520"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871034462"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -36,27 +36,11 @@
     "address": [
       {
         "line": [
-          "175 Hospital Dr"
+          "125 US 51 BYP"
         ],
-        "city": "MC KENZIE",
+        "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38201-1636"
-      },
-      {
-        "line": [
-          "161 Mt Pelia Rd"
-        ],
-        "city": "MARTIN",
-        "state": "TN",
-        "postalCode": "38237-3811"
-      },
-      {
-        "line": [
-          "82 Will McKnight Dr"
-        ],
-        "city": "JACKSON",
-        "state": "TN",
-        "postalCode": "38301-7375"
+        "postalCode": "38024-2138"
       },
       {
         "line": [
@@ -68,35 +52,35 @@
       },
       {
         "line": [
-          "400 Frank Maynard Blvd"
+          "1900 PARR AVE"
         ],
         "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38024-2138"
+        "postalCode": "38024-2009"
       },
       {
         "line": [
-          "620 Skyline Drive"
+          "700 WC Nursing Home Rd"
         ],
-        "city": "JACKSON",
+        "city": "DRESDEN",
         "state": "TN",
-        "postalCode": "38301-3923"
+        "postalCode": "38225-1818"
       },
       {
         "line": [
-          "616 West Forest Avenue"
-        ],
-        "city": "JACKSON",
-        "state": "TN",
-        "postalCode": "38301-3902"
-      },
-      {
-        "line": [
-          "350 EAST TICKLE ST"
+          "900 HWY 51 BYPASS"
         ],
         "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38024-3118"
+        "postalCode": "38024-2855"
+      },
+      {
+        "line": [
+          "175 Hospital Dr"
+        ],
+        "city": "MC KENZIE",
+        "state": "TN",
+        "postalCode": "38201-1636"
       },
       {
         "line": [
@@ -105,14 +89,6 @@
         "city": "JACKSON",
         "state": "TN",
         "postalCode": "38305-6012"
-      },
-      {
-        "line": [
-          "1632 Hwy 45 bypass"
-        ],
-        "city": "HUMBOLDT",
-        "state": "TN",
-        "postalCode": "38343-6697"
       },
       {
         "line": [
@@ -132,43 +108,67 @@
       },
       {
         "line": [
-          "1004 Holiday Lane"
+          "161 Mt Pelia Rd"
         ],
-        "city": "FULTON",
-        "state": "KY",
-        "postalCode": "42041-8458"
+        "city": "MARTIN",
+        "state": "TN",
+        "postalCode": "38237-3811"
       },
       {
         "line": [
-          "1636 Woodlawn Avenue"
+          "82 Will McKnight Dr"
+        ],
+        "city": "JACKSON",
+        "state": "TN",
+        "postalCode": "38301-7375"
+      },
+      {
+        "line": [
+          "1629 WOODLAWN AVENUE"
         ],
         "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38024-2026"
+        "postalCode": "38024-2025"
       },
       {
         "line": [
-          "700 WC Nursing Home Rd"
+          "620 Skyline Drive"
         ],
-        "city": "DRESDEN",
+        "city": "JACKSON",
         "state": "TN",
-        "postalCode": "38225-1818"
+        "postalCode": "38301-3923"
       },
       {
         "line": [
-          "500 Truman Blvd"
+          "1201 Bishop St"
         ],
-        "city": "CARUTHERSVILLE",
-        "state": "MO",
-        "postalCode": "63830-1261"
+        "city": "UNION CITY",
+        "state": "TN",
+        "postalCode": "38261-5403"
       },
       {
         "line": [
-          "900 HWY 51 BYPASS"
+          "435 West Market Street"
         ],
         "city": "DYERSBURG",
         "state": "TN",
-        "postalCode": "38024-2855"
+        "postalCode": "38024-5019"
+      },
+      {
+        "line": [
+          "616 West Forest Avenue"
+        ],
+        "city": "JACKSON",
+        "state": "TN",
+        "postalCode": "38301-3902"
+      },
+      {
+        "line": [
+          "350 EAST TICKLE ST"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-3118"
       },
       {
         "line": [
@@ -188,112 +188,7 @@
       },
       {
         "line": [
-          "1900 Parr Avenue"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-2009"
-      },
-      {
-        "line": [
-          "1716 Parr Avenue Ste. C"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-2074"
-      },
-      {
-        "line": [
-          "1716 Parr Avenue",
-          "Ste A"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-2074"
-      },
-      {
-        "line": [
-          "367 Hospital Blvd"
-        ],
-        "city": "JACKSON",
-        "state": "TN",
-        "postalCode": "38305-2080"
-      },
-      {
-        "line": [
-          "1201 Bishop St"
-        ],
-        "city": "UNION CITY",
-        "state": "TN",
-        "postalCode": "38261-5403"
-      },
-      {
-        "line": [
-          "1629 WOODLAWN AVENUE"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-2025"
-      },
-      {
-        "line": [
-          "725 Tibbs Street"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-2138"
-      },
-      {
-        "line": [
-          "108 W 15th St"
-        ],
-        "city": "CARUTHERSVILLE",
-        "state": "MO",
-        "postalCode": "63830-2202"
-      },
-      {
-        "line": [
-          "158 Mt Pelia Rd"
-        ],
-        "city": "MARTIN",
-        "state": "TN",
-        "postalCode": "38237-3812"
-      },
-      {
-        "line": [
-          "1900 PARR AVE"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-2009"
-      },
-      {
-        "line": [
-          "400 EAST TICKLE ST"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-3120"
-      },
-      {
-        "line": [
-          "435 West Market Street"
-        ],
-        "city": "DYERSBURG",
-        "state": "TN",
-        "postalCode": "38024-5019"
-      },
-      {
-        "line": [
-          "366 S. Washington St"
-        ],
-        "city": "CLINTON",
-        "state": "KY",
-        "postalCode": "42031-1324"
-      },
-      {
-        "line": [
-          "125 US 51 BYP"
+          "400 Frank Maynard Blvd"
         ],
         "city": "DYERSBURG",
         "state": "TN",
@@ -307,6 +202,111 @@
         "city": "DYERSBURG",
         "state": "TN",
         "postalCode": "38024-1300"
+      },
+      {
+        "line": [
+          "1636 Woodlawn Avenue"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-2026"
+      },
+      {
+        "line": [
+          "108 W 15th St"
+        ],
+        "city": "CARUTHERSVILLE",
+        "state": "MO",
+        "postalCode": "63830-2202"
+      },
+      {
+        "line": [
+          "367 Hospital Blvd"
+        ],
+        "city": "JACKSON",
+        "state": "TN",
+        "postalCode": "38305-2080"
+      },
+      {
+        "line": [
+          "500 Truman Blvd"
+        ],
+        "city": "CARUTHERSVILLE",
+        "state": "MO",
+        "postalCode": "63830-1261"
+      },
+      {
+        "line": [
+          "366 S. Washington St"
+        ],
+        "city": "CLINTON",
+        "state": "KY",
+        "postalCode": "42031-1324"
+      },
+      {
+        "line": [
+          "1716 Parr Avenue Ste. C"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-2074"
+      },
+      {
+        "line": [
+          "158 Mt Pelia Rd"
+        ],
+        "city": "MARTIN",
+        "state": "TN",
+        "postalCode": "38237-3812"
+      },
+      {
+        "line": [
+          "1632 Hwy 45 bypass"
+        ],
+        "city": "HUMBOLDT",
+        "state": "TN",
+        "postalCode": "38343-6697"
+      },
+      {
+        "line": [
+          "1004 Holiday Lane"
+        ],
+        "city": "FULTON",
+        "state": "KY",
+        "postalCode": "42041-8458"
+      },
+      {
+        "line": [
+          "1716 Parr Avenue",
+          "Ste A"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-2074"
+      },
+      {
+        "line": [
+          "725 Tibbs Street"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-2138"
+      },
+      {
+        "line": [
+          "400 EAST TICKLE ST"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-3120"
+      },
+      {
+        "line": [
+          "1900 Parr Avenue"
+        ],
+        "city": "DYERSBURG",
+        "state": "TN",
+        "postalCode": "38024-2009"
       }
     ],
     "extension": [

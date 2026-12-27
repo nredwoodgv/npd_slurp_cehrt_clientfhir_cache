@@ -14,14 +14,22 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750814737"
+        "value": "1649501347"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1649501347"
+        "value": "1750814737"
       }
     ],
     "address": [
+      {
+        "line": [
+          "5250 Medical Dr"
+        ],
+        "city": "ROCKWALL",
+        "state": "TX",
+        "postalCode": "75032-5001"
+      },
       {
         "line": [
           "7501 Lakeview Pkwy",
@@ -30,6 +38,23 @@
         "city": "ROWLETT",
         "state": "TX",
         "postalCode": "75088-9323"
+      },
+      {
+        "line": [
+          "4215 Joe Ramsey Blvd"
+        ],
+        "city": "GREENVILLE",
+        "state": "TX",
+        "postalCode": "75401-7852"
+      },
+      {
+        "line": [
+          "6257 FM 2647",
+          "Suite 102"
+        ],
+        "city": "ROYSE CITY",
+        "state": "TX",
+        "postalCode": "75189-3223"
       },
       {
         "line": [
@@ -49,14 +74,6 @@
       },
       {
         "line": [
-          "1101 N Galloway Ave"
-        ],
-        "city": "MESQUITE",
-        "state": "TX",
-        "postalCode": "75149-2435"
-      },
-      {
-        "line": [
           "2201 K Avenue",
           "Suite B-100"
         ],
@@ -66,11 +83,11 @@
       },
       {
         "line": [
-          "4215 Joe Ramsey Blvd"
+          "1101 N Galloway Ave"
         ],
-        "city": "GREENVILLE",
+        "city": "MESQUITE",
         "state": "TX",
-        "postalCode": "75401-7852"
+        "postalCode": "75149-2435"
       },
       {
         "line": [
@@ -82,12 +99,12 @@
       },
       {
         "line": [
-          "6257 FM 2647",
-          "Suite 102"
+          "7150 N President George Bush Hwy",
+          "Suite 101"
         ],
-        "city": "ROYSE CITY",
+        "city": "GARLAND",
         "state": "TX",
-        "postalCode": "75189-3223"
+        "postalCode": "75044-2208"
       },
       {
         "line": [
@@ -97,23 +114,6 @@
         "city": "RICHARDSON",
         "state": "TX",
         "postalCode": "75082-3568"
-      },
-      {
-        "line": [
-          "5250 Medical Dr"
-        ],
-        "city": "ROCKWALL",
-        "state": "TX",
-        "postalCode": "75032-5001"
-      },
-      {
-        "line": [
-          "7150 N President George Bush Hwy",
-          "Suite 101"
-        ],
-        "city": "GARLAND",
-        "state": "TX",
-        "postalCode": "75044-2208"
       }
     ],
     "extension": [

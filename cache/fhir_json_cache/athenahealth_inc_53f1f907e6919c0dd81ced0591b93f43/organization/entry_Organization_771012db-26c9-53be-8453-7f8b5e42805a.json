@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801318928"
+        "value": "1013017839"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013017839"
+        "value": "1801318928"
       }
     ],
     "address": [
-      {
-        "line": [
-          "50 S NORTHWEST HWY"
-        ],
-        "city": "PALATINE",
-        "state": "IL",
-        "postalCode": "60067-6231"
-      },
       {
         "line": [
           "1555 N BARRINGTON RD"
@@ -37,6 +29,15 @@
         "city": "HOFFMAN ESTATES",
         "state": "IL",
         "postalCode": "60169-1019"
+      },
+      {
+        "line": [
+          "800 BIESTERFIELD RD",
+          "SUITE 610"
+        ],
+        "city": "ELK GROVE VILLAGE",
+        "state": "IL",
+        "postalCode": "60007-3361"
       },
       {
         "line": [
@@ -48,12 +49,11 @@
       },
       {
         "line": [
-          "800 BIESTERFIELD RD",
-          "SUITE 610"
+          "50 S NORTHWEST HWY"
         ],
-        "city": "ELK GROVE VILLAGE",
+        "city": "PALATINE",
         "state": "IL",
-        "postalCode": "60007-3361"
+        "postalCode": "60067-6231"
       }
     ],
     "extension": [

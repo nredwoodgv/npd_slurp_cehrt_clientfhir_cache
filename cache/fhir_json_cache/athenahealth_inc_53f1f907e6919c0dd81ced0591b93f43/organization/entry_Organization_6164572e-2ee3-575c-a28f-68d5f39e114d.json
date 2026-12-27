@@ -14,11 +14,39 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1104603620"
+        "value": "1508415274"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1891778114"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649700618"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124533492"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1013406610"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1194279554"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1821838483"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588086771"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1104603620"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,31 +62,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194279554"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1568120723"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1891778114"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1013406610"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1508415274"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821838483"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588086771"
+        "value": "1285281741"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -66,14 +70,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1285281741"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124533492"
+        "value": "1568120723"
       }
     ],
     "address": [
+      {
+        "line": [
+          "344 E 6th Street"
+        ],
+        "city": "MADERA",
+        "state": "CA",
+        "postalCode": "93638-3631"
+      },
+      {
+        "line": [
+          "344 E 6TH STREET"
+        ],
+        "city": "MADERA",
+        "state": "CA",
+        "postalCode": "93638-3631"
+      },
       {
         "line": [
           "2520 E. Pacheco Blvd."
@@ -84,7 +100,7 @@
       },
       {
         "line": [
-          "344 E 6th Street"
+          "344 E 6TH ST"
         ],
         "city": "MADERA",
         "state": "CA",
@@ -100,27 +116,11 @@
       },
       {
         "line": [
-          "344 E 6TH STREET"
+          "285 HOSPITAL DR"
         ],
-        "city": "MADERA",
+        "city": "CHOWCHILLA",
         "state": "CA",
-        "postalCode": "93638-3631"
-      },
-      {
-        "line": [
-          "1245 E HERNDON AVE"
-        ],
-        "city": "FRESNO",
-        "state": "CA",
-        "postalCode": "93720-3235"
-      },
-      {
-        "line": [
-          "344 E 6TH ST"
-        ],
-        "city": "MADERA",
-        "state": "CA",
-        "postalCode": "93638-3631"
+        "postalCode": "93610-2041"
       },
       {
         "line": [
@@ -129,14 +129,6 @@
         "city": "LOS BANOS",
         "state": "CA",
         "postalCode": "93635-9403"
-      },
-      {
-        "line": [
-          "285 HOSPITAL DR"
-        ],
-        "city": "CHOWCHILLA",
-        "state": "CA",
-        "postalCode": "93610-2041"
       },
       {
         "line": [
@@ -153,6 +145,14 @@
         "city": "CHOWCHILLA",
         "state": "CA",
         "postalCode": "93610-8498"
+      },
+      {
+        "line": [
+          "1245 E HERNDON AVE"
+        ],
+        "city": "FRESNO",
+        "state": "CA",
+        "postalCode": "93720-3235"
       }
     ],
     "extension": [

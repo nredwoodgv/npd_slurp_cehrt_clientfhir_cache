@@ -14,22 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689683666"
+        "value": "1194909556"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194909556"
+        "value": "1689683666"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2435 FOREST DR"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29204-2026"
-      },
       {
         "line": [
           "4583 Durant Avenue"
@@ -37,6 +29,22 @@
         "city": "NORTH CHARLESTON",
         "state": "SC",
         "postalCode": "29405-5212"
+      },
+      {
+        "line": [
+          "1730 Saint Julian Place"
+        ],
+        "city": "COLUMBIA",
+        "state": "SC",
+        "postalCode": "29204-2410"
+      },
+      {
+        "line": [
+          "2435 FOREST DR"
+        ],
+        "city": "COLUMBIA",
+        "state": "SC",
+        "postalCode": "29204-2026"
       },
       {
         "line": [
@@ -53,14 +61,6 @@
         "city": "SUMMERVILLE",
         "state": "SC",
         "postalCode": "29483-6721"
-      },
-      {
-        "line": [
-          "1730 Saint Julian Place"
-        ],
-        "city": "COLUMBIA",
-        "state": "SC",
-        "postalCode": "29204-2410"
       }
     ],
     "extension": [

@@ -14,27 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124554068"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1164500088"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1710065735"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1174600332"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972577351"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1659443828"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,26 +22,45 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1083078711"
+        "value": "1659443828"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1437584299"
+        "value": "1164500088"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124554068"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1972681294"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1972577351"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1083078711"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1710065735"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1437584299"
       }
     ],
     "address": [
       {
         "line": [
-          "394 Harding Place",
-          "Suite 100"
+          "100 COVEY DR STE 103"
         ],
-        "city": "NASHVILLE",
+        "city": "FRANKLIN",
         "state": "TN",
-        "postalCode": "37211-3947"
+        "postalCode": "37067-5603"
       },
       {
         "line": [
@@ -73,6 +72,32 @@
       },
       {
         "line": [
+          "1411 W Baddour Pkwy"
+        ],
+        "city": "LEBANON",
+        "state": "TN",
+        "postalCode": "37087-2513"
+      },
+      {
+        "line": [
+          "100 NORTHCREST DR STE 221",
+          "Building 200"
+        ],
+        "city": "SPRINGFIELD",
+        "state": "TN",
+        "postalCode": "37172-3927"
+      },
+      {
+        "line": [
+          "1321 Murfreesboro Rd",
+          "Suite 510"
+        ],
+        "city": "NASHVILLE",
+        "state": "TN",
+        "postalCode": "37217-2655"
+      },
+      {
+        "line": [
           "5655 Frist Blvd"
         ],
         "city": "HERMITAGE",
@@ -81,20 +106,21 @@
       },
       {
         "line": [
-          "Perimeter Medical Center - Antioch",
-          "3320 PERIMETER HILL DR"
+          "115 Willard Hagan Drive",
+          "STE 101"
         ],
-        "city": "NASHVILLE",
+        "city": "LEBANON",
         "state": "TN",
-        "postalCode": "37211-4123"
+        "postalCode": "37090-1234"
       },
       {
         "line": [
-          "100 COVEY DR STE 103"
+          "1001 HEALTH PARK DR",
+          "STE 101"
         ],
-        "city": "FRANKLIN",
+        "city": "BRENTWOOD",
         "state": "TN",
-        "postalCode": "37067-5603"
+        "postalCode": "37027-5804"
       },
       {
         "line": [
@@ -115,46 +141,12 @@
       },
       {
         "line": [
-          "1411 W Baddour Pkwy"
+          "394 Harding Place",
+          "Suite 100"
         ],
-        "city": "LEBANON",
+        "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37087-2513"
-      },
-      {
-        "line": [
-          "115 Willard Hagan Drive",
-          "STE 101"
-        ],
-        "city": "LEBANON",
-        "state": "TN",
-        "postalCode": "37090-1234"
-      },
-      {
-        "line": [
-          "6262 Veterans Pkwy"
-        ],
-        "city": "COLUMBUS",
-        "state": "GA",
-        "postalCode": "31909-3540"
-      },
-      {
-        "line": [
-          "100 NORTHCREST DR STE 221",
-          "Building 200"
-        ],
-        "city": "SPRINGFIELD",
-        "state": "TN",
-        "postalCode": "37172-3927"
-      },
-      {
-        "line": [
-          "1001 HEALTH PARK DR",
-          "STE 101"
-        ],
-        "city": "BRENTWOOD",
-        "state": "TN",
-        "postalCode": "37027-5804"
+        "postalCode": "37211-3947"
       },
       {
         "line": [
@@ -167,12 +159,12 @@
       },
       {
         "line": [
-          "1321 Murfreesboro Rd",
-          "Suite 510"
+          "Perimeter Medical Center - Antioch",
+          "3320 PERIMETER HILL DR"
         ],
         "city": "NASHVILLE",
         "state": "TN",
-        "postalCode": "37217-2655"
+        "postalCode": "37211-4123"
       },
       {
         "line": [
@@ -182,6 +174,14 @@
         "city": "FRANKLIN",
         "state": "TN",
         "postalCode": "37067-6689"
+      },
+      {
+        "line": [
+          "6262 Veterans Pkwy"
+        ],
+        "city": "COLUMBUS",
+        "state": "GA",
+        "postalCode": "31909-3540"
       },
       {
         "line": [

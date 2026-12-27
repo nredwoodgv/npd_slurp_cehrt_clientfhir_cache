@@ -14,11 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1538420104"
+        "value": "1417297847"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417297847"
+        "value": "1538420104"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,14 +30,6 @@
       }
     ],
     "address": [
-      {
-        "line": [
-          "17100 Euclid St"
-        ],
-        "city": "FOUNTAIN VALLEY",
-        "state": "CA",
-        "postalCode": "92708-4004"
-      },
       {
         "line": [
           "3751 Katella Ave"
@@ -53,6 +45,14 @@
         "city": "WESTMINSTER",
         "state": "CA",
         "postalCode": "92683-7099"
+      },
+      {
+        "line": [
+          "17100 Euclid St"
+        ],
+        "city": "FOUNTAIN VALLEY",
+        "state": "CA",
+        "postalCode": "92708-4004"
       }
     ],
     "extension": [

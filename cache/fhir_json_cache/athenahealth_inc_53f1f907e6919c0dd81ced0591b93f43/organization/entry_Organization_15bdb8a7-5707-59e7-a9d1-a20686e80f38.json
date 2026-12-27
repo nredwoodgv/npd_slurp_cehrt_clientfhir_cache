@@ -18,11 +18,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730571100"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1972734200"
+        "value": "1598213241"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,11 +26,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326463357"
+        "value": "1861818379"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861818379"
+        "value": "1972734200"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1730571100"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -42,7 +42,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598213241"
+        "value": "1326463357"
       }
     ],
     "address": [
@@ -53,6 +53,22 @@
         "city": "MUSKEGON",
         "state": "MI",
         "postalCode": "49442-1814"
+      },
+      {
+        "line": [
+          "611 E. Main St"
+        ],
+        "city": "HART",
+        "state": "MI",
+        "postalCode": "49420-1190"
+      },
+      {
+        "line": [
+          "1001 Diana St"
+        ],
+        "city": "LUDINGTON",
+        "state": "MI",
+        "postalCode": "49431-1908"
       },
       {
         "line": [
@@ -72,30 +88,6 @@
       },
       {
         "line": [
-          "701 E. Main St"
-        ],
-        "city": "HART",
-        "state": "MI",
-        "postalCode": "49420-1168"
-      },
-      {
-        "line": [
-          "916 E. Lewis St"
-        ],
-        "city": "WHITEHALL",
-        "state": "MI",
-        "postalCode": "49461-1699"
-      },
-      {
-        "line": [
-          "1061 W. Hackley Ave."
-        ],
-        "city": "MUSKEGON",
-        "state": "MI",
-        "postalCode": "49441-3059"
-      },
-      {
-        "line": [
           "1750 Vulcan St"
         ],
         "city": "MUSKEGON",
@@ -112,35 +104,19 @@
       },
       {
         "line": [
-          "1380 E Sherman Blvd"
+          "916 E. Lewis St"
         ],
-        "city": "MUSKEGON",
+        "city": "WHITEHALL",
         "state": "MI",
-        "postalCode": "49444-1814"
+        "postalCode": "49461-1699"
       },
       {
         "line": [
-          "1001 Diana St"
-        ],
-        "city": "LUDINGTON",
-        "state": "MI",
-        "postalCode": "49431-1908"
-      },
-      {
-        "line": [
-          "1000 E Tinkham Ave"
-        ],
-        "city": "LUDINGTON",
-        "state": "MI",
-        "postalCode": "49431-1568"
-      },
-      {
-        "line": [
-          "611 E. Main St"
+          "701 E. Main St"
         ],
         "city": "HART",
         "state": "MI",
-        "postalCode": "49420-1190"
+        "postalCode": "49420-1168"
       },
       {
         "line": [
@@ -149,6 +125,30 @@
         "city": "LUDINGTON",
         "state": "MI",
         "postalCode": "49431-2454"
+      },
+      {
+        "line": [
+          "1380 E Sherman Blvd"
+        ],
+        "city": "MUSKEGON",
+        "state": "MI",
+        "postalCode": "49444-1814"
+      },
+      {
+        "line": [
+          "1061 W. Hackley Ave."
+        ],
+        "city": "MUSKEGON",
+        "state": "MI",
+        "postalCode": "49441-3059"
+      },
+      {
+        "line": [
+          "1000 E Tinkham Ave"
+        ],
+        "city": "LUDINGTON",
+        "state": "MI",
+        "postalCode": "49431-1568"
       }
     ],
     "extension": [

@@ -14,14 +14,6 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477009959"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578797494"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1356448740"
       },
       {
@@ -30,7 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1770536740"
+        "value": "1477009959"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1902851843"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,7 +34,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1902851843"
+        "value": "1770536740"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1578797494"
       }
     ],
     "address": [
@@ -52,27 +52,11 @@
       },
       {
         "line": [
-          "402 West 1st St"
-        ],
-        "city": "ADRIAN",
-        "state": "MO",
-        "postalCode": "64720-9277"
-      },
-      {
-        "line": [
-          "615 W Nursery Street"
+          "103 Nursery St"
         ],
         "city": "BUTLER",
         "state": "MO",
-        "postalCode": "64730-1840"
-      },
-      {
-        "line": [
-          "411 S. Delaware St"
-        ],
-        "city": "BUTLER",
-        "state": "MO",
-        "postalCode": "64730-2311"
+        "postalCode": "64730-2331"
       },
       {
         "line": [
@@ -84,11 +68,19 @@
       },
       {
         "line": [
-          "103 Nursery St"
+          "411 S. Delaware St"
         ],
         "city": "BUTLER",
         "state": "MO",
-        "postalCode": "64730-2331"
+        "postalCode": "64730-2311"
+      },
+      {
+        "line": [
+          "615 W Nursery Street"
+        ],
+        "city": "BUTLER",
+        "state": "MO",
+        "postalCode": "64730-1840"
       },
       {
         "line": [
@@ -97,6 +89,14 @@
         "city": "BUTLER",
         "state": "MO",
         "postalCode": "64730-1827"
+      },
+      {
+        "line": [
+          "402 West 1st St"
+        ],
+        "city": "ADRIAN",
+        "state": "MO",
+        "postalCode": "64720-9277"
       }
     ],
     "extension": [

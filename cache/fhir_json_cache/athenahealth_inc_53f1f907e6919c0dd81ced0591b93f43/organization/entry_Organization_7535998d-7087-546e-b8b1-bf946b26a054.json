@@ -14,25 +14,25 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1801808571"
+        "value": "1457382947"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1457382947"
+        "value": "1801808571"
       }
     ],
     "address": [
       {
         "line": [
-          "910 James Bowie Drive"
+          "2604 St Michael Dr Ste 425"
         ],
-        "city": "NEW BOSTON",
+        "city": "TEXARKANA",
         "state": "TX",
-        "postalCode": "75570-2335"
+        "postalCode": "75503-2378"
       },
       {
         "line": [
-          "2602 St. Michael Dr. Ste 302B"
+          "2602 St Michael Dr Ste 302A"
         ],
         "city": "TEXARKANA",
         "state": "TX",
@@ -40,11 +40,11 @@
       },
       {
         "line": [
-          "2602 St Michael Drive Suite 201B"
+          "1920 GALLERIA OAKS DR"
         ],
         "city": "TEXARKANA",
         "state": "TX",
-        "postalCode": "75503-2320"
+        "postalCode": "75503-4619"
       },
       {
         "line": [
@@ -56,11 +56,11 @@
       },
       {
         "line": [
-          "3502 Richmond Rd"
+          "2602 St Michael Drive Suite 201B"
         ],
         "city": "TEXARKANA",
         "state": "TX",
-        "postalCode": "75503-0705"
+        "postalCode": "75503-2320"
       },
       {
         "line": [
@@ -72,7 +72,15 @@
       },
       {
         "line": [
-          "2602 St. Michael Dr. Ste 302A"
+          "3502 Richmond Rd"
+        ],
+        "city": "TEXARKANA",
+        "state": "TX",
+        "postalCode": "75503-0705"
+      },
+      {
+        "line": [
+          "2602 St. Michael Dr. Ste 302B"
         ],
         "city": "TEXARKANA",
         "state": "TX",
@@ -80,15 +88,7 @@
       },
       {
         "line": [
-          "805 Trinity Drive"
-        ],
-        "city": "HOPE",
-        "state": "AR",
-        "postalCode": "71801-3621"
-      },
-      {
-        "line": [
-          "2602 St Michael Dr Ste 302A"
+          "2602 St. Michael Dr. Ste 302A"
         ],
         "city": "TEXARKANA",
         "state": "TX",
@@ -104,11 +104,19 @@
       },
       {
         "line": [
-          "2604 St Michael Dr Ste 425"
+          "805 Trinity Drive"
         ],
-        "city": "TEXARKANA",
+        "city": "HOPE",
+        "state": "AR",
+        "postalCode": "71801-3621"
+      },
+      {
+        "line": [
+          "910 James Bowie Drive"
+        ],
+        "city": "NEW BOSTON",
         "state": "TX",
-        "postalCode": "75503-2378"
+        "postalCode": "75570-2335"
       },
       {
         "line": [
@@ -117,14 +125,6 @@
         "city": "TEXARKANA",
         "state": "TX",
         "postalCode": "75503-5224"
-      },
-      {
-        "line": [
-          "1920 GALLERIA OAKS DR"
-        ],
-        "city": "TEXARKANA",
-        "state": "TX",
-        "postalCode": "75503-4619"
       }
     ],
     "extension": [

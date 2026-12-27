@@ -14,11 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124080320"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053373951"
+        "value": "1114235918"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,7 +22,7 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1750302923"
+        "value": "1215999511"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,15 +30,19 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1750302923"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124080320"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1649232984"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215999511"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114235918"
+        "value": "1053373951"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -50,14 +50,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669801585"
+        "value": "1215348487"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1215348487"
+        "value": "1669801585"
       }
     ],
     "address": [
+      {
+        "line": [
+          "107.5 Swift St."
+        ],
+        "city": "Refugio",
+        "state": "TX",
+        "postalCode": "78377-2425"
+      },
       {
         "line": [
           "1406 Texana"
@@ -76,27 +84,19 @@
       },
       {
         "line": [
-          "510 E. Rio Grande"
-        ],
-        "city": "Victoria",
-        "state": "TX",
-        "postalCode": "77901-6033"
-      },
-      {
-        "line": [
-          "107.5 Swift St."
-        ],
-        "city": "Refugio",
-        "state": "TX",
-        "postalCode": "78377-2425"
-      },
-      {
-        "line": [
           "139 Franklin St."
         ],
         "city": "GOLIAD",
         "state": "TX",
         "postalCode": "77963-4281"
+      },
+      {
+        "line": [
+          "510 E. Rio Grande"
+        ],
+        "city": "Victoria",
+        "state": "TX",
+        "postalCode": "77901-6033"
       }
     ],
     "extension": [

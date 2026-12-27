@@ -14,7 +14,11 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1205137536"
+        "value": "1194768721"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1871553073"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -22,21 +26,17 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194768721"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1871553073"
+        "value": "1205137536"
       }
     ],
     "address": [
       {
         "line": [
-          "609 W Maple"
+          "3000 Medical Center Pkwy"
         ],
-        "city": "Springdale",
+        "city": "Bentonville",
         "state": "AR",
-        "postalCode": "72764-5335"
+        "postalCode": "72712-3217"
       },
       {
         "line": [
@@ -48,19 +48,11 @@
       },
       {
         "line": [
-          "3000 Medical Center Pkwy"
+          "609 W Maple"
         ],
-        "city": "Bentonville",
+        "city": "Springdale",
         "state": "AR",
-        "postalCode": "72712-3217"
-      },
-      {
-        "line": [
-          "3000 Medical Center Parkway"
-        ],
-        "city": "BENTONVILLE",
-        "state": "AR",
-        "postalCode": "72712-3217"
+        "postalCode": "72764-5335"
       },
       {
         "line": [
@@ -69,6 +61,14 @@
         "city": "SPRINGDALE",
         "state": "AR",
         "postalCode": "72764-5335"
+      },
+      {
+        "line": [
+          "3000 Medical Center Parkway"
+        ],
+        "city": "BENTONVILLE",
+        "state": "AR",
+        "postalCode": "72712-3217"
       }
     ],
     "extension": [

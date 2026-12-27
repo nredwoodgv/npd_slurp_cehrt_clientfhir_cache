@@ -14,26 +14,26 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1962068296"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1003443185"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1851067524"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962068296"
       }
     ],
     "address": [
       {
         "line": [
-          "450 Veterans Memorial Pkwy",
-          "Suite 7A"
+          "128 State Street",
+          "#3"
         ],
-        "city": "EAST PROVIDENCE",
-        "state": "RI",
-        "postalCode": "02914-5315"
+        "city": "AUGUSTA",
+        "state": "ME",
+        "postalCode": "04330-5630"
       },
       {
         "line": [
@@ -46,6 +46,23 @@
       },
       {
         "line": [
+          "2 1/2 Beacon St"
+        ],
+        "city": "CONCORD",
+        "state": "NH",
+        "postalCode": "03301-4447"
+      },
+      {
+        "line": [
+          "450 Veterans Memorial Pkwy",
+          "Suite 7A"
+        ],
+        "city": "EAST PROVIDENCE",
+        "state": "RI",
+        "postalCode": "02914-5315"
+      },
+      {
+        "line": [
           "155 Federal St",
           "Suite 700"
         ],
@@ -55,12 +72,12 @@
       },
       {
         "line": [
-          "1000 White Horse Rd",
-          "Suite 502"
+          "4010 Dupont Circle",
+          "Suite 449"
         ],
-        "city": "VOORHEES",
-        "state": "NJ",
-        "postalCode": "08043-4411"
+        "city": "Louisville",
+        "state": "KY",
+        "postalCode": "40207-4812"
       },
       {
         "line": [
@@ -73,6 +90,14 @@
       },
       {
         "line": [
+          "1200 South Pine Island Rd"
+        ],
+        "city": "FORT LAUDERDALE",
+        "state": "FL",
+        "postalCode": "33324-4463"
+      },
+      {
+        "line": [
           "4735 OGLETOWN STANTON RD STE 2112 RM TD3"
         ],
         "city": "NEWARK",
@@ -81,12 +106,12 @@
       },
       {
         "line": [
-          "128 State Street",
-          "#3"
+          "1000 White Horse Rd",
+          "Suite 502"
         ],
-        "city": "AUGUSTA",
-        "state": "ME",
-        "postalCode": "04330-5630"
+        "city": "VOORHEES",
+        "state": "NJ",
+        "postalCode": "08043-4411"
       },
       {
         "line": [
@@ -104,31 +129,6 @@
         "city": "COLUMBUS",
         "state": "OH",
         "postalCode": "43219-6223"
-      },
-      {
-        "line": [
-          "2 1/2 Beacon St"
-        ],
-        "city": "CONCORD",
-        "state": "NH",
-        "postalCode": "03301-4447"
-      },
-      {
-        "line": [
-          "1200 South Pine Island Rd"
-        ],
-        "city": "FORT LAUDERDALE",
-        "state": "FL",
-        "postalCode": "33324-4463"
-      },
-      {
-        "line": [
-          "4010 Dupont Circle",
-          "Suite 449"
-        ],
-        "city": "Louisville",
-        "state": "KY",
-        "postalCode": "40207-4812"
       }
     ],
     "extension": [

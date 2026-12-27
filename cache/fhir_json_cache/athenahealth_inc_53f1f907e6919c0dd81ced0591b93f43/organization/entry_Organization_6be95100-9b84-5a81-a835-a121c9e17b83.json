@@ -14,22 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1578407706"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1437770468"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1447970587"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1578407706"
       }
     ],
     "address": [
       {
         "line": [
-          "16100 Sand Canyon Avenue",
-          "Riid, Suite 240"
+          "6 LANDMARK SQ FL 4"
+        ],
+        "city": "STAMFORD",
+        "state": "CT",
+        "postalCode": "06901-2704"
+      },
+      {
+        "line": [
+          "16100 Sand Canyon Ave",
+          "Suite 240"
         ],
         "city": "IRVINE",
         "state": "CA",
@@ -45,11 +53,12 @@
       },
       {
         "line": [
-          "6 LANDMARK SQ FL 4"
+          "16100 Sand Canyon Avenue",
+          "Riid, Suite 240"
         ],
-        "city": "STAMFORD",
-        "state": "CT",
-        "postalCode": "06901-2704"
+        "city": "IRVINE",
+        "state": "CA",
+        "postalCode": "92618-3724"
       },
       {
         "line": [
@@ -67,15 +76,6 @@
         "city": "DOWNEY",
         "state": "CA",
         "postalCode": "90240-4020"
-      },
-      {
-        "line": [
-          "16100 Sand Canyon Ave",
-          "Suite 240"
-        ],
-        "city": "IRVINE",
-        "state": "CA",
-        "postalCode": "92618-3724"
       }
     ],
     "extension": [

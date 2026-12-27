@@ -14,25 +14,26 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1619517521"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1013312594"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1437536521"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1619517521"
       }
     ],
     "address": [
       {
         "line": [
-          "2975 SYCAMORE DR"
+          "550 SAINT CHARLES DR",
+          "STE 101"
         ],
-        "city": "SIMI VALLEY",
+        "city": "THOUSAND OAKS",
         "state": "CA",
-        "postalCode": "93065-1201"
+        "postalCode": "91360-3971"
       },
       {
         "line": [
@@ -44,27 +45,27 @@
       },
       {
         "line": [
-          "674 COUNTY SQUARE DR STE 105"
-        ],
-        "city": "VENTURA",
-        "state": "CA",
-        "postalCode": "93003-9014"
-      },
-      {
-        "line": [
-          "400 CAMARILLO RANCH RD STE 101"
-        ],
-        "city": "CAMARILLO",
-        "state": "CA",
-        "postalCode": "93012-5901"
-      },
-      {
-        "line": [
           "131 N EL MOLINO AVE STE 180"
         ],
         "city": "PASADENA",
         "state": "CA",
         "postalCode": "91101-5601"
+      },
+      {
+        "line": [
+          "2975 SYCAMORE DR"
+        ],
+        "city": "SIMI VALLEY",
+        "state": "CA",
+        "postalCode": "93065-1201"
+      },
+      {
+        "line": [
+          "674 COUNTY SQUARE DR STE 105"
+        ],
+        "city": "VENTURA",
+        "state": "CA",
+        "postalCode": "93003-9014"
       },
       {
         "line": [
@@ -77,6 +78,14 @@
       },
       {
         "line": [
+          "1011 RANCHO CONEJO BLVD"
+        ],
+        "city": "NEWBURY PARK",
+        "state": "CA",
+        "postalCode": "91320-1718"
+      },
+      {
+        "line": [
           "2615 S MILLER ST",
           "STE 108"
         ],
@@ -86,20 +95,11 @@
       },
       {
         "line": [
-          "1011 RANCHO CONEJO BLVD"
+          "400 CAMARILLO RANCH RD STE 101"
         ],
-        "city": "NEWBURY PARK",
+        "city": "CAMARILLO",
         "state": "CA",
-        "postalCode": "91320-1718"
-      },
-      {
-        "line": [
-          "550 SAINT CHARLES DR",
-          "STE 101"
-        ],
-        "city": "THOUSAND OAKS",
-        "state": "CA",
-        "postalCode": "91360-3971"
+        "postalCode": "93012-5901"
       },
       {
         "line": [

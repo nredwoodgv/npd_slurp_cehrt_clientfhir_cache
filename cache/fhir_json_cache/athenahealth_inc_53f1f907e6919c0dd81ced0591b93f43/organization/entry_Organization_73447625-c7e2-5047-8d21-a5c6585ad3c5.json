@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1376911735"
+        "value": "1962128124"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,17 +26,26 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1962128124"
+        "value": "1376911735"
       }
     ],
     "address": [
       {
         "line": [
-          "906 Cherry Street"
+          "1050 EDWIN ELLIOTT DR",
+          "PO Box 500"
         ],
-        "city": "MAMOU",
+        "city": "PINE PRAIRIE",
         "state": "LA",
-        "postalCode": "70554-2215"
+        "postalCode": "70576-0500"
+      },
+      {
+        "line": [
+          "1050 Edwin Elliot Drive"
+        ],
+        "city": "PINE PRAIRIE",
+        "state": "LA",
+        "postalCode": "70576-0500"
       },
       {
         "line": [
@@ -56,7 +65,15 @@
       },
       {
         "line": [
-          "315 Harry Gilbeau Rd"
+          "906 CHERRY ST"
+        ],
+        "city": "MAMOU",
+        "state": "LA",
+        "postalCode": "70554-2215"
+      },
+      {
+        "line": [
+          "315 Harry Gilbeau Road"
         ],
         "city": "OPELOUSAS",
         "state": "LA",
@@ -64,31 +81,7 @@
       },
       {
         "line": [
-          "7941 I 49 S SERVICE RD"
-        ],
-        "city": "OPELOUSAS",
-        "state": "LA",
-        "postalCode": "70570-9003"
-      },
-      {
-        "line": [
-          "909 CHERRY ST"
-        ],
-        "city": "MAMOU",
-        "state": "LA",
-        "postalCode": "70554-2244"
-      },
-      {
-        "line": [
-          "7014 Hwy 71"
-        ],
-        "city": "PALMETTO",
-        "state": "LA",
-        "postalCode": "71358-0112"
-      },
-      {
-        "line": [
-          "315 Harry Gilbeau Road"
+          "315 Harry Gilbeau Rd"
         ],
         "city": "OPELOUSAS",
         "state": "LA",
@@ -104,24 +97,15 @@
       },
       {
         "line": [
-          "1050 Edwin Elliot Drive"
+          "909 CHERRY ST"
         ],
-        "city": "PINE PRAIRIE",
+        "city": "MAMOU",
         "state": "LA",
-        "postalCode": "70576-0500"
+        "postalCode": "70554-2244"
       },
       {
         "line": [
-          "1050 EDWIN ELLIOTT DR",
-          "PO Box 500"
-        ],
-        "city": "PINE PRAIRIE",
-        "state": "LA",
-        "postalCode": "70576-0500"
-      },
-      {
-        "line": [
-          "906 CHERRY ST"
+          "906 Cherry Street"
         ],
         "city": "MAMOU",
         "state": "LA",
@@ -134,6 +118,22 @@
         "city": "VILLE PLATTE",
         "state": "LA",
         "postalCode": "70586-2517"
+      },
+      {
+        "line": [
+          "7014 Hwy 71"
+        ],
+        "city": "PALMETTO",
+        "state": "LA",
+        "postalCode": "71358-0112"
+      },
+      {
+        "line": [
+          "7941 I 49 S SERVICE RD"
+        ],
+        "city": "OPELOUSAS",
+        "state": "LA",
+        "postalCode": "70570-9003"
       }
     ],
     "extension": [

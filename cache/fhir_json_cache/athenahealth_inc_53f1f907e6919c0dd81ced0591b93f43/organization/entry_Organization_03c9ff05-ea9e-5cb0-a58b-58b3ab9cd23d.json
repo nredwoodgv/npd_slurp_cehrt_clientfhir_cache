@@ -14,15 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1477874337"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1811516925"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1174522007"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,18 +22,29 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1174522007"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1063872596"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1477874337"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1639516339"
       }
     ],
     "address": [
       {
         "line": [
-          "1751 VETERANS DR",
-          "Suite 200"
+          "426 E DR HICKS BLVD"
         ],
         "city": "FLORENCE",
         "state": "AL",
-        "postalCode": "35630-4928"
+        "postalCode": "35630-5763"
       },
       {
         "line": [
@@ -53,7 +56,31 @@
       },
       {
         "line": [
+          "15155 HIGHWAY 43"
+        ],
+        "city": "RUSSELLVILLE",
+        "state": "AL",
+        "postalCode": "35653-1975"
+      },
+      {
+        "line": [
           "201 AVALON AVENUE"
+        ],
+        "city": "MUSCLE SHOALS",
+        "state": "AL",
+        "postalCode": "35661-2805"
+      },
+      {
+        "line": [
+          "805 FLAGG CIRCLE"
+        ],
+        "city": "FLORENCE",
+        "state": "AL",
+        "postalCode": "35630-3362"
+      },
+      {
+        "line": [
+          "201 AVALON AVE"
         ],
         "city": "MUSCLE SHOALS",
         "state": "AL",
@@ -69,35 +96,12 @@
       },
       {
         "line": [
-          "15155 HIGHWAY 43"
-        ],
-        "city": "RUSSELLVILLE",
-        "state": "AL",
-        "postalCode": "35653-1975"
-      },
-      {
-        "line": [
-          "201 AVALON AVE"
-        ],
-        "city": "MUSCLE SHOALS",
-        "state": "AL",
-        "postalCode": "35661-2805"
-      },
-      {
-        "line": [
-          "1751 Veterans Dr"
+          "1751 VETERANS DR",
+          "Suite 200"
         ],
         "city": "FLORENCE",
         "state": "AL",
-        "postalCode": "35630-4930"
-      },
-      {
-        "line": [
-          "426 E DR HICKS BLVD"
-        ],
-        "city": "FLORENCE",
-        "state": "AL",
-        "postalCode": "35630-5763"
+        "postalCode": "35630-4928"
       },
       {
         "line": [
@@ -117,11 +121,11 @@
       },
       {
         "line": [
-          "805 FLAGG CIRCLE"
+          "1751 Veterans Dr"
         ],
         "city": "FLORENCE",
         "state": "AL",
-        "postalCode": "35630-3362"
+        "postalCode": "35630-4930"
       },
       {
         "line": [
@@ -130,6 +134,24 @@
         "city": "LAWRENCEBURG",
         "state": "TN",
         "postalCode": "38464-4011"
+      },
+      {
+        "line": [
+          "203 AVALON AVE",
+          "STE 130"
+        ],
+        "city": "MUSCLE SHOALS",
+        "state": "AL",
+        "postalCode": "35661-2855"
+      },
+      {
+        "line": [
+          "416 N SEMINARY ST",
+          "STE 2500"
+        ],
+        "city": "FLORENCE",
+        "state": "AL",
+        "postalCode": "35630-6429"
       }
     ],
     "extension": [

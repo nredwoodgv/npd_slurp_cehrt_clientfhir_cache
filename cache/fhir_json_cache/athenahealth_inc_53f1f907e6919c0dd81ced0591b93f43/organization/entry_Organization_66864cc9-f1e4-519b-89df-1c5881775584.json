@@ -14,6 +14,10 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1316188147"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1427299841"
       },
       {
@@ -27,21 +31,9 @@
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1417133380"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1316188147"
       }
     ],
     "address": [
-      {
-        "line": [
-          "2455 Executive Park Blvd"
-        ],
-        "city": "FAIRBORN",
-        "state": "OH",
-        "postalCode": "45324-6246"
-      },
       {
         "line": [
           "725 University Blvd"
@@ -49,6 +41,14 @@
         "city": "DAYTON",
         "state": "OH",
         "postalCode": "45435-0001"
+      },
+      {
+        "line": [
+          "2455 Executive Park Blvd"
+        ],
+        "city": "FAIRBORN",
+        "state": "OH",
+        "postalCode": "45324-6246"
       }
     ],
     "extension": [

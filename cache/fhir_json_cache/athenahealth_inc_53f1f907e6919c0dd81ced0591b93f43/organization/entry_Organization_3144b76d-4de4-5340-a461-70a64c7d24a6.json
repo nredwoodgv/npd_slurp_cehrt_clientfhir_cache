@@ -18,15 +18,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1124253083"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1689543084"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1477429389"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1366140121"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -34,26 +30,14 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366140121"
+        "value": "1689543084"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1124253083"
       }
     ],
     "address": [
-      {
-        "line": [
-          "384 AIRPORT RD"
-        ],
-        "city": "CHAPMANVILLE",
-        "state": "WV",
-        "postalCode": "25508-9202"
-      },
-      {
-        "line": [
-          "384 AIRPORT RD"
-        ],
-        "city": "CHAPMANVILLE",
-        "state": "WV",
-        "postalCode": "25508-4013"
-      },
       {
         "line": [
           "386 Airport Road"
@@ -64,11 +48,20 @@
       },
       {
         "line": [
-          "555 Main Street"
+          "40 SHAE AVE",
+          "# A"
         ],
         "city": "CHAPMANVILLE",
         "state": "WV",
-        "postalCode": "25508-9998"
+        "postalCode": "25508-9805"
+      },
+      {
+        "line": [
+          "384 AIRPORT RD"
+        ],
+        "city": "CHAPMANVILLE",
+        "state": "WV",
+        "postalCode": "25508-9202"
       },
       {
         "line": [
@@ -86,6 +79,14 @@
         "city": "LOGAN",
         "state": "WV",
         "postalCode": "25601-7026"
+      },
+      {
+        "line": [
+          "555 Main Street"
+        ],
+        "city": "CHAPMANVILLE",
+        "state": "WV",
+        "postalCode": "25508-9998"
       }
     ],
     "extension": [

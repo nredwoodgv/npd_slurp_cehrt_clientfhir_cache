@@ -14,11 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1265867287"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1417938044"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1043306574"
+        "value": "1194226373"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -30,15 +34,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1043306574"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1679096796"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1194226373"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1265867287"
       }
     ],
     "address": [
@@ -49,14 +49,6 @@
         "city": "LAKEWOOD",
         "state": "NJ",
         "postalCode": "08701-3324"
-      },
-      {
-        "line": [
-          "99 Hwy 37W"
-        ],
-        "city": "TOMS RIVER",
-        "state": "NJ",
-        "postalCode": "08755-6423"
       },
       {
         "line": [
@@ -76,6 +68,14 @@
       },
       {
         "line": [
+          "101 2nd St"
+        ],
+        "city": "LAKEWOOD",
+        "state": "NJ",
+        "postalCode": "08701-3324"
+      },
+      {
+        "line": [
           "99 Hwy 37 W"
         ],
         "city": "TOMS RIVER",
@@ -84,11 +84,11 @@
       },
       {
         "line": [
-          "101 2nd St"
+          "99 Hwy 37W"
         ],
-        "city": "LAKEWOOD",
+        "city": "TOMS RIVER",
         "state": "NJ",
-        "postalCode": "08701-3324"
+        "postalCode": "08755-6423"
       },
       {
         "line": [

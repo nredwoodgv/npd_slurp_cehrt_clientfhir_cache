@@ -14,23 +14,14 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1487126124"
+        "value": "1861082117"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861082117"
+        "value": "1487126124"
       }
     ],
     "address": [
-      {
-        "line": [
-          "1057 S Wadsworth Blvd",
-          "Suite 100"
-        ],
-        "city": "DENVER",
-        "state": "CO",
-        "postalCode": "80226-4361"
-      },
       {
         "line": [
           "1421 S POTOMAC ST",
@@ -39,15 +30,6 @@
         "city": "AURORA",
         "state": "CO",
         "postalCode": "80012-4512"
-      },
-      {
-        "line": [
-          "50 Buck Creek Road",
-          "Buck Creek Medical Plaza"
-        ],
-        "city": "AVON",
-        "state": "CO",
-        "postalCode": "81620-5428"
       },
       {
         "line": [
@@ -60,6 +42,15 @@
       },
       {
         "line": [
+          "1750 Pierce Street",
+          "Suite C"
+        ],
+        "city": "DENVER",
+        "state": "CO",
+        "postalCode": "80214-1434"
+      },
+      {
+        "line": [
           "9777 South Yosemite Street",
           "Suite 110"
         ],
@@ -69,37 +60,11 @@
       },
       {
         "line": [
-          "10371 S Parkglenn Way",
-          "Suite 180"
-        ],
-        "city": "PARKER",
-        "state": "CO",
-        "postalCode": "80138-3871"
-      },
-      {
-        "line": [
-          "18320 Cottonwood Dr",
-          "Suite C"
-        ],
-        "city": "PARKER",
-        "state": "CO",
-        "postalCode": "80138-8822"
-      },
-      {
-        "line": [
-          "755 S Colorado Blvd"
-        ],
-        "city": "DENVER",
-        "state": "CO",
-        "postalCode": "80246-8005"
-      },
-      {
-        "line": [
-          "509 N Sable Blvd"
+          "1411 S Potomac Street"
         ],
         "city": "AURORA",
         "state": "CO",
-        "postalCode": "80011-0801"
+        "postalCode": "80012-4536"
       },
       {
         "line": [
@@ -112,29 +77,12 @@
       },
       {
         "line": [
-          "4600 Hale Pkwy",
-          "Suite 120"
+          "4348 Woodlands Blvd",
+          "Suite 131"
         ],
-        "city": "DENVER",
+        "city": "CASTLE ROCK",
         "state": "CO",
-        "postalCode": "80220-4020"
-      },
-      {
-        "line": [
-          "7465 E 1st Ave",
-          "Suite A"
-        ],
-        "city": "DENVER",
-        "state": "CO",
-        "postalCode": "80230-6877"
-      },
-      {
-        "line": [
-          "209 W COUNTY LINE RD"
-        ],
-        "city": "LITTLETON",
-        "state": "CO",
-        "postalCode": "80129-1901"
+        "postalCode": "80104-2814"
       },
       {
         "line": [
@@ -147,12 +95,12 @@
       },
       {
         "line": [
-          "1750 Pierce Street",
-          "Suite C"
+          "4600 Hale Pkwy",
+          "Suite 120"
         ],
         "city": "DENVER",
         "state": "CO",
-        "postalCode": "80214-1434"
+        "postalCode": "80220-4020"
       },
       {
         "line": [
@@ -165,12 +113,64 @@
       },
       {
         "line": [
-          "750 W Hampden Ave",
-          "Suite 110"
+          "7465 E 1st Ave",
+          "Suite A"
         ],
-        "city": "ENGLEWOOD",
+        "city": "DENVER",
         "state": "CO",
-        "postalCode": "80110-2165"
+        "postalCode": "80230-6877"
+      },
+      {
+        "line": [
+          "18320 Cottonwood Dr",
+          "Suite C"
+        ],
+        "city": "PARKER",
+        "state": "CO",
+        "postalCode": "80138-8822"
+      },
+      {
+        "line": [
+          "209 W COUNTY LINE RD"
+        ],
+        "city": "LITTLETON",
+        "state": "CO",
+        "postalCode": "80129-1901"
+      },
+      {
+        "line": [
+          "509 N Sable Blvd"
+        ],
+        "city": "AURORA",
+        "state": "CO",
+        "postalCode": "80011-0801"
+      },
+      {
+        "line": [
+          "50 Buck Creek Road",
+          "Buck Creek Medical Plaza"
+        ],
+        "city": "AVON",
+        "state": "CO",
+        "postalCode": "81620-5428"
+      },
+      {
+        "line": [
+          "1057 S Wadsworth Blvd",
+          "Suite 100"
+        ],
+        "city": "DENVER",
+        "state": "CO",
+        "postalCode": "80226-4361"
+      },
+      {
+        "line": [
+          "10371 S Parkglenn Way",
+          "Suite 180"
+        ],
+        "city": "PARKER",
+        "state": "CO",
+        "postalCode": "80138-3871"
       },
       {
         "line": [
@@ -182,20 +182,20 @@
       },
       {
         "line": [
-          "1411 S Potomac Street"
+          "755 S Colorado Blvd"
         ],
-        "city": "AURORA",
+        "city": "DENVER",
         "state": "CO",
-        "postalCode": "80012-4536"
+        "postalCode": "80246-8005"
       },
       {
         "line": [
-          "4348 Woodlands Blvd",
-          "Suite 131"
+          "750 W Hampden Ave",
+          "Suite 110"
         ],
-        "city": "CASTLE ROCK",
+        "city": "ENGLEWOOD",
         "state": "CO",
-        "postalCode": "80104-2814"
+        "postalCode": "80110-2165"
       }
     ],
     "extension": [

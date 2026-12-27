@@ -14,7 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1952703373"
+        "value": "1992994214"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -26,10 +26,6 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1386823243"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1982352357"
       },
       {
@@ -38,17 +34,22 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1992994214"
+        "value": "1952703373"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1386823243"
       }
     ],
     "address": [
       {
         "line": [
-          "6100 Harris Parkway"
+          "6261 N La Cholla Blvd",
+          "Suite 277"
         ],
-        "city": "FORT WORTH",
-        "state": "TX",
-        "postalCode": "76132-6109"
+        "city": "TUCSON",
+        "state": "AZ",
+        "postalCode": "85741-3564"
       },
       {
         "line": [
@@ -61,21 +62,12 @@
       },
       {
         "line": [
-          "828 HEALTHY WAY",
-          "STE 330"
+          "1141 N ROAD ST",
+          "STE I"
         ],
-        "city": "VIRGINIA BEACH",
-        "state": "VA",
-        "postalCode": "23462-7958"
-      },
-      {
-        "line": [
-          "5323 4TH AVENUE CIRCLE",
-          "SUITE E"
-        ],
-        "city": "BRADENTON",
-        "state": "FL",
-        "postalCode": "34208-5623"
+        "city": "ELIZABETH CITY",
+        "state": "NC",
+        "postalCode": "27909-3354"
       },
       {
         "line": [
@@ -87,6 +79,15 @@
       },
       {
         "line": [
+          "828 HEALTHY WAY",
+          "STE 330"
+        ],
+        "city": "VIRGINIA BEACH",
+        "state": "VA",
+        "postalCode": "23462-7958"
+      },
+      {
+        "line": [
           "60  Franklin St"
         ],
         "city": "MORRISTOWN",
@@ -95,21 +96,20 @@
       },
       {
         "line": [
-          "1141 N ROAD ST",
-          "STE I"
+          "6100 Harris Parkway"
         ],
-        "city": "ELIZABETH CITY",
-        "state": "NC",
-        "postalCode": "27909-3354"
+        "city": "FORT WORTH",
+        "state": "TX",
+        "postalCode": "76132-6109"
       },
       {
         "line": [
-          "6261 N La Cholla Blvd",
-          "Suite 277"
+          "5323 4TH AVENUE CIRCLE",
+          "SUITE E"
         ],
-        "city": "TUCSON",
-        "state": "AZ",
-        "postalCode": "85741-3564"
+        "city": "BRADENTON",
+        "state": "FL",
+        "postalCode": "34208-5623"
       }
     ],
     "extension": [

@@ -14,23 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1053597476"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1912306572"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1861459174"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1730147208"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1023411410"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -38,19 +22,11 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1417354606"
+        "value": "1730147208"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1114467586"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1134186455"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1356391759"
+        "value": "1679530968"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -58,7 +34,15 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1033518683"
+        "value": "1023411410"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1356391759"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1114467586"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -66,22 +50,30 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1417354606"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1295132355"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1679530968"
+        "value": "1053597476"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1033518683"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1134186455"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1861459174"
       }
     ],
     "address": [
-      {
-        "line": [
-          "101 JOHN ST"
-        ],
-        "city": "LAKE CITY",
-        "state": "SC",
-        "postalCode": "29560-2411"
-      },
       {
         "line": [
           "101 JOHN STREET, PO BOX 249"
@@ -89,6 +81,14 @@
         "city": "LAKE CITY",
         "state": "SC",
         "postalCode": "29560-0249"
+      },
+      {
+        "line": [
+          "101 JOHN ST"
+        ],
+        "city": "LAKE CITY",
+        "state": "SC",
+        "postalCode": "29560-2411"
       }
     ],
     "extension": [

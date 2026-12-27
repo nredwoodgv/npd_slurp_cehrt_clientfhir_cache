@@ -14,27 +14,7 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1336175462"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1326067315"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1528128063"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1821196148"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1366981805"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1669940078"
+        "value": "1598703043"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -46,10 +26,81 @@
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1598703043"
+        "value": "1528128063"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1366981805"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1336175462"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1669940078"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1821196148"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1326067315"
       }
     ],
     "address": [
+      {
+        "line": [
+          "301 VILLAGE CIR"
+        ],
+        "city": "BRISTOL",
+        "state": "VA",
+        "postalCode": "24201-8302"
+      },
+      {
+        "line": [
+          "16000 JOHNSTON MEMORIAL DR",
+          "Suite 100"
+        ],
+        "city": "ABINGDON",
+        "state": "VA",
+        "postalCode": "24211-7664"
+      },
+      {
+        "line": [
+          "16000 JOHNSTON MEMORIAL DR",
+          "SUITE 100"
+        ],
+        "city": "ABINGDON",
+        "state": "VA",
+        "postalCode": "24211-7664"
+      },
+      {
+        "line": [
+          "1500 W ELK AVE STE 11A"
+        ],
+        "city": "ELIZABETHTON",
+        "state": "TN",
+        "postalCode": "37643-2654"
+      },
+      {
+        "line": [
+          "1 Medcial Park Blvd",
+          "Suite 300E"
+        ],
+        "city": "BRISTOL",
+        "state": "TN",
+        "postalCode": "37620-7430"
+      },
+      {
+        "line": [
+          "1 Medical Park Blvd"
+        ],
+        "city": "BRISTOL",
+        "state": "TN",
+        "postalCode": "37620-7430"
+      },
       {
         "line": [
           "4221 Fort Henry Drive",
@@ -69,7 +120,17 @@
       },
       {
         "line": [
-          "3 PROFESSIONAL PARK DR STE 21"
+          "260 Midway Medical Park",
+          "Ste 100"
+        ],
+        "city": "BRISTOL",
+        "state": "TN",
+        "postalCode": "37620-1602"
+      },
+      {
+        "line": [
+          "3 Professional Park Drive",
+          "Ste 21"
         ],
         "city": "JOHNSON CITY",
         "state": "TN",
@@ -86,28 +147,6 @@
       },
       {
         "line": [
-          "1 MEDICAL PARK BLVD"
-        ],
-        "city": "BRISTOL",
-        "state": "TN",
-        "postalCode": "37620-7430"
-      },
-      {
-        "line": [
-          "301 VILLAGE CIR"
-        ],
-        "city": "BRISTOL",
-        "state": "VA",
-        "postalCode": "24201-8302"
-      },
-      {
-        "line": [],
-        "city": "NORTON",
-        "state": "VA",
-        "postalCode": "24273-0001"
-      },
-      {
-        "line": [
           "444 Clinchfield St.",
           "Ste.  303"
         ],
@@ -117,64 +156,15 @@
       },
       {
         "line": [
-          "260 Midway Medical Park",
-          "Ste 100"
+          "3 PROFESSIONAL PARK DR STE 21"
         ],
-        "city": "BRISTOL",
+        "city": "JOHNSON CITY",
         "state": "TN",
-        "postalCode": "37620-1602"
+        "postalCode": "37604-6529"
       },
       {
         "line": [
           "16000 JOHNSTON MEMORIAL DR STE 100"
-        ],
-        "city": "ABINGDON",
-        "state": "VA",
-        "postalCode": "24211-7664"
-      },
-      {
-        "line": [
-          "1 Medical Park Blvd"
-        ],
-        "city": "BRISTOL",
-        "state": "TN",
-        "postalCode": "37620-7430"
-      },
-      {
-        "line": [
-          "1 Medcial Park Blvd",
-          "Suite 300E"
-        ],
-        "city": "BRISTOL",
-        "state": "TN",
-        "postalCode": "37620-7430"
-      },
-      {
-        "line": [],
-        "city": "BRISTOL",
-        "state": "TN",
-        "postalCode": "37620-7497"
-      },
-      {
-        "line": [
-          "16000 JOHNSTON MEMORIAL DR",
-          "Suite 100"
-        ],
-        "city": "ABINGDON",
-        "state": "VA",
-        "postalCode": "24211-7664"
-      },
-      {
-        "line": [
-          "1500 W ELK AVE STE 11A"
-        ],
-        "city": "ELIZABETHTON",
-        "state": "TN",
-        "postalCode": "37643-2654"
-      },
-      {
-        "line": [
-          "16000 JOHNSTON MEMORIAL DR"
         ],
         "city": "ABINGDON",
         "state": "VA",
@@ -190,12 +180,17 @@
       },
       {
         "line": [
-          "3 Professional Park Drive",
-          "Ste 21"
+          "16000 JOHNSTON MEMORIAL DR"
         ],
-        "city": "JOHNSON CITY",
-        "state": "TN",
-        "postalCode": "37604-6529"
+        "city": "ABINGDON",
+        "state": "VA",
+        "postalCode": "24211-7664"
+      },
+      {
+        "line": [],
+        "city": "NORTON",
+        "state": "VA",
+        "postalCode": "24273-0001"
       },
       {
         "line": [
@@ -207,12 +202,17 @@
       },
       {
         "line": [
-          "16000 JOHNSTON MEMORIAL DR",
-          "SUITE 100"
+          "1 MEDICAL PARK BLVD"
         ],
-        "city": "ABINGDON",
-        "state": "VA",
-        "postalCode": "24211-7664"
+        "city": "BRISTOL",
+        "state": "TN",
+        "postalCode": "37620-7430"
+      },
+      {
+        "line": [],
+        "city": "BRISTOL",
+        "state": "TN",
+        "postalCode": "37620-7497"
       }
     ],
     "extension": [

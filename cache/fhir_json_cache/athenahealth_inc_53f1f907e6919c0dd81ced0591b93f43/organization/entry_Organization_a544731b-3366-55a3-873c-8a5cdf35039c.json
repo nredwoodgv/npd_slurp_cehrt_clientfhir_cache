@@ -14,63 +14,30 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1467070029"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1245084250"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1588471643"
+        "value": "1467070029"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1336993575"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1588471643"
       }
     ],
     "address": [
       {
         "line": [
-          "228 PARK AVE S PMB 49409"
+          "1160 DUBLIN RD",
+          "STE 400"
         ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10003-1502"
-      },
-      {
-        "line": [
-          "505 5TH AVE",
-          "STE 729"
-        ],
-        "city": "DES MOINES",
-        "state": "IA",
-        "postalCode": "50309-2318"
-      },
-      {
-        "line": [
-          "2009 MACKENZIE WAY STE 100"
-        ],
-        "city": "CRANBERRY TOWNSHIP",
-        "state": "PA",
-        "postalCode": "16066-5338"
-      },
-      {
-        "line": [
-          "123 Main St"
-        ],
-        "city": "NEW YORK",
-        "state": "NY",
-        "postalCode": "10012-1020"
-      },
-      {
-        "line": [
-          "12724 GRAN BAY PKWY W",
-          "STE 410"
-        ],
-        "city": "JACKSONVILLE",
-        "state": "FL",
-        "postalCode": "32258-9486"
+        "city": "COLUMBUS",
+        "state": "OH",
+        "postalCode": "43215-1052"
       },
       {
         "line": [
@@ -83,20 +50,20 @@
       },
       {
         "line": [
-          "233 S 13TH ST",
-          "STE 1900"
+          "7955 S PRIEST DR",
+          "STE 102"
         ],
-        "city": "LINCOLN",
-        "state": "NE",
-        "postalCode": "68508-2000"
+        "city": "TEMPE",
+        "state": "AZ",
+        "postalCode": "85284-1050"
       },
       {
         "line": [
-          "221 BOLIVAR ST"
+          "123 Main St"
         ],
-        "city": "JEFFERSON CITY",
-        "state": "MO",
-        "postalCode": "65101-1572"
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10012-1020"
       },
       {
         "line": [
@@ -108,20 +75,11 @@
       },
       {
         "line": [
-          "10300 GREENBRIAR PL"
+          "198 CHARLTON RD"
         ],
-        "city": "OKLAHOMA CITY",
-        "state": "OK",
-        "postalCode": "73159-7653"
-      },
-      {
-        "line": [
-          "7955 S PRIEST DR",
-          "STE 102"
-        ],
-        "city": "TEMPE",
-        "state": "AZ",
-        "postalCode": "85284-1050"
+        "city": "STURBRIDGE",
+        "state": "MA",
+        "postalCode": "01566-1571"
       },
       {
         "line": [
@@ -131,6 +89,57 @@
         "city": "AUSTIN",
         "state": "TX",
         "postalCode": "78701-3218"
+      },
+      {
+        "line": [
+          "228 PARK AVE S PMB 49409"
+        ],
+        "city": "NEW YORK",
+        "state": "NY",
+        "postalCode": "10003-1502"
+      },
+      {
+        "line": [
+          "233 S 13TH ST",
+          "STE 1900"
+        ],
+        "city": "LINCOLN",
+        "state": "NE",
+        "postalCode": "68508-2000"
+      },
+      {
+        "line": [
+          "2009 MACKENZIE WAY STE 100"
+        ],
+        "city": "CRANBERRY TOWNSHIP",
+        "state": "PA",
+        "postalCode": "16066-5338"
+      },
+      {
+        "line": [
+          "12724 GRAN BAY PKWY W",
+          "STE 410"
+        ],
+        "city": "JACKSONVILLE",
+        "state": "FL",
+        "postalCode": "32258-9486"
+      },
+      {
+        "line": [
+          "505 5TH AVE",
+          "STE 729"
+        ],
+        "city": "DES MOINES",
+        "state": "IA",
+        "postalCode": "50309-2318"
+      },
+      {
+        "line": [
+          "221 BOLIVAR ST"
+        ],
+        "city": "JEFFERSON CITY",
+        "state": "MO",
+        "postalCode": "65101-1572"
       },
       {
         "line": [
@@ -150,20 +159,11 @@
       },
       {
         "line": [
-          "198 CHARLTON RD"
+          "10300 GREENBRIAR PL"
         ],
-        "city": "STURBRIDGE",
-        "state": "MA",
-        "postalCode": "01566-1571"
-      },
-      {
-        "line": [
-          "1160 DUBLIN RD",
-          "STE 400"
-        ],
-        "city": "COLUMBUS",
-        "state": "OH",
-        "postalCode": "43215-1052"
+        "city": "OKLAHOMA CITY",
+        "state": "OK",
+        "postalCode": "73159-7653"
       },
       {
         "line": [

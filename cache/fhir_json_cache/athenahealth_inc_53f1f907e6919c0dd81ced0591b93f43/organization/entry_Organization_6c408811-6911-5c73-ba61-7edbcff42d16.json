@@ -14,15 +14,15 @@
     "identifier": [
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "1558829937"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1669909388"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
         "value": "1336625540"
-      },
-      {
-        "system": "http://hl7.org/fhir/sid/us-npi",
-        "value": "1558829937"
       },
       {
         "system": "http://hl7.org/fhir/sid/us-npi",
@@ -32,28 +32,19 @@
     "address": [
       {
         "line": [
-          "9365 COUNSELORS ROW",
-          "STE 210"
+          "125 S CLARK ST STE 900"
+        ],
+        "city": "CHICAGO",
+        "state": "IL",
+        "postalCode": "60603-4043"
+      },
+      {
+        "line": [
+          "9365 COUNSELORS ROW"
         ],
         "city": "INDIANAPOLIS",
         "state": "IN",
         "postalCode": "46240-6418"
-      },
-      {
-        "line": [
-          "825 N MERIDIAN ST"
-        ],
-        "city": "GREENTOWN",
-        "state": "IN",
-        "postalCode": "46936-1263"
-      },
-      {
-        "line": [
-          "2200 S Dixon Rd"
-        ],
-        "city": "KOKOMO",
-        "state": "IN",
-        "postalCode": "46902-6406"
       },
       {
         "line": [
@@ -66,27 +57,11 @@
       },
       {
         "line": [
-          "2905 W Sycamore St"
+          "27275 Haggerty Rd"
         ],
-        "city": "KOKOMO",
-        "state": "IN",
-        "postalCode": "46901-4078"
-      },
-      {
-        "line": [
-          "125 S CLARK ST STE 900"
-        ],
-        "city": "CHICAGO",
-        "state": "IL",
-        "postalCode": "60603-4043"
-      },
-      {
-        "line": [
-          "329 RAINBOW DR"
-        ],
-        "city": "KOKOMO",
-        "state": "IN",
-        "postalCode": "46902-3869"
+        "city": "NOVI",
+        "state": "MI",
+        "postalCode": "48377-3633"
       },
       {
         "line": [
@@ -98,11 +73,19 @@
       },
       {
         "line": [
-          "3600 West Boulevard"
+          "329 RAINBOW DR"
         ],
         "city": "KOKOMO",
         "state": "IN",
-        "postalCode": "46902-5992"
+        "postalCode": "46902-3869"
+      },
+      {
+        "line": [
+          "2200 S Dixon Rd"
+        ],
+        "city": "KOKOMO",
+        "state": "IN",
+        "postalCode": "46902-6406"
       },
       {
         "line": [
@@ -115,28 +98,45 @@
       },
       {
         "line": [
+          "2905 W Sycamore St"
+        ],
+        "city": "KOKOMO",
+        "state": "IN",
+        "postalCode": "46901-4078"
+      },
+      {
+        "line": [
+          "825 N MERIDIAN ST"
+        ],
+        "city": "GREENTOWN",
+        "state": "IN",
+        "postalCode": "46936-1263"
+      },
+      {
+        "line": [
+          "9365 COUNSELORS ROW",
+          "STE 210"
+        ],
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "postalCode": "46240-6418"
+      },
+      {
+        "line": [
+          "3600 West Boulevard"
+        ],
+        "city": "KOKOMO",
+        "state": "IN",
+        "postalCode": "46902-5992"
+      },
+      {
+        "line": [
           "27275 Haggerty Rd",
           "Suite 500"
         ],
         "city": "NOVI",
         "state": "MI",
         "postalCode": "48377-3633"
-      },
-      {
-        "line": [
-          "27275 Haggerty Rd"
-        ],
-        "city": "NOVI",
-        "state": "MI",
-        "postalCode": "48377-3633"
-      },
-      {
-        "line": [
-          "9365 COUNSELORS ROW"
-        ],
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "postalCode": "46240-6418"
       }
     ],
     "extension": [
